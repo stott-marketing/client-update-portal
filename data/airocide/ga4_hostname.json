@@ -41,10 +41,10 @@
         ],
         "metricValues": [
           {
-            "value": "37389"
+            "value": "37399"
           },
           {
-            "value": "24867"
+            "value": "24870"
           },
           {
             "value": "0"
@@ -62,10 +62,10 @@
         ],
         "metricValues": [
           {
-            "value": "25905"
+            "value": "25913"
           },
           {
-            "value": "24736"
+            "value": "24739"
           },
           {
             "value": "0"
@@ -83,10 +83,10 @@
         ],
         "metricValues": [
           {
-            "value": "24864"
+            "value": "24872"
           },
           {
-            "value": "24681"
+            "value": "24684"
           },
           {
             "value": "0"
@@ -104,10 +104,10 @@
         ],
         "metricValues": [
           {
-            "value": "13907"
+            "value": "13913"
           },
           {
-            "value": "9743"
+            "value": "9746"
           },
           {
             "value": "0"
@@ -125,10 +125,10 @@
         ],
         "metricValues": [
           {
-            "value": "5004"
+            "value": "5033"
           },
           {
-            "value": "2184"
+            "value": "2209"
           },
           {
             "value": "0"
@@ -146,10 +146,10 @@
         ],
         "metricValues": [
           {
-            "value": "3441"
+            "value": "3456"
           },
           {
-            "value": "1252"
+            "value": "1264"
           },
           {
             "value": "0"
@@ -209,10 +209,10 @@
         ],
         "metricValues": [
           {
-            "value": "2083"
+            "value": "2108"
           },
           {
-            "value": "1765"
+            "value": "1790"
           },
           {
             "value": "0"
@@ -293,10 +293,10 @@
         ],
         "metricValues": [
           {
-            "value": "1646"
+            "value": "1671"
           },
           {
-            "value": "1644"
+            "value": "1669"
           },
           {
             "value": "0"
@@ -314,10 +314,10 @@
         ],
         "metricValues": [
           {
-            "value": "1371"
+            "value": "1379"
           },
           {
-            "value": "811"
+            "value": "817"
           },
           {
             "value": "0"
@@ -348,6 +348,27 @@
       {
         "dimensionValues": [
           {
+            "value": "shop.airocide.com"
+          },
+          {
+            "value": "view_item"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "924"
+          },
+          {
+            "value": "577"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
             "value": "airocide.com"
           },
           {
@@ -360,27 +381,6 @@
           },
           {
             "value": "593"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "shop.airocide.com"
-          },
-          {
-            "value": "view_item"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "916"
-          },
-          {
-            "value": "570"
           },
           {
             "value": "0"
@@ -419,10 +419,10 @@
         ],
         "metricValues": [
           {
-            "value": "243"
+            "value": "244"
           },
           {
-            "value": "154"
+            "value": "155"
           },
           {
             "value": "0"
@@ -440,10 +440,10 @@
         ],
         "metricValues": [
           {
-            "value": "215"
+            "value": "216"
           },
           {
-            "value": "206"
+            "value": "207"
           },
           {
             "value": "0"
@@ -482,10 +482,10 @@
         ],
         "metricValues": [
           {
-            "value": "149"
+            "value": "150"
           },
           {
-            "value": "144"
+            "value": "145"
           },
           {
             "value": "0"
@@ -1125,6 +1125,69 @@
       {
         "dimensionValues": [
           {
+            "value": "www.extrabux.cn"
+          },
+          {
+            "value": "first_visit"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "7"
+          },
+          {
+            "value": "7"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "www.extrabux.cn"
+          },
+          {
+            "value": "page_view"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "7"
+          },
+          {
+            "value": "7"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "www.extrabux.cn"
+          },
+          {
+            "value": "session_start"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "7"
+          },
+          {
+            "value": "7"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
             "value": "airocidesystems.com"
           },
           {
@@ -1242,69 +1305,6 @@
           },
           {
             "value": "4"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "www.extrabux.cn"
-          },
-          {
-            "value": "first_visit"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "5"
-          },
-          {
-            "value": "5"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "www.extrabux.cn"
-          },
-          {
-            "value": "page_view"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "5"
-          },
-          {
-            "value": "5"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "www.extrabux.cn"
-          },
-          {
-            "value": "session_start"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "5"
-          },
-          {
-            "value": "5"
           },
           {
             "value": "0"
@@ -1653,10 +1653,10 @@
         ],
         "metricValues": [
           {
-            "value": "8516"
+            "value": "8522"
           },
           {
-            "value": "6982"
+            "value": "6990"
           },
           {
             "value": "0"
@@ -1677,10 +1677,10 @@
         ],
         "metricValues": [
           {
-            "value": "2388"
+            "value": "2389"
           },
           {
-            "value": "1655"
+            "value": "1656"
           },
           {
             "value": "0"
@@ -1773,10 +1773,10 @@
         ],
         "metricValues": [
           {
-            "value": "1657"
+            "value": "1672"
           },
           {
-            "value": "972"
+            "value": "985"
           },
           {
             "value": "0"
@@ -1893,10 +1893,10 @@
         ],
         "metricValues": [
           {
-            "value": "1464"
+            "value": "1465"
           },
           {
-            "value": "1019"
+            "value": "1020"
           },
           {
             "value": "0"
@@ -2181,10 +2181,10 @@
         ],
         "metricValues": [
           {
-            "value": "491"
+            "value": "495"
           },
           {
-            "value": "339"
+            "value": "343"
           },
           {
             "value": "0"
@@ -2205,10 +2205,10 @@
         ],
         "metricValues": [
           {
-            "value": "419"
+            "value": "420"
           },
           {
-            "value": "291"
+            "value": "292"
           },
           {
             "value": "0"
@@ -2301,10 +2301,10 @@
         ],
         "metricValues": [
           {
-            "value": "200"
+            "value": "201"
           },
           {
-            "value": "158"
+            "value": "159"
           },
           {
             "value": "0"
@@ -2373,10 +2373,10 @@
         ],
         "metricValues": [
           {
-            "value": "131"
+            "value": "132"
           },
           {
-            "value": "131"
+            "value": "132"
           },
           {
             "value": "0"
@@ -2421,10 +2421,10 @@
         ],
         "metricValues": [
           {
-            "value": "127"
+            "value": "128"
           },
           {
-            "value": "104"
+            "value": "105"
           },
           {
             "value": "0"
@@ -2445,10 +2445,10 @@
         ],
         "metricValues": [
           {
-            "value": "123"
+            "value": "125"
           },
           {
-            "value": "88"
+            "value": "90"
           },
           {
             "value": "0"
@@ -2733,10 +2733,10 @@
         ],
         "metricValues": [
           {
-            "value": "70"
+            "value": "71"
           },
           {
-            "value": "64"
+            "value": "65"
           },
           {
             "value": "0"
@@ -2805,10 +2805,10 @@
         ],
         "metricValues": [
           {
-            "value": "65"
+            "value": "66"
           },
           {
-            "value": "54"
+            "value": "55"
           },
           {
             "value": "0"
@@ -3061,6 +3061,30 @@
       {
         "dimensionValues": [
           {
+            "value": "shop.airocide.com"
+          },
+          {
+            "value": "/collections/air-purifiers"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "29"
+          },
+          {
+            "value": "29"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
             "value": "www.airocide.com"
           },
           {
@@ -3121,30 +3145,6 @@
           },
           {
             "value": "23"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "shop.airocide.com"
-          },
-          {
-            "value": "/collections/air-purifiers"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "27"
-          },
-          {
-            "value": "27"
           },
           {
             "value": "0"
@@ -3688,6 +3688,30 @@
             "value": "www.airocide.com"
           },
           {
+            "value": "/how-does-uv-light-disinfection-work/"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "15"
+          },
+          {
+            "value": "15"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "www.airocide.com"
+          },
+          {
             "value": "/how-it-works"
           }
         ],
@@ -3769,30 +3793,6 @@
           },
           {
             "value": "7"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "www.airocide.com"
-          },
-          {
-            "value": "/how-does-uv-light-disinfection-work/"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "14"
-          },
-          {
-            "value": "14"
           },
           {
             "value": "0"
@@ -4600,6 +4600,30 @@
             "value": "shop.airocide.com"
           },
           {
+            "value": "/blogs/news/airocide-in-dialysis-centers"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "7"
+          },
+          {
+            "value": "7"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "shop.airocide.com"
+          },
+          {
             "value": "/blogs/news/how-cleaner-air-leads-to-better-sleep"
           }
         ],
@@ -4729,30 +4753,6 @@
           },
           {
             "value": "5"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "shop.airocide.com"
-          },
-          {
-            "value": "/blogs/news/airocide-in-dialysis-centers"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "6"
-          },
-          {
-            "value": "6"
           },
           {
             "value": "0"
@@ -5921,6 +5921,54 @@
           },
           {
             "value": "/support/faq-contact-us"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "3"
+          },
+          {
+            "value": "3"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "www.extrabux.cn"
+          },
+          {
+            "value": "/transfer/store/7605/0/store-main-panel/1"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "3"
+          },
+          {
+            "value": "3"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "www.extrabux.cn"
+          },
+          {
+            "value": "/transfer/store/7605/0/store-main-panel/2"
           }
         ],
         "metricValues": [
@@ -7313,54 +7361,6 @@
           },
           {
             "value": "/team"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "2"
-          },
-          {
-            "value": "2"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "www.extrabux.cn"
-          },
-          {
-            "value": "/transfer/store/7605/0/store-main-panel/1"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "2"
-          },
-          {
-            "value": "2"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "www.extrabux.cn"
-          },
-          {
-            "value": "/transfer/store/7605/0/store-main-panel/2"
           }
         ],
         "metricValues": [
@@ -8892,10 +8892,10 @@
         ],
         "metricValues": [
           {
-            "value": "26453"
+            "value": "26460"
           },
           {
-            "value": "24870"
+            "value": "24873"
           },
           {
             "value": "0"
@@ -8919,10 +8919,10 @@
         ],
         "metricValues": [
           {
-            "value": "2670"
+            "value": "2696"
           },
           {
-            "value": "2184"
+            "value": "2209"
           },
           {
             "value": "67"
@@ -9076,15 +9076,15 @@
       {
         "dimensionValues": [
           {
-            "value": "airocidesystems.com"
+            "value": "www.extrabux.cn"
           }
         ],
         "metricValues": [
           {
-            "value": "6"
+            "value": "7"
           },
           {
-            "value": "6"
+            "value": "7"
           },
           {
             "value": "0"
@@ -9103,15 +9103,15 @@
       {
         "dimensionValues": [
           {
-            "value": "www.extrabux.cn"
+            "value": "airocidesystems.com"
           }
         ],
         "metricValues": [
           {
-            "value": "5"
+            "value": "6"
           },
           {
-            "value": "5"
+            "value": "6"
           },
           {
             "value": "0"
@@ -9184,7 +9184,7 @@
     ]
   },
   "period": {
-    "end": "2026-11-26",
+    "end": "2026-11-27",
     "start": "2026-04-01"
   },
   "property_id": "534063449"

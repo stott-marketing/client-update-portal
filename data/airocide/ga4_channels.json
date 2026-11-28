@@ -1,6 +1,6 @@
 {
   "period": {
-    "end": "2026-11-26",
+    "end": "2026-11-27",
     "start": "2026-04-01"
   },
   "raw": {
@@ -47,10 +47,10 @@
         ],
         "metricValues": [
           {
-            "value": "24889"
+            "value": "24895"
           },
           {
-            "value": "23869"
+            "value": "23893"
           },
           {
             "value": "32"
@@ -71,10 +71,10 @@
         ],
         "metricValues": [
           {
-            "value": "3247"
+            "value": "3251"
           },
           {
-            "value": "2438"
+            "value": "2442"
           },
           {
             "value": "48"
@@ -95,10 +95,10 @@
         ],
         "metricValues": [
           {
-            "value": "696"
+            "value": "697"
           },
           {
-            "value": "664"
+            "value": "665"
           },
           {
             "value": "2"
@@ -119,10 +119,10 @@
         ],
         "metricValues": [
           {
-            "value": "616"
+            "value": "617"
           },
           {
-            "value": "450"
+            "value": "451"
           },
           {
             "value": "0"
@@ -167,10 +167,10 @@
         ],
         "metricValues": [
           {
-            "value": "164"
+            "value": "167"
           },
           {
-            "value": "143"
+            "value": "146"
           },
           {
             "value": "2"
@@ -314,10 +314,10 @@
       ],
       "metricValues": [
         {
-          "value": "24889"
+          "value": "24895"
         },
         {
-          "value": "23869"
+          "value": "23893"
         },
         {
           "value": "32"
@@ -338,10 +338,10 @@
       ],
       "metricValues": [
         {
-          "value": "3247"
+          "value": "3251"
         },
         {
-          "value": "2438"
+          "value": "2442"
         },
         {
           "value": "48"
@@ -362,10 +362,10 @@
       ],
       "metricValues": [
         {
-          "value": "696"
+          "value": "697"
         },
         {
-          "value": "664"
+          "value": "665"
         },
         {
           "value": "2"
@@ -386,10 +386,10 @@
       ],
       "metricValues": [
         {
-          "value": "616"
+          "value": "617"
         },
         {
-          "value": "450"
+          "value": "451"
         },
         {
           "value": "0"
@@ -434,10 +434,10 @@
       ],
       "metricValues": [
         {
-          "value": "164"
+          "value": "167"
         },
         {
-          "value": "143"
+          "value": "146"
         },
         {
           "value": "2"
