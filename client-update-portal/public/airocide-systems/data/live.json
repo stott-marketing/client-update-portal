@@ -2,15 +2,15 @@
   "cards": {
     "active_users": {
       "last30": "662",
-      "mom": -85.9,
-      "prev30": "4705",
-      "total_apr1_today": "28225"
+      "mom": -85.2,
+      "prev30": "4462",
+      "total_apr1_today": "28238"
     },
     "engagement_rate": {
-      "last30": "0.46347941567065071",
-      "mom": 29.6,
-      "prev30": "0.35762400489895896",
-      "total_apr1_today": "0.39125461616392693"
+      "last30": "0.4633821571238349",
+      "mom": 30.8,
+      "prev30": "0.35431034482758622",
+      "total_apr1_today": "0.39108554996405465"
     },
     "key_events": {
       "last30": "13",
@@ -19,24 +19,24 @@
       "total_apr1_today": "89"
     },
     "sessions": {
-      "last30": "753",
-      "mom": -84.6,
-      "prev30": "4899",
-      "total_apr1_today": "30599"
+      "last30": "751",
+      "mom": -83.8,
+      "prev30": "4640",
+      "total_apr1_today": "30602"
     }
   },
   "channels": [
     {
-      "active_users": "23893",
+      "active_users": "23908",
       "channel": "Direct",
       "key_events": "32",
-      "sessions": "24895"
+      "sessions": "24911"
     },
     {
-      "active_users": "2442",
+      "active_users": "2445",
       "channel": "Organic Search",
       "key_events": "48",
-      "sessions": "3251"
+      "sessions": "3254"
     },
     {
       "active_users": "665",
@@ -57,10 +57,10 @@
       "sessions": "432"
     },
     {
-      "active_users": "146",
+      "active_users": "147",
       "channel": "Cross-network",
       "key_events": "2",
-      "sessions": "167"
+      "sessions": "168"
     },
     {
       "active_users": "123",
@@ -98,55 +98,55 @@
   "metrics_last30": {
     "active_users": "662",
     "ecommerce_purchases": "13",
-    "engagement_rate": "0.46347941567065071",
+    "engagement_rate": "0.4633821571238349",
     "key_events": "13",
     "new_users": "644",
-    "sessions": "753",
+    "sessions": "751",
     "total_purchasers": "13",
     "total_revenue": "3921"
   },
   "metrics_prev30": {
-    "active_users": "4705",
+    "active_users": "4462",
     "ecommerce_purchases": "11",
-    "engagement_rate": "0.35762400489895896",
+    "engagement_rate": "0.35431034482758622",
     "key_events": "11",
-    "new_users": "4674",
-    "sessions": "4899",
+    "new_users": "4432",
+    "sessions": "4640",
     "total_purchasers": "11",
     "total_revenue": "2399"
   },
   "metrics_total_apr1_to_today": {
-    "active_users": "28225",
+    "active_users": "28238",
     "ecommerce_purchases": "89",
-    "engagement_rate": "0.39125461616392693",
+    "engagement_rate": "0.39108554996405465",
     "key_events": "89",
-    "new_users": "28417",
-    "sessions": "30599",
+    "new_users": "28435",
+    "sessions": "30602",
     "total_purchasers": "89",
     "total_revenue": "29071"
   },
   "mom_percent_last30_vs_prev30": {
-    "active_users": -85.9,
+    "active_users": -85.2,
     "ecommerce_purchases": 18.2,
-    "engagement_rate": 29.6,
+    "engagement_rate": 30.8,
     "key_events": 18.2,
-    "new_users": -86.2,
-    "sessions": -84.6,
+    "new_users": -85.5,
+    "sessions": -83.8,
     "total_purchasers": 18.2,
     "total_revenue": 63.4
   },
   "mom_period": {
     "last30": {
-      "end": "2026-11-27",
-      "start": "2026-10-29"
+      "end": "2026-11-28",
+      "start": "2026-10-30"
     },
     "prev30": {
-      "end": "2026-10-28",
-      "start": "2026-09-29"
+      "end": "2026-10-29",
+      "start": "2026-09-30"
     }
   },
   "period": {
-    "end": "2026-11-27",
+    "end": "2026-11-28",
     "start": "2026-04-01"
   },
   "search_atlas": {
@@ -173,13 +173,13 @@
     "traffic_change_percent": 0.0
   },
   "search_console": {
-    "clicks": 1570,
-    "impressions": 63723
+    "clicks": 1575,
+    "impressions": 64183
   },
-  "updatedAt": "2026-11-28T17:17:05.619746+00:00",
+  "updatedAt": "2026-11-29T17:21:54.725585+00:00",
   "window": {
-    "end": "2026-11-27",
-    "label": "Apr 1 -> 2026-11-27 (Live)",
+    "end": "2026-11-28",
+    "label": "Apr 1 -> 2026-11-28 (Live)",
     "mom_label": "MoM: Last 30 vs Prev 30",
     "start": "2026-04-01"
   }
