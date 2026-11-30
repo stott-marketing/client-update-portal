@@ -1,80 +1,80 @@
 {
   "channels": [
     {
-      "active_users": "491",
+      "active_users": "1549",
       "channel": "Direct",
-      "sessions": "508"
+      "sessions": "1584"
     },
     {
-      "active_users": "661",
+      "active_users": "742",
       "channel": "Unassigned",
-      "sessions": "458"
+      "sessions": "611"
     },
     {
-      "active_users": "152",
+      "active_users": "138",
       "channel": "Organic Search",
-      "sessions": "215"
+      "sessions": "189"
     },
     {
-      "active_users": "99",
-      "channel": "Paid Search",
-      "sessions": "111"
-    },
-    {
-      "active_users": "82",
+      "active_users": "121",
       "channel": "Organic Social",
-      "sessions": "88"
+      "sessions": "136"
     },
     {
-      "active_users": "36",
+      "active_users": "114",
+      "channel": "Paid Search",
+      "sessions": "125"
+    },
+    {
+      "active_users": "27",
+      "channel": "Email",
+      "sessions": "49"
+    },
+    {
+      "active_users": "41",
       "channel": "Cross-network",
-      "sessions": "39"
+      "sessions": "44"
     },
     {
-      "active_users": "17",
+      "active_users": "16",
       "channel": "Referral",
-      "sessions": "24"
+      "sessions": "21"
+    },
+    {
+      "active_users": "18",
+      "channel": "Paid Social",
+      "sessions": "18"
+    },
+    {
+      "active_users": "16",
+      "channel": "Paid Other",
+      "sessions": "16"
     },
     {
       "active_users": "12",
-      "channel": "Email",
-      "sessions": "15"
-    },
-    {
-      "active_users": "8",
-      "channel": "Paid Other",
-      "sessions": "9"
-    },
-    {
-      "active_users": "8",
       "channel": "AI Assistant",
-      "sessions": "8"
+      "sessions": "12"
     },
     {
-      "active_users": "5",
+      "active_users": "6",
       "channel": "SMS",
-      "sessions": "8"
-    },
-    {
-      "active_users": "2",
-      "channel": "Paid Social",
-      "sessions": "2"
+      "sessions": "10"
     }
   ],
   "client_slug": "st-johns-aesthetics",
   "period": {
-    "end": "2026-11-22",
+    "end": "2026-11-29",
     "label": "Rolling 30 days",
     "metrics": {
-      "active_users": "1541",
-      "engagement_rate": "0.35377358490566035",
-      "key_events": "255",
-      "new_users": "896",
-      "sessions": "1484",
-      "total_revenue": "2935"
+      "active_users": "2771",
+      "engagement_rate": "0.24652654079087993",
+      "key_events": "350",
+      "new_users": "2039",
+      "sessions": "2807",
+      "total_revenue": "7465"
     },
-    "start": "2026-10-24"
+    "start": "2026-10-31"
   },
   "scope": "rolling_30_days_only",
-  "updatedAt": "2026-11-23T19:32:29.955036+00:00"
+  "updatedAt": "2026-11-30T20:33:20.736423+00:00"
 }

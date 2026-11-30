@@ -33,13 +33,13 @@
       ],
       "metricValues": [
         {
-          "value": "508"
+          "value": "1584"
         },
         {
-          "value": "491"
+          "value": "1549"
         },
         {
-          "value": "84"
+          "value": "162"
         }
       ]
     },
@@ -51,13 +51,13 @@
       ],
       "metricValues": [
         {
-          "value": "458"
+          "value": "611"
         },
         {
-          "value": "661"
+          "value": "742"
         },
         {
-          "value": "26"
+          "value": "15"
         }
       ]
     },
@@ -69,31 +69,13 @@
       ],
       "metricValues": [
         {
-          "value": "215"
+          "value": "189"
         },
         {
-          "value": "152"
+          "value": "138"
         },
         {
-          "value": "31"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "Paid Search"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "111"
-        },
-        {
-          "value": "99"
-        },
-        {
-          "value": "50"
+          "value": "30"
         }
       ]
     },
@@ -105,49 +87,31 @@
       ],
       "metricValues": [
         {
-          "value": "88"
+          "value": "136"
         },
         {
-          "value": "82"
+          "value": "121"
         },
         {
-          "value": "30"
+          "value": "40"
         }
       ]
     },
     {
       "dimensionValues": [
         {
-          "value": "Cross-network"
+          "value": "Paid Search"
         }
       ],
       "metricValues": [
         {
-          "value": "39"
+          "value": "125"
         },
         {
-          "value": "36"
+          "value": "114"
         },
         {
-          "value": "19"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "Referral"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "24"
-        },
-        {
-          "value": "17"
-        },
-        {
-          "value": "7"
+          "value": "48"
         }
       ]
     },
@@ -159,13 +123,67 @@
       ],
       "metricValues": [
         {
-          "value": "15"
+          "value": "49"
         },
         {
-          "value": "12"
+          "value": "27"
         },
         {
-          "value": "0"
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "Cross-network"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "44"
+        },
+        {
+          "value": "41"
+        },
+        {
+          "value": "35"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "Referral"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "21"
+        },
+        {
+          "value": "16"
+        },
+        {
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "Paid Social"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "18"
+        },
+        {
+          "value": "18"
+        },
+        {
+          "value": "3"
         }
       ]
     },
@@ -177,13 +195,13 @@
       ],
       "metricValues": [
         {
-          "value": "9"
+          "value": "16"
         },
         {
-          "value": "8"
+          "value": "16"
         },
         {
-          "value": "5"
+          "value": "7"
         }
       ]
     },
@@ -195,10 +213,10 @@
       ],
       "metricValues": [
         {
-          "value": "8"
+          "value": "12"
         },
         {
-          "value": "8"
+          "value": "12"
         },
         {
           "value": "0"
@@ -213,31 +231,13 @@
       ],
       "metricValues": [
         {
-          "value": "8"
+          "value": "10"
         },
         {
-          "value": "5"
+          "value": "6"
         },
         {
           "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "Paid Social"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "2"
-        },
-        {
-          "value": "2"
-        },
-        {
-          "value": "2"
         }
       ]
     }

@@ -1,22 +1,22 @@
 {
   "domain": "sjawc.com",
-  "last_scan_at": "2026-11-15T04:30:42.959954Z",
+  "last_scan_at": "2026-11-29T03:13:34.405539Z",
   "metrics": {
-    "citation_share_of_voice_percent": 28,
-    "own_website_citations": 137.0,
-    "sentiment_score": 49.3,
-    "visibility_score": 61.667
+    "citation_share_of_voice_percent": 26,
+    "own_website_citations": 217.0,
+    "sentiment_score": 50.2,
+    "visibility_score": 61.111
   },
   "period": {
-    "end": "2026-11-22",
-    "start": "2026-10-24"
+    "end": "2026-11-29",
+    "start": "2026-10-31"
   },
   "platforms": [
     "openai",
     "gemini",
     "google_ai_mode"
   ],
-  "retrieved_at": "2026-11-23T19:32:33.927643+00:00",
-  "scan_count": 2,
+  "retrieved_at": "2026-11-30T20:33:22.527397+00:00",
+  "scan_count": 3,
   "source": "Search Atlas detailed AI Visibility API"
 }

@@ -1,5 +1,5 @@
 {
-  "ai_summary": "PRIORITY: Low domain authority of 5 and zero new referring domains indicate a critical need for link building. ACTION: Build new referring domains using Authority Builder",
+  "ai_summary": "PRIORITY: OTTO reports 1K findings and a score of 70, indicating technical issues. ACTION: Fix technical SEO issues using OTTO.",
   "domain": "sjawc.com",
   "metrics": {
     "backlinks": 380,
@@ -12,9 +12,9 @@
     "llm_current_mentions": 350,
     "llm_previous_mentions": 419,
     "organic_traffic": 267,
-    "otto_score": 54,
-    "otto_total_deployed_fixes": 419,
-    "otto_total_time_saved": "17 days, 5 minutes",
+    "otto_score": 45,
+    "otto_total_deployed_fixes": 418,
+    "otto_total_time_saved": "17 days",
     "refdomain_count": 266,
     "refdomain_lost_count": null,
     "refdomain_new_count": null,
@@ -25,6 +25,6 @@
     "traffic_change_percent": null
   },
   "project_id": 104277,
-  "retrieved_at": "2026-11-23T19:32:30.195467+00:00",
+  "retrieved_at": "2026-11-30T20:33:21.066390+00:00",
   "scope": "Latest Search Atlas project snapshot; comparison periods not supplied"
 }
