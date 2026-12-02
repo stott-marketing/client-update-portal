@@ -1,17 +1,17 @@
 {
   "corporate_or_legacy": {
     "metrics": {
-      "active_users": "5836",
-      "ecommerce_purchases": "69",
-      "engagement_rate": "0.40380014074595355",
-      "key_events": "69",
-      "new_users": "5902",
-      "sessions": "7105",
-      "total_purchasers": "69",
-      "total_revenue": "22301"
+      "active_users": "5882",
+      "ecommerce_purchases": "71",
+      "engagement_rate": "0.40305193896122077",
+      "key_events": "71",
+      "new_users": "5947",
+      "sessions": "7143",
+      "total_purchasers": "71",
+      "total_revenue": "22769"
     },
     "period": {
-      "end": "2026-11-29",
+      "end": "2026-12-01",
       "start": "2026-04-01"
     },
     "property_id": "529871368",
@@ -61,28 +61,28 @@
         {
           "metricValues": [
             {
-              "value": "5836"
+              "value": "5882"
             },
             {
-              "value": "7105"
+              "value": "7143"
             },
             {
-              "value": "5902"
+              "value": "5947"
             },
             {
-              "value": "0.40380014074595355"
+              "value": "0.40305193896122077"
             },
             {
-              "value": "69"
+              "value": "71"
             },
             {
-              "value": "22301"
+              "value": "22769"
             },
             {
-              "value": "69"
+              "value": "71"
             },
             {
-              "value": "69"
+              "value": "71"
             }
           ]
         }
@@ -92,7 +92,7 @@
   "dealer_portal": {
     "metrics": {},
     "period": {
-      "end": "2026-11-29",
+      "end": "2026-12-01",
       "start": "2026-04-01"
     },
     "property_id": "533070374",
