@@ -1,13 +1,13 @@
 {
   "metrics": {
-    "active_users": "5294",
-    "ecommerce_purchases": "145",
-    "key_events": "145",
-    "sessions": "6025",
-    "total_revenue": "20345.401719000009"
+    "active_users": "5451",
+    "ecommerce_purchases": "139",
+    "key_events": "139",
+    "sessions": "6147",
+    "total_revenue": "19897.511719000006"
   },
   "period": {
-    "end": "2026-12-02",
-    "start": "2026-11-03"
+    "end": "2026-12-03",
+    "start": "2026-11-04"
   }
 }
