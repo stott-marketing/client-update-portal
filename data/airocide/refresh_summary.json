@@ -5,19 +5,19 @@
   "domain": "airocide.com",
   "mom_period": {
     "last30": {
-      "end": "2026-12-02",
-      "start": "2026-11-03"
+      "end": "2026-12-03",
+      "start": "2026-11-04"
     },
     "prev30": {
-      "end": "2026-11-02",
-      "start": "2026-10-04"
+      "end": "2026-11-03",
+      "start": "2026-10-05"
     }
   },
   "period": {
-    "end": "2026-12-02",
+    "end": "2026-12-03",
     "start": "2026-04-01"
   },
-  "refreshed_at": "2026-12-03T10:52:33.097944+00:00",
+  "refreshed_at": "2026-12-04T17:35:50.958156+00:00",
   "search_atlas_note": "Search Atlas project not found for airocide.com",
   "sources": {
     "ga4": "connected",
@@ -27,7 +27,7 @@
     "search_console": "connected"
   },
   "ytd_period": {
-    "end": "2026-12-02",
+    "end": "2026-12-03",
     "start": "2026-01-01"
   }
 }
