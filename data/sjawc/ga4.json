@@ -1,14 +1,14 @@
 {
   "metrics": {
-    "active_users": "2771",
-    "engagement_rate": "0.24652654079087993",
-    "key_events": "350",
-    "new_users": "2039",
-    "sessions": "2807",
-    "total_revenue": "7465"
+    "active_users": "2829",
+    "engagement_rate": "0.23471518043543096",
+    "key_events": "398",
+    "new_users": "2250",
+    "sessions": "3353",
+    "total_revenue": "24380"
   },
   "period": {
-    "end": "2026-11-29",
-    "start": "2026-10-31"
+    "end": "2026-12-06",
+    "start": "2026-11-07"
   }
 }

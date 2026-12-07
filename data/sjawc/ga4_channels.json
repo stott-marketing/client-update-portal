@@ -33,13 +33,13 @@
       ],
       "metricValues": [
         {
-          "value": "1584"
+          "value": "1728"
         },
         {
-          "value": "1549"
+          "value": "1689"
         },
         {
-          "value": "162"
+          "value": "188"
         }
       ]
     },
@@ -51,13 +51,13 @@
       ],
       "metricValues": [
         {
-          "value": "611"
+          "value": "784"
         },
         {
-          "value": "742"
+          "value": "578"
         },
         {
-          "value": "15"
+          "value": "18"
         }
       ]
     },
@@ -69,13 +69,31 @@
       ],
       "metricValues": [
         {
-          "value": "189"
+          "value": "183"
         },
         {
-          "value": "138"
+          "value": "131"
         },
         {
-          "value": "30"
+          "value": "27"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "SMS"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "145"
+        },
+        {
+          "value": "94"
+        },
+        {
+          "value": "17"
         }
       ]
     },
@@ -87,13 +105,13 @@
       ],
       "metricValues": [
         {
-          "value": "136"
+          "value": "130"
         },
         {
-          "value": "121"
+          "value": "114"
         },
         {
-          "value": "40"
+          "value": "36"
         }
       ]
     },
@@ -105,10 +123,10 @@
       ],
       "metricValues": [
         {
-          "value": "125"
+          "value": "127"
         },
         {
-          "value": "114"
+          "value": "117"
         },
         {
           "value": "48"
@@ -123,13 +141,13 @@
       ],
       "metricValues": [
         {
-          "value": "49"
+          "value": "57"
         },
         {
-          "value": "27"
+          "value": "30"
         },
         {
-          "value": "3"
+          "value": "5"
         }
       ]
     },
@@ -141,13 +159,13 @@
       ],
       "metricValues": [
         {
-          "value": "44"
+          "value": "40"
         },
         {
-          "value": "41"
+          "value": "38"
         },
         {
-          "value": "35"
+          "value": "33"
         }
       ]
     },
@@ -159,13 +177,13 @@
       ],
       "metricValues": [
         {
-          "value": "21"
+          "value": "26"
         },
         {
-          "value": "16"
+          "value": "22"
         },
         {
-          "value": "6"
+          "value": "7"
         }
       ]
     },
@@ -177,13 +195,13 @@
       ],
       "metricValues": [
         {
-          "value": "18"
+          "value": "25"
         },
         {
-          "value": "18"
+          "value": "25"
         },
         {
-          "value": "3"
+          "value": "9"
         }
       ]
     },
@@ -195,13 +213,13 @@
       ],
       "metricValues": [
         {
-          "value": "16"
+          "value": "19"
         },
         {
-          "value": "16"
+          "value": "19"
         },
         {
-          "value": "7"
+          "value": "10"
         }
       ]
     },
@@ -213,31 +231,13 @@
       ],
       "metricValues": [
         {
-          "value": "12"
+          "value": "11"
         },
         {
-          "value": "12"
+          "value": "11"
         },
         {
           "value": "0"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "SMS"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "10"
-        },
-        {
-          "value": "6"
-        },
-        {
-          "value": "1"
         }
       ]
     }
