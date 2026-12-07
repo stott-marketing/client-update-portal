@@ -1,15 +1,15 @@
 {
   "cards": {
     "sessions": {
-      "last30": "6082",
-      "mom": 29.0,
-      "prev30": "4713",
-      "ytd": "100708"
+      "last30": "6086",
+      "mom": 29.3,
+      "prev30": "4707",
+      "ytd": "100790"
     },
     "total_revenue": {
-      "last30": "18580.211719",
-      "mom": -45.4,
-      "prev30": "34015.649145999996"
+      "last30": "16198.821719",
+      "mom": -55.2,
+      "prev30": "36153.909145999991"
     }
   },
   "client_slug": "zincs-for-boats",
@@ -17,27 +17,27 @@
     "last30_vs_prev30": {
       "label": "Last 30 vs Prev 30",
       "mom": {
-        "active_users": 42.7,
-        "ecommerce_purchases": -45.7,
-        "key_events": -45.7,
-        "sessions": 29.0,
-        "total_revenue": -45.4
+        "active_users": 44.6,
+        "ecommerce_purchases": -45.4,
+        "key_events": -45.4,
+        "sessions": 29.3,
+        "total_revenue": -55.2
       }
     }
   },
   "default_view": "last30_vs_prev30",
   "periods": {
     "last30": {
-      "end": "2026-12-05",
+      "end": "2026-12-06",
       "label": "Last 30 days",
       "metrics": {
-        "active_users": "5413",
+        "active_users": "5404",
         "ecommerce_purchases": "119",
         "key_events": "119",
-        "sessions": "6082",
-        "total_revenue": "18580.211719"
+        "sessions": "6086",
+        "total_revenue": "16198.821719"
       },
-      "start": "2026-11-06"
+      "start": "2026-11-07"
     },
     "lastMonth": {
       "end": "2026-11-30",
@@ -47,7 +47,7 @@
         "ecommerce_purchases": "154",
         "key_events": "154",
         "sessions": "5906",
-        "total_revenue": "20530.598477"
+        "total_revenue": "20530.598477000003"
       },
       "start": "2026-11-01"
     },
@@ -59,21 +59,21 @@
         "ecommerce_purchases": "531",
         "key_events": "531",
         "sessions": "16744",
-        "total_revenue": "78293.921393"
+        "total_revenue": "78293.921392999982"
       },
       "start": "2026-07-01"
     },
     "prev30": {
-      "end": "2026-11-05",
+      "end": "2026-11-06",
       "label": "Previous 30 days",
       "metrics": {
-        "active_users": "3792",
-        "ecommerce_purchases": "219",
-        "key_events": "219",
-        "sessions": "4713",
-        "total_revenue": "34015.649145999996"
+        "active_users": "3736",
+        "ecommerce_purchases": "218",
+        "key_events": "218",
+        "sessions": "4707",
+        "total_revenue": "36153.909145999991"
       },
-      "start": "2026-10-07"
+      "start": "2026-10-08"
     },
     "prevMonth": {
       "end": "2026-10-31",
@@ -95,22 +95,22 @@
         "ecommerce_purchases": "1387",
         "key_events": "1387",
         "sessions": "49692",
-        "total_revenue": "161822.44182199996"
+        "total_revenue": "161822.441822"
       },
       "start": "2026-04-01"
     },
     "ytd": {
-      "end": "2026-12-05",
+      "end": "2026-12-06",
       "label": "Year to Date",
       "metrics": {
-        "active_users": "79052",
-        "ecommerce_purchases": "3025",
-        "key_events": "3025",
-        "sessions": "100708",
-        "total_revenue": "445354.05229699973"
+        "active_users": "79122",
+        "ecommerce_purchases": "3028",
+        "key_events": "3028",
+        "sessions": "100790",
+        "total_revenue": "445507.88229699992"
       },
       "start": "2026-01-01"
     }
   },
-  "updatedAt": "2026-12-06T18:27:27.305381+00:00"
+  "updatedAt": "2026-12-07T23:30:26.689372+00:00"
 }
