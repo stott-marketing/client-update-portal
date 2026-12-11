@@ -1,16 +1,16 @@
 {
   "metrics": {
-    "active_users": "28483",
+    "active_users": "28525",
     "ecommerce_purchases": "92",
-    "engagement_rate": "0.39025967726287875",
+    "engagement_rate": "0.39170164675492414",
     "key_events": "92",
-    "new_users": "28687",
-    "sessions": "30923",
+    "new_users": "28735",
+    "sessions": "30970",
     "total_purchasers": "92",
     "total_revenue": "29808"
   },
   "period": {
-    "end": "2026-12-08",
+    "end": "2026-12-10",
     "start": "2026-04-01"
   },
   "property_id": "534063449",
@@ -60,16 +60,16 @@
       {
         "metricValues": [
           {
-            "value": "28483"
+            "value": "28525"
           },
           {
-            "value": "30923"
+            "value": "30970"
           },
           {
-            "value": "28687"
+            "value": "28735"
           },
           {
-            "value": "0.39025967726287875"
+            "value": "0.39170164675492414"
           },
           {
             "value": "92"
