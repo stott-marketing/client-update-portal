@@ -41,10 +41,10 @@
         ],
         "metricValues": [
           {
-            "value": "37592"
+            "value": "37615"
           },
           {
-            "value": "24962"
+            "value": "24971"
           },
           {
             "value": "0"
@@ -62,10 +62,10 @@
         ],
         "metricValues": [
           {
-            "value": "26049"
+            "value": "26069"
           },
           {
-            "value": "24851"
+            "value": "24864"
           },
           {
             "value": "0"
@@ -83,10 +83,10 @@
         ],
         "metricValues": [
           {
-            "value": "24979"
+            "value": "24995"
           },
           {
-            "value": "24793"
+            "value": "24807"
           },
           {
             "value": "0"
@@ -104,10 +104,10 @@
         ],
         "metricValues": [
           {
-            "value": "14074"
+            "value": "14101"
           },
           {
-            "value": "9821"
+            "value": "9835"
           },
           {
             "value": "0"
@@ -125,10 +125,10 @@
         ],
         "metricValues": [
           {
-            "value": "5359"
+            "value": "5394"
           },
           {
-            "value": "2420"
+            "value": "2443"
           },
           {
             "value": "0"
@@ -146,10 +146,10 @@
         ],
         "metricValues": [
           {
-            "value": "3637"
+            "value": "3658"
           },
           {
-            "value": "1342"
+            "value": "1353"
           },
           {
             "value": "0"
@@ -188,10 +188,10 @@
         ],
         "metricValues": [
           {
-            "value": "2996"
+            "value": "3003"
           },
           {
-            "value": "2140"
+            "value": "2146"
           },
           {
             "value": "0"
@@ -209,10 +209,10 @@
         ],
         "metricValues": [
           {
-            "value": "2335"
+            "value": "2357"
           },
           {
-            "value": "1999"
+            "value": "2021"
           },
           {
             "value": "0"
@@ -272,10 +272,10 @@
         ],
         "metricValues": [
           {
-            "value": "1877"
+            "value": "1899"
           },
           {
-            "value": "1875"
+            "value": "1897"
           },
           {
             "value": "0"
@@ -314,10 +314,10 @@
         ],
         "metricValues": [
           {
-            "value": "1444"
+            "value": "1450"
           },
           {
-            "value": "861"
+            "value": "866"
           },
           {
             "value": "0"
@@ -335,10 +335,10 @@
         ],
         "metricValues": [
           {
-            "value": "1015"
+            "value": "1016"
           },
           {
-            "value": "730"
+            "value": "731"
           },
           {
             "value": "0"
@@ -356,10 +356,10 @@
         ],
         "metricValues": [
           {
-            "value": "964"
+            "value": "972"
           },
           {
-            "value": "610"
+            "value": "615"
           },
           {
             "value": "0"
@@ -440,10 +440,10 @@
         ],
         "metricValues": [
           {
-            "value": "221"
+            "value": "222"
           },
           {
-            "value": "212"
+            "value": "213"
           },
           {
             "value": "0"
@@ -461,10 +461,10 @@
         ],
         "metricValues": [
           {
-            "value": "182"
+            "value": "183"
           },
           {
-            "value": "159"
+            "value": "160"
           },
           {
             "value": "0"
@@ -482,10 +482,10 @@
         ],
         "metricValues": [
           {
-            "value": "155"
+            "value": "156"
           },
           {
-            "value": "150"
+            "value": "151"
           },
           {
             "value": "0"
@@ -1653,10 +1653,10 @@
         ],
         "metricValues": [
           {
-            "value": "8599"
+            "value": "8615"
           },
           {
-            "value": "7048"
+            "value": "7059"
           },
           {
             "value": "0"
@@ -1677,10 +1677,34 @@
         ],
         "metricValues": [
           {
-            "value": "2400"
+            "value": "2402"
           },
           {
-            "value": "1665"
+            "value": "1666"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "shop.airocide.com"
+          },
+          {
+            "value": "/"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1841"
+          },
+          {
+            "value": "1114"
           },
           {
             "value": "0"
@@ -1741,30 +1765,6 @@
       {
         "dimensionValues": [
           {
-            "value": "shop.airocide.com"
-          },
-          {
-            "value": "/"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "1827"
-          },
-          {
-            "value": "1101"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
             "value": "www.airocide.com"
           },
           {
@@ -1773,10 +1773,10 @@
         ],
         "metricValues": [
           {
-            "value": "1788"
+            "value": "1789"
           },
           {
-            "value": "1322"
+            "value": "1323"
           },
           {
             "value": "0"
@@ -1821,10 +1821,10 @@
         ],
         "metricValues": [
           {
-            "value": "1632"
+            "value": "1633"
           },
           {
-            "value": "1112"
+            "value": "1113"
           },
           {
             "value": "0"
@@ -2157,10 +2157,10 @@
         ],
         "metricValues": [
           {
-            "value": "682"
+            "value": "685"
           },
           {
-            "value": "454"
+            "value": "457"
           },
           {
             "value": "0"
@@ -2181,10 +2181,10 @@
         ],
         "metricValues": [
           {
-            "value": "517"
+            "value": "519"
           },
           {
-            "value": "360"
+            "value": "362"
           },
           {
             "value": "0"
@@ -2205,10 +2205,10 @@
         ],
         "metricValues": [
           {
-            "value": "441"
+            "value": "442"
           },
           {
-            "value": "310"
+            "value": "311"
           },
           {
             "value": "0"
@@ -2301,10 +2301,10 @@
         ],
         "metricValues": [
           {
-            "value": "209"
+            "value": "212"
           },
           {
-            "value": "166"
+            "value": "168"
           },
           {
             "value": "0"
@@ -2349,10 +2349,10 @@
         ],
         "metricValues": [
           {
-            "value": "190"
+            "value": "191"
           },
           {
-            "value": "139"
+            "value": "140"
           },
           {
             "value": "0"
@@ -2373,10 +2373,10 @@
         ],
         "metricValues": [
           {
-            "value": "144"
+            "value": "145"
           },
           {
-            "value": "144"
+            "value": "145"
           },
           {
             "value": "0"
@@ -2397,10 +2397,34 @@
         ],
         "metricValues": [
           {
-            "value": "132"
+            "value": "136"
           },
           {
-            "value": "95"
+            "value": "99"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "shop.airocide.com"
+          },
+          {
+            "value": "/products/aps-300rck"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "130"
+          },
+          {
+            "value": "107"
           },
           {
             "value": "0"
@@ -2425,30 +2449,6 @@
           },
           {
             "value": "129"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "shop.airocide.com"
-          },
-          {
-            "value": "/products/aps-300rck"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "129"
-          },
-          {
-            "value": "106"
           },
           {
             "value": "0"
@@ -2557,15 +2557,15 @@
       {
         "dimensionValues": [
           {
-            "value": "airocide.com"
+            "value": "shop.airocide.com"
           },
           {
-            "value": "/collections/air-purifiers"
+            "value": "/account/login"
           }
         ],
         "metricValues": [
           {
-            "value": "95"
+            "value": "96"
           },
           {
             "value": "76"
@@ -2581,10 +2581,10 @@
       {
         "dimensionValues": [
           {
-            "value": "shop.airocide.com"
+            "value": "airocide.com"
           },
           {
-            "value": "/account/login"
+            "value": "/collections/air-purifiers"
           }
         ],
         "metricValues": [
@@ -2592,7 +2592,7 @@
             "value": "95"
           },
           {
-            "value": "75"
+            "value": "76"
           },
           {
             "value": "0"
@@ -2685,10 +2685,10 @@
         ],
         "metricValues": [
           {
-            "value": "82"
+            "value": "83"
           },
           {
-            "value": "61"
+            "value": "62"
           },
           {
             "value": "0"
@@ -2757,10 +2757,10 @@
         ],
         "metricValues": [
           {
-            "value": "73"
+            "value": "75"
           },
           {
-            "value": "61"
+            "value": "63"
           },
           {
             "value": "0"
@@ -3093,10 +3093,10 @@
         ],
         "metricValues": [
           {
-            "value": "29"
+            "value": "30"
           },
           {
-            "value": "28"
+            "value": "29"
           },
           {
             "value": "0"
@@ -4072,6 +4072,30 @@
             "value": "www.airocide.com"
           },
           {
+            "value": "/airocide-acquires-kes-technologies-replacement-lamp-business/"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "11"
+          },
+          {
+            "value": "5"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "www.airocide.com"
+          },
+          {
             "value": "/how-does-scientific-airs-proprietary-3-stage-air-sanitizer-technology-work/"
           }
         ],
@@ -4297,30 +4321,6 @@
           },
           {
             "value": "9"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "www.airocide.com"
-          },
-          {
-            "value": "/airocide-acquires-kes-technologies-replacement-lamp-business/"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "9"
-          },
-          {
-            "value": "3"
           },
           {
             "value": "0"
@@ -4624,6 +4624,30 @@
             "value": "shop.airocide.com"
           },
           {
+            "value": "/account/register"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "7"
+          },
+          {
+            "value": "6"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "shop.airocide.com"
+          },
+          {
             "value": "/blogs/news/airocide-in-dialysis-centers"
           }
         ],
@@ -4753,30 +4777,6 @@
           },
           {
             "value": "6"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "shop.airocide.com"
-          },
-          {
-            "value": "/account/register"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "6"
-          },
-          {
-            "value": "5"
           },
           {
             "value": "0"
@@ -8892,10 +8892,10 @@
         ],
         "metricValues": [
           {
-            "value": "26563"
+            "value": "26660"
           },
           {
-            "value": "24964"
+            "value": "24974"
           },
           {
             "value": "0"
@@ -8919,10 +8919,10 @@
         ],
         "metricValues": [
           {
-            "value": "2908"
+            "value": "2924"
           },
           {
-            "value": "2421"
+            "value": "2444"
           },
           {
             "value": "70"
@@ -9184,7 +9184,7 @@
     ]
   },
   "period": {
-    "end": "2026-12-10",
+    "end": "2026-12-11",
     "start": "2026-04-01"
   },
   "property_id": "534063449"
