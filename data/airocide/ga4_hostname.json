@@ -41,7 +41,7 @@
         ],
         "metricValues": [
           {
-            "value": "37623"
+            "value": "37626"
           },
           {
             "value": "24980"
@@ -62,7 +62,7 @@
         ],
         "metricValues": [
           {
-            "value": "26077"
+            "value": "26080"
           },
           {
             "value": "24876"
@@ -83,7 +83,7 @@
         ],
         "metricValues": [
           {
-            "value": "25002"
+            "value": "25005"
           },
           {
             "value": "24820"
@@ -104,10 +104,10 @@
         ],
         "metricValues": [
           {
-            "value": "14108"
+            "value": "14112"
           },
           {
-            "value": "9837"
+            "value": "9839"
           },
           {
             "value": "0"
@@ -125,10 +125,10 @@
         ],
         "metricValues": [
           {
-            "value": "5407"
+            "value": "5419"
           },
           {
-            "value": "2454"
+            "value": "2463"
           },
           {
             "value": "0"
@@ -146,10 +146,10 @@
         ],
         "metricValues": [
           {
-            "value": "3663"
+            "value": "3668"
           },
           {
-            "value": "1357"
+            "value": "1360"
           },
           {
             "value": "0"
@@ -188,10 +188,10 @@
         ],
         "metricValues": [
           {
-            "value": "3005"
+            "value": "3006"
           },
           {
-            "value": "2148"
+            "value": "2149"
           },
           {
             "value": "0"
@@ -209,10 +209,10 @@
         ],
         "metricValues": [
           {
-            "value": "2368"
+            "value": "2379"
           },
           {
-            "value": "2032"
+            "value": "2041"
           },
           {
             "value": "0"
@@ -272,10 +272,10 @@
         ],
         "metricValues": [
           {
-            "value": "1910"
+            "value": "1919"
           },
           {
-            "value": "1908"
+            "value": "1917"
           },
           {
             "value": "0"
@@ -314,10 +314,10 @@
         ],
         "metricValues": [
           {
-            "value": "1452"
+            "value": "1456"
           },
           {
-            "value": "868"
+            "value": "871"
           },
           {
             "value": "0"
@@ -356,10 +356,10 @@
         ],
         "metricValues": [
           {
-            "value": "974"
+            "value": "980"
           },
           {
-            "value": "617"
+            "value": "621"
           },
           {
             "value": "0"
@@ -419,10 +419,10 @@
         ],
         "metricValues": [
           {
-            "value": "258"
+            "value": "261"
           },
           {
-            "value": "166"
+            "value": "168"
           },
           {
             "value": "0"
@@ -545,10 +545,10 @@
         ],
         "metricValues": [
           {
-            "value": "93"
+            "value": "94"
           },
           {
-            "value": "74"
+            "value": "75"
           },
           {
             "value": "0"
@@ -1640,7 +1640,7 @@
         "type": "TYPE_CURRENCY"
       }
     ],
-    "rowCount": 555,
+    "rowCount": 556,
     "rows": [
       {
         "dimensionValues": [
@@ -1653,10 +1653,10 @@
         ],
         "metricValues": [
           {
-            "value": "8618"
+            "value": "8619"
           },
           {
-            "value": "7060"
+            "value": "7062"
           },
           {
             "value": "0"
@@ -1701,10 +1701,10 @@
         ],
         "metricValues": [
           {
-            "value": "1848"
+            "value": "1849"
           },
           {
-            "value": "1122"
+            "value": "1123"
           },
           {
             "value": "0"
@@ -2181,10 +2181,10 @@
         ],
         "metricValues": [
           {
-            "value": "519"
+            "value": "523"
           },
           {
-            "value": "362"
+            "value": "365"
           },
           {
             "value": "0"
@@ -2301,7 +2301,7 @@
         ],
         "metricValues": [
           {
-            "value": "214"
+            "value": "215"
           },
           {
             "value": "170"
@@ -2373,10 +2373,10 @@
         ],
         "metricValues": [
           {
-            "value": "146"
+            "value": "147"
           },
           {
-            "value": "146"
+            "value": "147"
           },
           {
             "value": "0"
@@ -2733,10 +2733,10 @@
         ],
         "metricValues": [
           {
-            "value": "75"
+            "value": "76"
           },
           {
-            "value": "69"
+            "value": "70"
           },
           {
             "value": "0"
@@ -2821,18 +2821,18 @@
       {
         "dimensionValues": [
           {
-            "value": "www.airocide.com"
+            "value": "shop.airocide.com"
           },
           {
-            "value": "/order"
+            "value": "/collections/air-purifiers"
           }
         ],
         "metricValues": [
           {
-            "value": "62"
+            "value": "65"
           },
           {
-            "value": "58"
+            "value": "65"
           },
           {
             "value": "0"
@@ -2845,18 +2845,18 @@
       {
         "dimensionValues": [
           {
-            "value": "shop.airocide.com"
+            "value": "www.airocide.com"
           },
           {
-            "value": "/collections/air-purifiers"
+            "value": "/order"
           }
         ],
         "metricValues": [
           {
-            "value": "61"
+            "value": "62"
           },
           {
-            "value": "61"
+            "value": "58"
           },
           {
             "value": "0"
@@ -3184,7 +3184,7 @@
             "value": "www.airocide.com"
           },
           {
-            "value": "/understanding-ethylene-gas-its-impact-on-produce-storage/"
+            "value": "/choosing-the-right-air-purifier-for-the-classroom/"
           }
         ],
         "metricValues": [
@@ -3192,7 +3192,7 @@
             "value": "25"
           },
           {
-            "value": "25"
+            "value": "24"
           },
           {
             "value": "0"
@@ -3208,15 +3208,15 @@
             "value": "www.airocide.com"
           },
           {
-            "value": "/choosing-the-right-air-purifier-for-the-classroom/"
+            "value": "/understanding-ethylene-gas-its-impact-on-produce-storage/"
           }
         ],
         "metricValues": [
           {
-            "value": "24"
+            "value": "25"
           },
           {
-            "value": "23"
+            "value": "25"
           },
           {
             "value": "0"
@@ -8892,7 +8892,7 @@
         ],
         "metricValues": [
           {
-            "value": "26645"
+            "value": "26667"
           },
           {
             "value": "24983"
@@ -8919,10 +8919,10 @@
         ],
         "metricValues": [
           {
-            "value": "2944"
+            "value": "2953"
           },
           {
-            "value": "2456"
+            "value": "2465"
           },
           {
             "value": "70"
@@ -9184,7 +9184,7 @@
     ]
   },
   "period": {
-    "end": "2026-12-12",
+    "end": "2026-12-13",
     "start": "2026-04-01"
   },
   "property_id": "534063449"
