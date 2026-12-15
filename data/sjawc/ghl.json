@@ -5,38 +5,38 @@
   },
   "metrics": {
     "by_pipeline": {
-      "Appointment Pipeline": 10,
-      "Contact Form ~ New Client": 13,
-      "Facebook Form Submission": 25
+      "Appointment Pipeline": 12,
+      "Contact Form ~ New Client": 15,
+      "Facebook Form Submission": 28
     },
     "by_source": {
-      "Boulevard Appointment": 21,
-      "Facebook": 16,
-      "Unknown": 11
+      "Boulevard Appointment": 24,
+      "Facebook": 19,
+      "Unknown": 12
     },
     "by_stage": {
-      "Appointment Confirmed": 10,
-      "Clicked Trigger Link": 10,
-      "Completed Website Contact Us": 13,
+      "Appointment Confirmed": 12,
+      "Clicked Trigger Link": 12,
+      "Completed Website Contact Us": 15,
       "Direct communication to lead": 13,
-      "Submitted Form on Facebook": 2
+      "Submitted Form on Facebook": 3
     },
     "by_status": {
-      "open": 48
+      "open": 55
     },
     "facebook_rolling_30": {
       "appointment_stage_opportunities": 0,
       "by_stage": {
-        "Clicked Trigger Link": 10,
+        "Clicked Trigger Link": 12,
         "Direct communication to lead": 13,
-        "Submitted Form on Facebook": 2
+        "Submitted Form on Facebook": 3
       },
-      "opportunities": 25
+      "opportunities": 28
     },
-    "rolling_30_opportunities": 48
+    "rolling_30_opportunities": 55
   },
   "period": {
-    "end": "2026-12-06",
-    "start": "2026-11-07"
+    "end": "2026-12-14",
+    "start": "2026-11-15"
   }
 }

@@ -1,80 +1,80 @@
 {
   "channels": [
     {
-      "active_users": "1689",
+      "active_users": "1727",
       "channel": "Direct",
-      "sessions": "1728"
+      "sessions": "1771"
     },
     {
-      "active_users": "578",
+      "active_users": "516",
       "channel": "Unassigned",
-      "sessions": "784"
+      "sessions": "653"
     },
     {
-      "active_users": "131",
+      "active_users": "135",
       "channel": "Organic Search",
-      "sessions": "183"
+      "sessions": "195"
     },
     {
-      "active_users": "94",
+      "active_users": "96",
       "channel": "SMS",
-      "sessions": "145"
+      "sessions": "150"
     },
     {
-      "active_users": "114",
-      "channel": "Organic Social",
-      "sessions": "130"
-    },
-    {
-      "active_users": "117",
+      "active_users": "111",
       "channel": "Paid Search",
-      "sessions": "127"
+      "sessions": "123"
     },
     {
-      "active_users": "30",
+      "active_users": "103",
+      "channel": "Organic Social",
+      "sessions": "121"
+    },
+    {
+      "active_users": "32",
       "channel": "Email",
-      "sessions": "57"
+      "sessions": "61"
     },
     {
-      "active_users": "38",
+      "active_users": "34",
       "channel": "Cross-network",
-      "sessions": "40"
+      "sessions": "37"
     },
     {
-      "active_users": "22",
+      "active_users": "26",
+      "channel": "Paid Social",
+      "sessions": "26"
+    },
+    {
+      "active_users": "23",
       "channel": "Referral",
       "sessions": "26"
     },
     {
-      "active_users": "25",
-      "channel": "Paid Social",
-      "sessions": "25"
-    },
-    {
-      "active_users": "19",
+      "active_users": "16",
       "channel": "Paid Other",
-      "sessions": "19"
+      "sessions": "16"
     },
     {
-      "active_users": "11",
+      "active_users": "9",
       "channel": "AI Assistant",
-      "sessions": "11"
+      "sessions": "12"
     }
   ],
   "client_slug": "st-johns-aesthetics",
   "period": {
-    "end": "2026-12-06",
+    "end": "2026-12-14",
     "label": "Rolling 30 days",
     "metrics": {
-      "active_users": "2829",
-      "engagement_rate": "0.23471518043543096",
-      "key_events": "398",
-      "new_users": "2250",
-      "sessions": "3353",
-      "total_revenue": "24380"
+      "active_users": "2781",
+      "engagement_rate": "0.25038880248833595",
+      "key_events": "408",
+      "new_users": "2262",
+      "sessions": "3215",
+      "total_revenue": "26765"
     },
-    "start": "2026-11-07"
+    "start": "2026-11-15"
   },
   "scope": "rolling_30_days_only",
-  "updatedAt": "2026-12-07T21:03:55.752649+00:00"
+  "updatedAt": "2026-12-15T04:08:18.378247+00:00"
 }

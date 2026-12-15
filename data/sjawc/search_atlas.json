@@ -1,5 +1,5 @@
 {
-  "ai_summary": "PRIORITY: Technical issues detected: OTTO has a score of 70 and 1.1K findings. ACTION: Fix technical SEO issues using OTTO",
+  "ai_summary": "PRIORITY: Technical issues detected: OTTO score 70 with 1.1K findings ACTION: Fix technical SEO issues using OTTO; AI brand visibility declining",
   "domain": "sjawc.com",
   "metrics": {
     "backlinks": 380,
@@ -25,6 +25,6 @@
     "traffic_change_percent": null
   },
   "project_id": 104277,
-  "retrieved_at": "2026-12-07T21:03:56.078141+00:00",
+  "retrieved_at": "2026-12-15T04:08:18.936741+00:00",
   "scope": "Latest Search Atlas project snapshot; comparison periods not supplied"
 }
