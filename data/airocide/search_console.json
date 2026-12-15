@@ -3,130 +3,130 @@
     "responseAggregationType": "byPage",
     "rows": [
       {
-        "clicks": 1170,
-        "ctr": 0.04021033096195484,
-        "impressions": 29097,
+        "clicks": 1172,
+        "ctr": 0.040038261820169445,
+        "impressions": 29272,
         "keys": [
           "https://www.airocide.com/"
         ],
-        "position": 7.509296491047187
+        "position": 7.549467067504783
       },
       {
-        "clicks": 116,
-        "ctr": 0.010730804810360777,
-        "impressions": 10810,
+        "clicks": 117,
+        "ctr": 0.010789376613795648,
+        "impressions": 10844,
         "keys": [
           "https://www.airocide.com/airocide-air-purifiers/"
         ],
-        "position": 5.326456984273821
+        "position": 5.333364072298045
       },
       {
-        "clicks": 105,
-        "ctr": 0.020278099652375436,
-        "impressions": 5178,
+        "clicks": 106,
+        "ctr": 0.02032988108937476,
+        "impressions": 5214,
         "keys": [
           "https://www.airocide.com/cannabis/"
         ],
-        "position": 12.952877558903051
+        "position": 12.95205216724204
       },
       {
         "clicks": 39,
-        "ctr": 0.008308478909245846,
-        "impressions": 4694,
+        "ctr": 0.008296107211231652,
+        "impressions": 4701,
         "keys": [
           "https://www.airocide.com/post-harvest-preservation-cold-storage/"
         ],
-        "position": 7.596080102258202
+        "position": 7.604764943629015
       },
       {
         "clicks": 38,
-        "ctr": 0.01441031475161168,
-        "impressions": 2637,
+        "ctr": 0.014366729678638942,
+        "impressions": 2645,
         "keys": [
           "https://www.airocide.com/contact/"
         ],
-        "position": 6.142965491088358
+        "position": 6.131568998109641
       },
       {
         "clicks": 35,
-        "ctr": 0.009266613714588298,
-        "impressions": 3777,
+        "ctr": 0.009254362771020624,
+        "impressions": 3782,
         "keys": [
           "https://www.airocide.com/air-purifier-maintenance-kits/"
         ],
-        "position": 5.180566587238549
+        "position": 5.183500793231095
       },
       {
         "clicks": 34,
-        "ctr": 0.01121002307945928,
-        "impressions": 3033,
+        "ctr": 0.011176857330703484,
+        "impressions": 3042,
         "keys": [
           "https://www.airocide.com/far-222/"
         ],
-        "position": 10.312891526541378
+        "position": 10.36094674556213
       },
       {
         "clicks": 31,
-        "ctr": 0.005116355834296088,
-        "impressions": 6059,
+        "ctr": 0.005067015364498202,
+        "impressions": 6118,
         "keys": [
           "https://www.airocide.com/healthcare/"
         ],
-        "position": 13.527149694669088
+        "position": 13.55933311539719
       },
       {
         "clicks": 27,
-        "ctr": 0.006261595547309833,
-        "impressions": 4312,
+        "ctr": 0.006244218316373728,
+        "impressions": 4324,
         "keys": [
           "https://www.airocide.com/airocide-mobile/"
         ],
-        "position": 6.474721706864564
+        "position": 6.502081406105458
       },
       {
         "clicks": 17,
-        "ctr": 0.007969995311767463,
-        "impressions": 2133,
+        "ctr": 0.00792910447761194,
+        "impressions": 2144,
         "keys": [
           "https://www.airocide.com/airocide-defender/"
         ],
-        "position": 7.481950304735115
+        "position": 7.4528917910447765
       }
     ]
   },
   "period": {
-    "end": "2026-12-13",
+    "end": "2026-12-14",
     "start": "2026-04-01"
   },
   "queries": {
     "responseAggregationType": "byProperty",
     "rows": [
       {
-        "clicks": 389,
-        "ctr": 0.16854419410745233,
-        "impressions": 2308,
+        "clicks": 390,
+        "ctr": 0.16817593790426907,
+        "impressions": 2319,
         "keys": [
           "airocide"
         ],
-        "position": 2.6772097053726167
+        "position": 2.6727037516170764
       },
       {
-        "clicks": 209,
-        "ctr": 0.3235294117647059,
-        "impressions": 646,
+        "clicks": 210,
+        "ctr": 0.32407407407407407,
+        "impressions": 648,
         "keys": [
           "airocide systems"
         ],
-        "position": 5.842105263157895
+        "position": 5.827160493827161
       },
       {
         "clicks": 191,
-        "ctr": 0.16479723899913717,
-        "impressions": 1159,
+        "ctr": 0.16352739726027396,
+        "impressions": 1168,
         "keys": [
           "airocide air purifier"
         ],
-        "position": 2.576358930112166
+        "position": 2.6215753424657535
       },
       {
         "clicks": 13,
@@ -198,10 +198,10 @@
     "responseAggregationType": "byProperty",
     "rows": [
       {
-        "clicks": 1713,
-        "ctr": 0.023384707793537466,
-        "impressions": 73253,
-        "position": 12.218844279415178
+        "clicks": 1719,
+        "ctr": 0.023293945471299256,
+        "impressions": 73796,
+        "position": 12.253604531410916
       }
     ]
   }
