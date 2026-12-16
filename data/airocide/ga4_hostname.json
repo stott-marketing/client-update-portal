@@ -41,10 +41,10 @@
         ],
         "metricValues": [
           {
-            "value": "37648"
+            "value": "37663"
           },
           {
-            "value": "24990"
+            "value": "24999"
           },
           {
             "value": "0"
@@ -62,10 +62,10 @@
         ],
         "metricValues": [
           {
-            "value": "26095"
+            "value": "26109"
           },
           {
-            "value": "24888"
+            "value": "24901"
           },
           {
             "value": "0"
@@ -83,10 +83,10 @@
         ],
         "metricValues": [
           {
-            "value": "25016"
+            "value": "25030"
           },
           {
-            "value": "24833"
+            "value": "24848"
           },
           {
             "value": "0"
@@ -104,10 +104,10 @@
         ],
         "metricValues": [
           {
-            "value": "14137"
+            "value": "14154"
           },
           {
-            "value": "9850"
+            "value": "9861"
           },
           {
             "value": "0"
@@ -125,10 +125,10 @@
         ],
         "metricValues": [
           {
-            "value": "5453"
+            "value": "5464"
           },
           {
-            "value": "2483"
+            "value": "2491"
           },
           {
             "value": "0"
@@ -146,10 +146,10 @@
         ],
         "metricValues": [
           {
-            "value": "3689"
+            "value": "3693"
           },
           {
-            "value": "1369"
+            "value": "1370"
           },
           {
             "value": "0"
@@ -188,10 +188,10 @@
         ],
         "metricValues": [
           {
-            "value": "3010"
+            "value": "3014"
           },
           {
-            "value": "2151"
+            "value": "2155"
           },
           {
             "value": "0"
@@ -209,10 +209,10 @@
         ],
         "metricValues": [
           {
-            "value": "2403"
+            "value": "2411"
           },
           {
-            "value": "2061"
+            "value": "2069"
           },
           {
             "value": "0"
@@ -272,10 +272,10 @@
         ],
         "metricValues": [
           {
-            "value": "1938"
+            "value": "1945"
           },
           {
-            "value": "1936"
+            "value": "1943"
           },
           {
             "value": "0"
@@ -314,10 +314,10 @@
         ],
         "metricValues": [
           {
-            "value": "1466"
+            "value": "1468"
           },
           {
-            "value": "878"
+            "value": "879"
           },
           {
             "value": "0"
@@ -335,10 +335,10 @@
         ],
         "metricValues": [
           {
-            "value": "1016"
+            "value": "1019"
           },
           {
-            "value": "731"
+            "value": "733"
           },
           {
             "value": "0"
@@ -356,10 +356,10 @@
         ],
         "metricValues": [
           {
-            "value": "982"
+            "value": "984"
           },
           {
-            "value": "623"
+            "value": "625"
           },
           {
             "value": "0"
@@ -461,10 +461,10 @@
         ],
         "metricValues": [
           {
-            "value": "185"
+            "value": "186"
           },
           {
-            "value": "161"
+            "value": "162"
           },
           {
             "value": "0"
@@ -1640,7 +1640,7 @@
         "type": "TYPE_CURRENCY"
       }
     ],
-    "rowCount": 557,
+    "rowCount": 558,
     "rows": [
       {
         "dimensionValues": [
@@ -1653,10 +1653,10 @@
         ],
         "metricValues": [
           {
-            "value": "8631"
+            "value": "8641"
           },
           {
-            "value": "7071"
+            "value": "7080"
           },
           {
             "value": "0"
@@ -1677,10 +1677,10 @@
         ],
         "metricValues": [
           {
-            "value": "2402"
+            "value": "2404"
           },
           {
-            "value": "1666"
+            "value": "1668"
           },
           {
             "value": "0"
@@ -1701,10 +1701,10 @@
         ],
         "metricValues": [
           {
-            "value": "1863"
+            "value": "1868"
           },
           {
-            "value": "1135"
+            "value": "1139"
           },
           {
             "value": "0"
@@ -1893,10 +1893,10 @@
         ],
         "metricValues": [
           {
-            "value": "1468"
+            "value": "1469"
           },
           {
-            "value": "1023"
+            "value": "1024"
           },
           {
             "value": "0"
@@ -2181,10 +2181,10 @@
         ],
         "metricValues": [
           {
-            "value": "523"
+            "value": "524"
           },
           {
-            "value": "365"
+            "value": "366"
           },
           {
             "value": "0"
@@ -2277,10 +2277,10 @@
         ],
         "metricValues": [
           {
-            "value": "311"
+            "value": "312"
           },
           {
-            "value": "180"
+            "value": "181"
           },
           {
             "value": "0"
@@ -2373,10 +2373,10 @@
         ],
         "metricValues": [
           {
-            "value": "147"
+            "value": "148"
           },
           {
-            "value": "147"
+            "value": "148"
           },
           {
             "value": "0"
@@ -2413,10 +2413,10 @@
       {
         "dimensionValues": [
           {
-            "value": "www.airocide.com"
+            "value": "shop.airocide.com"
           },
           {
-            "value": "/banana-shelf-life-extended-118-percent-dod-validated-case-study/"
+            "value": "/products/aps-300rck"
           }
         ],
         "metricValues": [
@@ -2424,7 +2424,7 @@
             "value": "131"
           },
           {
-            "value": "130"
+            "value": "108"
           },
           {
             "value": "0"
@@ -2437,18 +2437,18 @@
       {
         "dimensionValues": [
           {
-            "value": "shop.airocide.com"
+            "value": "www.airocide.com"
           },
           {
-            "value": "/products/aps-300rck"
+            "value": "/banana-shelf-life-extended-118-percent-dod-validated-case-study/"
           }
         ],
         "metricValues": [
           {
-            "value": "130"
+            "value": "131"
           },
           {
-            "value": "107"
+            "value": "130"
           },
           {
             "value": "0"
@@ -2541,10 +2541,10 @@
         ],
         "metricValues": [
           {
-            "value": "98"
+            "value": "99"
           },
           {
-            "value": "77"
+            "value": "78"
           },
           {
             "value": "0"
@@ -2829,10 +2829,10 @@
         ],
         "metricValues": [
           {
-            "value": "66"
+            "value": "67"
           },
           {
-            "value": "66"
+            "value": "67"
           },
           {
             "value": "0"
@@ -3117,10 +3117,10 @@
         ],
         "metricValues": [
           {
-            "value": "29"
+            "value": "30"
           },
           {
-            "value": "27"
+            "value": "28"
           },
           {
             "value": "0"
@@ -8895,7 +8895,7 @@
             "value": "26674"
           },
           {
-            "value": "24993"
+            "value": "25001"
           },
           {
             "value": "0"
@@ -8919,10 +8919,10 @@
         ],
         "metricValues": [
           {
-            "value": "2982"
+            "value": "2988"
           },
           {
-            "value": "2485"
+            "value": "2493"
           },
           {
             "value": "70"
@@ -9184,7 +9184,7 @@
     ]
   },
   "period": {
-    "end": "2026-12-14",
+    "end": "2026-12-15",
     "start": "2026-04-01"
   },
   "property_id": "534063449"
