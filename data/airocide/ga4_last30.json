@@ -1,11 +1,11 @@
 {
   "metrics": {
-    "active_users": "747",
+    "active_users": "751",
     "ecommerce_purchases": "7",
-    "engagement_rate": "0.42601431980906923",
+    "engagement_rate": "0.42704626334519574",
     "key_events": "7",
-    "new_users": "723",
-    "sessions": "838",
+    "new_users": "727",
+    "sessions": "843",
     "total_purchasers": "7",
     "total_revenue": "2130"
   },
@@ -60,16 +60,16 @@
       {
         "metricValues": [
           {
-            "value": "747"
+            "value": "751"
           },
           {
-            "value": "838"
+            "value": "843"
           },
           {
-            "value": "723"
+            "value": "727"
           },
           {
-            "value": "0.42601431980906923"
+            "value": "0.42704626334519574"
           },
           {
             "value": "7"

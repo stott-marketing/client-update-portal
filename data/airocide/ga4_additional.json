@@ -1,12 +1,12 @@
 {
   "corporate_or_legacy": {
     "metrics": {
-      "active_users": "6092",
+      "active_users": "6095",
       "ecommerce_purchases": "72",
-      "engagement_rate": "0.40116594360086766",
+      "engagement_rate": "0.40100216684723727",
       "key_events": "72",
-      "new_users": "6155",
-      "sessions": "7376",
+      "new_users": "6158",
+      "sessions": "7384",
       "total_purchasers": "72",
       "total_revenue": "23038"
     },
@@ -61,16 +61,16 @@
         {
           "metricValues": [
             {
-              "value": "6092"
+              "value": "6095"
             },
             {
-              "value": "7376"
+              "value": "7384"
             },
             {
-              "value": "6155"
+              "value": "6158"
             },
             {
-              "value": "0.40116594360086766"
+              "value": "0.40100216684723727"
             },
             {
               "value": "72"
