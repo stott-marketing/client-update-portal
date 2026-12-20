@@ -1,0 +1,341 @@
+{
+  "source": "GA4 Data API",
+  "property_id": "322064772",
+  "period": {
+    "start": "2026-11-19",
+    "end": "2026-12-18"
+  },
+  "previous_period": {
+    "start": "2026-10-20",
+    "end": "2026-11-18"
+  },
+  "metrics": {
+    "active_users": "738",
+    "new_users": "719",
+    "sessions": "919",
+    "engaged_sessions": "559",
+    "engagement_rate": "0.60826985854189342",
+    "average_engagement_time": "109.61325644178456",
+    "key_events": "1"
+  },
+  "previous_metrics": {
+    "active_users": "698",
+    "new_users": "684",
+    "sessions": "799",
+    "engaged_sessions": "484",
+    "engagement_rate": "0.60575719649561954",
+    "average_engagement_time": "120.81790227659576",
+    "key_events": "1"
+  },
+  "channels": {
+    "dimensionHeaders": [
+      {
+        "name": "sessionDefaultChannelGroup"
+      }
+    ],
+    "metricHeaders": [
+      {
+        "name": "sessions",
+        "type": "TYPE_INTEGER"
+      },
+      {
+        "name": "activeUsers",
+        "type": "TYPE_INTEGER"
+      },
+      {
+        "name": "keyEvents",
+        "type": "TYPE_FLOAT"
+      }
+    ],
+    "rows": [
+      {
+        "dimensionValues": [
+          {
+            "value": "Organic Search"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "553"
+          },
+          {
+            "value": "412"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Direct"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "302"
+          },
+          {
+            "value": "269"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "AI Assistant"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "28"
+          },
+          {
+            "value": "27"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Referral"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "10"
+          },
+          {
+            "value": "9"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Unassigned"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "10"
+          },
+          {
+            "value": "10"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Paid Search"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "9"
+          },
+          {
+            "value": "9"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Organic Social"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "8"
+          },
+          {
+            "value": "8"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "rowCount": 7,
+    "metadata": {
+      "currencyCode": "USD",
+      "timeZone": "America/New_York"
+    },
+    "kind": "analyticsData#runReport"
+  },
+  "landing_pages": {
+    "dimensionHeaders": [
+      {
+        "name": "landingPagePlusQueryString"
+      }
+    ],
+    "metricHeaders": [
+      {
+        "name": "sessions",
+        "type": "TYPE_INTEGER"
+      },
+      {
+        "name": "activeUsers",
+        "type": "TYPE_INTEGER"
+      },
+      {
+        "name": "keyEvents",
+        "type": "TYPE_FLOAT"
+      }
+    ],
+    "rows": [
+      {
+        "dimensionValues": [
+          {
+            "value": "/"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "898"
+          },
+          {
+            "value": "732"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "(not set)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "15"
+          },
+          {
+            "value": "12"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/?fbclid=IwVERFWAVqiKVleHRuA2FlbQIxMABwZG9mBWZkaWQWUSd6EOhfyVJ7k6gNRZwP9kchweLOiXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9PfvzQMbTu9J90GfmEzsJJ8tgShHV4huYNZ51ctAlDsKsy0AtxLNAD-lMMxQ_aem_zQbdi9NpBgZC8l6Cgq7E7w"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "2"
+          },
+          {
+            "value": "2"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "//checkout/"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/?fbclid=IwY2xjawWKZMBleHRuA2FlbQIxMQBwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH7WHAa7M06zJNcdnGAW9JvPuuMqnI0B-MYbP_5mfL8jtm_u4D9JPRksJih2J_aem_wVVuxILDBmYBPPhsPLMEEQ"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-uYHBaQOMN4V5gPdtNMuRgRn5NhWDqwPimZq8lHcMvXkTGCKnwT4OJtHtnpQ_aem_VwxN9DZuPW7bLwgki3JaCg"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR8iRU4FUFLT7UYUOcgXJj9kfmCKK1WzYPBWZZubyqI3SKHSkjb21MMx9zDAGA_aem_k4EZb5x5OfgoouC_GA85hQ"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "rowCount": 7,
+    "metadata": {
+      "currencyCode": "USD",
+      "timeZone": "America/New_York"
+    },
+    "kind": "analyticsData#runReport"
+  },
+  "retrieved_at": "2026-12-20T03:04:50.147849+00:00"
+}

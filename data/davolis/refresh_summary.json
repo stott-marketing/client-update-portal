@@ -1,0 +1,19 @@
+{
+  "client_slug": "davolis",
+  "status": "ok",
+  "period": {
+    "start": "2026-11-19",
+    "end": "2026-12-18"
+  },
+  "previous_period": {
+    "start": "2026-10-20",
+    "end": "2026-11-18"
+  },
+  "refreshed": {
+    "ga4": "ok",
+    "google_ads": "ok",
+    "search_console": "ok",
+    "historical_monthly": "ok"
+  },
+  "retrieved_at": "2026-12-20T03:06:58.932713+00:00"
+}

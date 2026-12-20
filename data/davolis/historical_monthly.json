@@ -1,0 +1,691 @@
+{
+  "2025": [
+    {
+      "label": "2025-01",
+      "period": {
+        "label": "2025-01",
+        "start": "2025-01-01",
+        "end": "2025-01-31"
+      },
+      "ga4": {
+        "active_users": "439",
+        "sessions": "550",
+        "key_events": "20",
+        "engagement_rate": "0.87818181818181817"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": null,
+        "impressions": null,
+        "ctr": null,
+        "position": null
+      }
+    },
+    {
+      "label": "2025-02",
+      "period": {
+        "label": "2025-02",
+        "start": "2025-02-01",
+        "end": "2025-02-28"
+      },
+      "ga4": {
+        "active_users": "390",
+        "sessions": "497",
+        "key_events": "18",
+        "engagement_rate": "0.87122736418511071"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": null,
+        "impressions": null,
+        "ctr": null,
+        "position": null
+      }
+    },
+    {
+      "label": "2025-03",
+      "period": {
+        "label": "2025-03",
+        "start": "2025-03-01",
+        "end": "2025-03-31"
+      },
+      "ga4": {
+        "active_users": "480",
+        "sessions": "629",
+        "key_events": "26",
+        "engagement_rate": "0.91414944356120831"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": null,
+        "impressions": null,
+        "ctr": null,
+        "position": null
+      }
+    },
+    {
+      "label": "2025-04",
+      "period": {
+        "label": "2025-04",
+        "start": "2025-04-01",
+        "end": "2025-04-30"
+      },
+      "ga4": {
+        "active_users": "367",
+        "sessions": "485",
+        "key_events": "13",
+        "engagement_rate": "0.89896907216494848"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": null,
+        "impressions": null,
+        "ctr": null,
+        "position": null
+      }
+    },
+    {
+      "label": "2025-05",
+      "period": {
+        "label": "2025-05",
+        "start": "2025-05-01",
+        "end": "2025-05-31"
+      },
+      "ga4": {
+        "active_users": "366",
+        "sessions": "496",
+        "key_events": "5",
+        "engagement_rate": "0.86895161290322576"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": null,
+        "impressions": null,
+        "ctr": null,
+        "position": null
+      }
+    },
+    {
+      "label": "2025-06",
+      "period": {
+        "label": "2025-06",
+        "start": "2025-06-01",
+        "end": "2025-06-30"
+      },
+      "ga4": {
+        "active_users": "524",
+        "sessions": "679",
+        "key_events": "13",
+        "engagement_rate": "0.90132547864506629"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": null,
+        "impressions": null,
+        "ctr": null,
+        "position": null
+      }
+    },
+    {
+      "label": "2025-07",
+      "period": {
+        "label": "2025-07",
+        "start": "2025-07-01",
+        "end": "2025-07-31"
+      },
+      "ga4": {
+        "active_users": "497",
+        "sessions": "624",
+        "key_events": "17",
+        "engagement_rate": "0.90384615384615385"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": null,
+        "impressions": null,
+        "ctr": null,
+        "position": null
+      }
+    },
+    {
+      "label": "2025-08",
+      "period": {
+        "label": "2025-08",
+        "start": "2025-08-01",
+        "end": "2025-08-31"
+      },
+      "ga4": {
+        "active_users": "434",
+        "sessions": "531",
+        "key_events": "14",
+        "engagement_rate": "0.89077212806026362"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 164,
+        "impressions": 2599,
+        "ctr": 0.06310119276644863,
+        "position": 8.440169295883031
+      }
+    },
+    {
+      "label": "2025-09",
+      "period": {
+        "label": "2025-09",
+        "start": "2025-09-01",
+        "end": "2025-09-30"
+      },
+      "ga4": {
+        "active_users": "345",
+        "sessions": "438",
+        "key_events": "6",
+        "engagement_rate": "0.89269406392694062"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 192,
+        "impressions": 2821,
+        "ctr": 0.06806097128677774,
+        "position": 7.948954271534917
+      }
+    },
+    {
+      "label": "2025-10",
+      "period": {
+        "label": "2025-10",
+        "start": "2025-10-01",
+        "end": "2025-10-31"
+      },
+      "ga4": {
+        "active_users": "412",
+        "sessions": "526",
+        "key_events": "8",
+        "engagement_rate": "0.870722433460076"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 190,
+        "impressions": 2986,
+        "ctr": 0.06363027461486939,
+        "position": 6.823509711989283
+      }
+    },
+    {
+      "label": "2025-11",
+      "period": {
+        "label": "2025-11",
+        "start": "2025-11-01",
+        "end": "2025-11-30"
+      },
+      "ga4": {
+        "active_users": "421",
+        "sessions": "507",
+        "key_events": "12",
+        "engagement_rate": "0.92504930966469423"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 206,
+        "impressions": 3197,
+        "ctr": 0.06443540819518298,
+        "position": 7.6240225211135435
+      }
+    },
+    {
+      "label": "2025-12",
+      "period": {
+        "label": "2025-12",
+        "start": "2025-12-01",
+        "end": "2025-12-31"
+      },
+      "ga4": {
+        "active_users": "544",
+        "sessions": "636",
+        "key_events": "9",
+        "engagement_rate": "0.87578616352201255"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 341,
+        "impressions": 4676,
+        "ctr": 0.07292557741659537,
+        "position": 7.188408896492729
+      }
+    }
+  ],
+  "2026": [
+    {
+      "label": "2026-01",
+      "period": {
+        "label": "2026-01",
+        "start": "2026-01-01",
+        "end": "2026-01-31"
+      },
+      "ga4": {
+        "active_users": "455",
+        "sessions": "602",
+        "key_events": "14",
+        "engagement_rate": "0.867109634551495"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 279,
+        "impressions": 4551,
+        "ctr": 0.061305207646671064,
+        "position": 7.6051417270929464
+      }
+    },
+    {
+      "label": "2026-02",
+      "period": {
+        "label": "2026-02",
+        "start": "2026-02-01",
+        "end": "2026-02-28"
+      },
+      "ga4": {
+        "active_users": "483",
+        "sessions": "617",
+        "key_events": "14",
+        "engagement_rate": "0.90113452188006482"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 280,
+        "impressions": 4117,
+        "ctr": 0.0680106873937333,
+        "position": 7.009472917172698
+      }
+    },
+    {
+      "label": "2026-03",
+      "period": {
+        "label": "2026-03",
+        "start": "2026-03-01",
+        "end": "2026-03-31"
+      },
+      "ga4": {
+        "active_users": "580",
+        "sessions": "714",
+        "key_events": "18",
+        "engagement_rate": "0.907563025210084"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 320,
+        "impressions": 5211,
+        "ctr": 0.06140855881788524,
+        "position": 7.079447322970639
+      }
+    },
+    {
+      "label": "2026-04",
+      "period": {
+        "label": "2026-04",
+        "start": "2026-04-01",
+        "end": "2026-04-30"
+      },
+      "ga4": {
+        "active_users": "585",
+        "sessions": "748",
+        "key_events": "19",
+        "engagement_rate": "0.88636363636363635"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 331,
+        "impressions": 5651,
+        "ctr": 0.05857370376924438,
+        "position": 6.698637409308087
+      }
+    },
+    {
+      "label": "2026-05",
+      "period": {
+        "label": "2026-05",
+        "start": "2026-05-01",
+        "end": "2026-05-31"
+      },
+      "ga4": {
+        "active_users": "713",
+        "sessions": "884",
+        "key_events": "21",
+        "engagement_rate": "0.90723981900452488"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 410,
+        "impressions": 7596,
+        "ctr": 0.05397577672459189,
+        "position": 5.30608214849921
+      }
+    },
+    {
+      "label": "2026-06",
+      "period": {
+        "label": "2026-06",
+        "start": "2026-06-01",
+        "end": "2026-06-30"
+      },
+      "ga4": {
+        "active_users": "194",
+        "sessions": "241",
+        "key_events": "4",
+        "engagement_rate": "0.93360995850622408"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 431,
+        "impressions": 6017,
+        "ctr": 0.07163038058833306,
+        "position": 5.972577696526508
+      }
+    },
+    {
+      "label": "2026-07",
+      "period": {
+        "label": "2026-07",
+        "start": "2026-07-01",
+        "end": "2026-07-31"
+      },
+      "ga4": {},
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 406,
+        "impressions": 5463,
+        "ctr": 0.07431814021599853,
+        "position": 5.514918542925133
+      }
+    },
+    {
+      "label": "2026-08",
+      "period": {
+        "label": "2026-08",
+        "start": "2026-08-01",
+        "end": "2026-08-31"
+      },
+      "ga4": {
+        "active_users": "349",
+        "sessions": "431",
+        "key_events": "1",
+        "engagement_rate": "0.51276102088167053"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 0.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": null,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 472,
+        "impressions": 5819,
+        "ctr": 0.081113593400928,
+        "position": 5.892421378243684
+      }
+    },
+    {
+      "label": "2026-09",
+      "period": {
+        "label": "2026-09",
+        "start": "2026-09-01",
+        "end": "2026-09-30"
+      },
+      "ga4": {
+        "active_users": "619",
+        "sessions": "773",
+        "key_events": "0",
+        "engagement_rate": "0.58990944372574383"
+      },
+      "google_ads": {
+        "cost": 0.0,
+        "impressions": 300.0,
+        "clicks": 0.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": 0.0,
+        "avg_cpc": null,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 347,
+        "impressions": 6818,
+        "ctr": 0.050894690525080666,
+        "position": 5.357142857142857
+      }
+    },
+    {
+      "label": "2026-10",
+      "period": {
+        "label": "2026-10",
+        "start": "2026-10-01",
+        "end": "2026-10-31"
+      },
+      "ga4": {
+        "active_users": "696",
+        "sessions": "826",
+        "key_events": "1",
+        "engagement_rate": "0.59564164648910412"
+      },
+      "google_ads": {
+        "cost": 15.548968,
+        "impressions": 6353.0,
+        "clicks": 58.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": 0.009129545096804659,
+        "avg_cpc": 0.2680856551724138,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 402,
+        "impressions": 6156,
+        "ctr": 0.06530214424951267,
+        "position": 5.201429499675114
+      }
+    },
+    {
+      "label": "2026-11",
+      "period": {
+        "label": "2026-11",
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "ga4": {
+        "active_users": "733",
+        "sessions": "883",
+        "key_events": "0",
+        "engagement_rate": "0.60475651189127977"
+      },
+      "google_ads": {
+        "cost": 22.573899,
+        "impressions": 4280.0,
+        "clicks": 58.0,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "ctr": 0.013551401869158878,
+        "avg_cpc": 0.38920515517241383,
+        "cost_per_conversion": null
+      },
+      "search_console": {
+        "clicks": 405,
+        "impressions": 6471,
+        "ctr": 0.06258692628650904,
+        "position": 4.316334415082677
+      }
+    }
+  ]
+}

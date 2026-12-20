@@ -1,0 +1,16 @@
+{
+  "client_slug": "davolis",
+  "display_name": "Davoli's House of Cards",
+  "website": "https://www.davolishouseofcards.com",
+  "production_url": "https://clients.stott.marketing/davolis",
+  "timezone": "America/New_York",
+  "ga4_account_id": "233746548",
+  "ga4_property_id": "322064772",
+  "trackyourgrade_ga4_property_id": "536935009",
+  "google_ads_customer_id": "1698641196",
+  "google_ads_manager_customer_id": "3617662494",
+  "google_profile": "stott-primary",
+  "reporting_window": "last_30_completed_days",
+  "status": "local_draft",
+  "summary_approval_required": true
+}
