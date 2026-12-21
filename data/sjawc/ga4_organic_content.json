@@ -28,16 +28,16 @@
       {
         "metricValues": [
           {
-            "value": "393"
+            "value": "406"
           },
           {
-            "value": "359"
+            "value": "369"
           },
           {
-            "value": "0.016528925619834711"
+            "value": "0.01876675603217158"
           },
           {
-            "value": "363"
+            "value": "373"
           }
         ]
       }
@@ -84,13 +84,13 @@
         ],
         "metricValues": [
           {
-            "value": "101"
+            "value": "104"
           },
           {
-            "value": "100"
+            "value": "102"
           },
           {
-            "value": "0.01"
+            "value": "0.0196078431372549"
           }
         ]
       },
@@ -126,13 +126,13 @@
         ],
         "metricValues": [
           {
-            "value": "71"
+            "value": "72"
           },
           {
-            "value": "71"
+            "value": "72"
           },
           {
-            "value": "0.014084507042253521"
+            "value": "0.027777777777777776"
           }
         ]
       },
@@ -147,13 +147,13 @@
         ],
         "metricValues": [
           {
-            "value": "47"
+            "value": "49"
           },
           {
-            "value": "47"
+            "value": "49"
           },
           {
-            "value": "0.0425531914893617"
+            "value": "0.061224489795918366"
           }
         ]
       },
@@ -168,13 +168,13 @@
         ],
         "metricValues": [
           {
-            "value": "35"
+            "value": "36"
           },
           {
-            "value": "35"
+            "value": "36"
           },
           {
-            "value": "0.028571428571428571"
+            "value": "0.027777777777777776"
           }
         ]
       },
@@ -189,13 +189,13 @@
         ],
         "metricValues": [
           {
-            "value": "9"
+            "value": "13"
           },
           {
-            "value": "8"
+            "value": "12"
           },
           {
-            "value": "0.1111111111111111"
+            "value": "0.076923076923076927"
           }
         ]
       },
@@ -210,13 +210,13 @@
         ],
         "metricValues": [
           {
-            "value": "6"
+            "value": "8"
           },
           {
-            "value": "3"
+            "value": "5"
           },
           {
-            "value": "0.66666666666666663"
+            "value": "0.4"
           }
         ]
       },
@@ -356,16 +356,16 @@
       {
         "metricValues": [
           {
-            "value": "195"
+            "value": "169"
           },
           {
-            "value": "135"
+            "value": "117"
           },
           {
-            "value": "0.75384615384615383"
+            "value": "0.73964497041420119"
           },
           {
-            "value": "29"
+            "value": "18"
           }
         ]
       }
@@ -400,7 +400,7 @@
         "type": "TYPE_FLOAT"
       }
     ],
-    "rowCount": 21,
+    "rowCount": 19,
     "rows": [
       {
         "dimensionValues": [
@@ -410,16 +410,16 @@
         ],
         "metricValues": [
           {
-            "value": "147"
+            "value": "121"
           },
           {
-            "value": "114"
+            "value": "98"
           },
           {
-            "value": "0.8231292517006803"
+            "value": "0.81818181818181823"
           },
           {
-            "value": "20"
+            "value": "11"
           }
         ]
       },
@@ -468,63 +468,21 @@
       {
         "dimensionValues": [
           {
-            "value": "/services"
+            "value": "/pdo-threads"
           }
         ],
         "metricValues": [
+          {
+            "value": "5"
+          },
           {
             "value": "4"
           },
           {
-            "value": "2"
-          },
-          {
-            "value": "0.5"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "/blog/what-is-zo-skin-health"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "3"
+            "value": "0.6"
           },
           {
             "value": "2"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "/contact-us"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "3"
-          },
-          {
-            "value": "3"
-          },
-          {
-            "value": "1"
-          },
-          {
-            "value": "4"
           }
         ]
       },
@@ -536,13 +494,13 @@
         ],
         "metricValues": [
           {
-            "value": "3"
+            "value": "4"
           },
           {
             "value": "2"
           },
           {
-            "value": "0.66666666666666663"
+            "value": "0.25"
           },
           {
             "value": "0"
@@ -552,7 +510,7 @@
       {
         "dimensionValues": [
           {
-            "value": "/pdo-threads"
+            "value": "/blog/the-ultimate-guide-to-attiva-rf-skin-treatments"
           }
         ],
         "metricValues": [
@@ -560,13 +518,34 @@
             "value": "3"
           },
           {
-            "value": "2"
+            "value": "3"
           },
           {
-            "value": "0.66666666666666663"
+            "value": "0"
           },
           {
-            "value": "2"
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/services"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "3"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0.33333333333333331"
+          },
+          {
+            "value": "0"
           }
         ]
       },
@@ -636,7 +615,28 @@
       {
         "dimensionValues": [
           {
-            "value": "/blog/the-ultimate-guide-to-attiva-rf-skin-treatments"
+            "value": "/blog/what-is-zo-skin-health"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "2"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/contact-us"
           }
         ],
         "metricValues": [
@@ -647,17 +647,17 @@
             "value": "2"
           },
           {
-            "value": "0"
+            "value": "1"
           },
           {
-            "value": "0"
+            "value": "2"
           }
         ]
       }
     ]
   },
   "period": {
-    "end": "2026-12-14",
-    "start": "2026-11-15"
+    "end": "2026-12-20",
+    "start": "2026-11-21"
   }
 }

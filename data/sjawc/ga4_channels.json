@@ -33,13 +33,13 @@
       ],
       "metricValues": [
         {
-          "value": "1771"
+          "value": "2089"
         },
         {
-          "value": "1727"
+          "value": "2045"
         },
         {
-          "value": "184"
+          "value": "206"
         }
       ]
     },
@@ -51,31 +51,13 @@
       ],
       "metricValues": [
         {
-          "value": "653"
+          "value": "688"
         },
         {
-          "value": "516"
+          "value": "578"
         },
         {
-          "value": "22"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "Organic Search"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "195"
-        },
-        {
-          "value": "135"
-        },
-        {
-          "value": "29"
+          "value": "23"
         }
       ]
     },
@@ -87,31 +69,31 @@
       ],
       "metricValues": [
         {
-          "value": "150"
+          "value": "236"
         },
         {
-          "value": "96"
+          "value": "144"
         },
         {
-          "value": "17"
+          "value": "20"
         }
       ]
     },
     {
       "dimensionValues": [
         {
-          "value": "Paid Search"
+          "value": "Organic Search"
         }
       ],
       "metricValues": [
         {
-          "value": "123"
+          "value": "169"
         },
         {
-          "value": "111"
+          "value": "117"
         },
         {
-          "value": "56"
+          "value": "18"
         }
       ]
     },
@@ -123,13 +105,31 @@
       ],
       "metricValues": [
         {
-          "value": "121"
+          "value": "130"
         },
         {
-          "value": "103"
+          "value": "113"
         },
         {
-          "value": "38"
+          "value": "36"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "Paid Search"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "105"
+        },
+        {
+          "value": "97"
+        },
+        {
+          "value": "55"
         }
       ]
     },
@@ -141,49 +141,13 @@
       ],
       "metricValues": [
         {
-          "value": "61"
+          "value": "95"
         },
         {
-          "value": "32"
+          "value": "58"
         },
         {
-          "value": "5"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "Cross-network"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "37"
-        },
-        {
-          "value": "34"
-        },
-        {
-          "value": "33"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "Paid Social"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "26"
-        },
-        {
-          "value": "26"
-        },
-        {
-          "value": "10"
+          "value": "6"
         }
       ]
     },
@@ -195,13 +159,49 @@
       ],
       "metricValues": [
         {
-          "value": "26"
+          "value": "37"
         },
         {
-          "value": "23"
+          "value": "33"
         },
         {
-          "value": "6"
+          "value": "7"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "Paid Social"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "35"
+        },
+        {
+          "value": "35"
+        },
+        {
+          "value": "11"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "Cross-network"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "33"
+        },
+        {
+          "value": "30"
+        },
+        {
+          "value": "35"
         }
       ]
     },
@@ -213,10 +213,10 @@
       ],
       "metricValues": [
         {
-          "value": "16"
+          "value": "15"
         },
         {
-          "value": "16"
+          "value": "15"
         },
         {
           "value": "8"
@@ -231,10 +231,10 @@
       ],
       "metricValues": [
         {
-          "value": "12"
+          "value": "9"
         },
         {
-          "value": "9"
+          "value": "6"
         },
         {
           "value": "0"

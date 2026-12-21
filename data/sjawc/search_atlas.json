@@ -1,5 +1,5 @@
 {
-  "ai_summary": "PRIORITY: Technical issues detected: OTTO score 70 with 1.1K findings ACTION: Fix technical SEO issues using OTTO; AI brand visibility declining",
+  "ai_summary": "PRIORITY: Technical SEO needs attention: 1K OTTO issues and a score of 67. ACTION: Fix technical issues with OTTO; score below 70, prioritize technical fixes",
   "domain": "sjawc.com",
   "metrics": {
     "backlinks": 380,
@@ -9,11 +9,11 @@
     "keyword_count": 225,
     "keyword_count_change": null,
     "keyword_count_change_percent": null,
-    "llm_current_mentions": 350,
-    "llm_previous_mentions": 419,
+    "llm_current_mentions": 226,
+    "llm_previous_mentions": 388,
     "organic_traffic": 267,
-    "otto_score": 45,
-    "otto_total_deployed_fixes": 418,
+    "otto_score": 46,
+    "otto_total_deployed_fixes": 416,
     "otto_total_time_saved": "17 days",
     "refdomain_count": 266,
     "refdomain_lost_count": null,
@@ -25,6 +25,6 @@
     "traffic_change_percent": null
   },
   "project_id": 104277,
-  "retrieved_at": "2026-12-15T04:08:18.936741+00:00",
+  "retrieved_at": "2026-12-21T17:18:48.043639+00:00",
   "scope": "Latest Search Atlas project snapshot; comparison periods not supplied"
 }

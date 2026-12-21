@@ -1,80 +1,80 @@
 {
   "channels": [
     {
-      "active_users": "1727",
+      "active_users": "2045",
       "channel": "Direct",
-      "sessions": "1771"
+      "sessions": "2089"
     },
     {
-      "active_users": "516",
+      "active_users": "578",
       "channel": "Unassigned",
-      "sessions": "653"
+      "sessions": "688"
     },
     {
-      "active_users": "135",
-      "channel": "Organic Search",
-      "sessions": "195"
-    },
-    {
-      "active_users": "96",
+      "active_users": "144",
       "channel": "SMS",
-      "sessions": "150"
+      "sessions": "236"
     },
     {
-      "active_users": "111",
-      "channel": "Paid Search",
-      "sessions": "123"
+      "active_users": "117",
+      "channel": "Organic Search",
+      "sessions": "169"
     },
     {
-      "active_users": "103",
+      "active_users": "113",
       "channel": "Organic Social",
-      "sessions": "121"
+      "sessions": "130"
     },
     {
-      "active_users": "32",
+      "active_users": "97",
+      "channel": "Paid Search",
+      "sessions": "105"
+    },
+    {
+      "active_users": "58",
       "channel": "Email",
-      "sessions": "61"
+      "sessions": "95"
     },
     {
-      "active_users": "34",
-      "channel": "Cross-network",
+      "active_users": "33",
+      "channel": "Referral",
       "sessions": "37"
     },
     {
-      "active_users": "26",
+      "active_users": "35",
       "channel": "Paid Social",
-      "sessions": "26"
+      "sessions": "35"
     },
     {
-      "active_users": "23",
-      "channel": "Referral",
-      "sessions": "26"
+      "active_users": "30",
+      "channel": "Cross-network",
+      "sessions": "33"
     },
     {
-      "active_users": "16",
+      "active_users": "15",
       "channel": "Paid Other",
-      "sessions": "16"
+      "sessions": "15"
     },
     {
-      "active_users": "9",
+      "active_users": "6",
       "channel": "AI Assistant",
-      "sessions": "12"
+      "sessions": "9"
     }
   ],
   "client_slug": "st-johns-aesthetics",
   "period": {
-    "end": "2026-12-14",
+    "end": "2026-12-20",
     "label": "Rolling 30 days",
     "metrics": {
-      "active_users": "2781",
-      "engagement_rate": "0.25038880248833595",
-      "key_events": "408",
-      "new_users": "2262",
-      "sessions": "3215",
-      "total_revenue": "26765"
+      "active_users": "3222",
+      "engagement_rate": "0.24169435215946844",
+      "key_events": "425",
+      "new_users": "2635",
+      "sessions": "3612",
+      "total_revenue": "28740"
     },
-    "start": "2026-11-15"
+    "start": "2026-11-21"
   },
   "scope": "rolling_30_days_only",
-  "updatedAt": "2026-12-15T04:08:18.378247+00:00"
+  "updatedAt": "2026-12-21T17:18:47.415962+00:00"
 }
