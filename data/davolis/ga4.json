@@ -2,30 +2,30 @@
   "source": "GA4 Data API",
   "property_id": "322064772",
   "period": {
-    "start": "2026-11-19",
-    "end": "2026-12-18"
+    "start": "2026-11-21",
+    "end": "2026-12-20"
   },
   "previous_period": {
-    "start": "2026-10-20",
-    "end": "2026-11-18"
+    "start": "2026-10-22",
+    "end": "2026-11-20"
   },
   "metrics": {
-    "active_users": "738",
-    "new_users": "719",
-    "sessions": "919",
-    "engaged_sessions": "559",
-    "engagement_rate": "0.60826985854189342",
-    "average_engagement_time": "109.61325644178456",
+    "active_users": "759",
+    "new_users": "742",
+    "sessions": "952",
+    "engaged_sessions": "574",
+    "engagement_rate": "0.6029411764705882",
+    "average_engagement_time": "113.37422966386555",
     "key_events": "1"
   },
   "previous_metrics": {
     "active_users": "698",
-    "new_users": "684",
-    "sessions": "799",
-    "engaged_sessions": "484",
-    "engagement_rate": "0.60575719649561954",
-    "average_engagement_time": "120.81790227659576",
-    "key_events": "1"
+    "new_users": "685",
+    "sessions": "805",
+    "engaged_sessions": "486",
+    "engagement_rate": "0.60372670807453421",
+    "average_engagement_time": "119.29991561118013",
+    "key_events": "0"
   },
   "channels": {
     "dimensionHeaders": [
@@ -56,10 +56,10 @@
         ],
         "metricValues": [
           {
-            "value": "553"
+            "value": "567"
           },
           {
-            "value": "412"
+            "value": "416"
           },
           {
             "value": "0"
@@ -74,10 +74,10 @@
         ],
         "metricValues": [
           {
-            "value": "302"
+            "value": "318"
           },
           {
-            "value": "269"
+            "value": "284"
           },
           {
             "value": "0"
@@ -92,31 +92,13 @@
         ],
         "metricValues": [
           {
-            "value": "28"
+            "value": "32"
           },
           {
-            "value": "27"
+            "value": "31"
           },
           {
             "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Referral"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "10"
-          },
-          {
-            "value": "9"
-          },
-          {
-            "value": "1"
           }
         ]
       },
@@ -128,28 +110,10 @@
         ],
         "metricValues": [
           {
-            "value": "10"
+            "value": "12"
           },
           {
-            "value": "10"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Paid Search"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "9"
-          },
-          {
-            "value": "9"
+            "value": "12"
           },
           {
             "value": "0"
@@ -164,10 +128,64 @@
         ],
         "metricValues": [
           {
-            "value": "8"
+            "value": "9"
+          },
+          {
+            "value": "9"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Referral"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "9"
           },
           {
             "value": "8"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Paid Search"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "4"
+          },
+          {
+            "value": "4"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Cross-network"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "2"
+          },
+          {
+            "value": "2"
           },
           {
             "value": "0"
@@ -175,7 +193,7 @@
         ]
       }
     ],
-    "rowCount": 7,
+    "rowCount": 8,
     "metadata": {
       "currencyCode": "USD",
       "timeZone": "America/New_York"
@@ -211,10 +229,10 @@
         ],
         "metricValues": [
           {
-            "value": "898"
+            "value": "928"
           },
           {
-            "value": "732"
+            "value": "755"
           },
           {
             "value": "0"
@@ -229,10 +247,10 @@
         ],
         "metricValues": [
           {
-            "value": "15"
+            "value": "17"
           },
           {
-            "value": "12"
+            "value": "14"
           },
           {
             "value": "0"
@@ -242,15 +260,15 @@
       {
         "dimensionValues": [
           {
-            "value": "/?fbclid=IwVERFWAVqiKVleHRuA2FlbQIxMABwZG9mBWZkaWQWUSd6EOhfyVJ7k6gNRZwP9kchweLOiXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9PfvzQMbTu9J90GfmEzsJJ8tgShHV4huYNZ51ctAlDsKsy0AtxLNAD-lMMxQ_aem_zQbdi9NpBgZC8l6Cgq7E7w"
+            "value": ""
           }
         ],
         "metricValues": [
           {
-            "value": "2"
+            "value": "3"
           },
           {
-            "value": "2"
+            "value": "0"
           },
           {
             "value": "0"
@@ -337,5 +355,5 @@
     },
     "kind": "analyticsData#runReport"
   },
-  "retrieved_at": "2026-12-20T03:04:50.147849+00:00"
+  "retrieved_at": "2026-12-21T16:28:48.050447+00:00"
 }

@@ -3,12 +3,12 @@
   "customer_id": "1698641196",
   "manager_customer_id": "3617662494",
   "period": {
-    "start": "2026-11-19",
-    "end": "2026-12-18"
+    "start": "2026-11-21",
+    "end": "2026-12-20"
   },
   "previous_period": {
-    "start": "2026-10-20",
-    "end": "2026-11-18"
+    "start": "2026-10-22",
+    "end": "2026-11-20"
   },
   "current": {
     "customer": {
@@ -19,13 +19,13 @@
       "timeZone": "America/New_York"
     },
     "metrics": {
-      "cost": 4.265743,
-      "impressions": 406.0,
-      "clicks": 10.0,
+      "cost": 1.441907,
+      "impressions": 350.0,
+      "clicks": 5.0,
       "conversions": 0.0,
       "conversion_value": 0.0,
-      "ctr": 0.024630541871921183,
-      "avg_cpc": 0.42657429999999996,
+      "ctr": 0.014285714285714285,
+      "avg_cpc": 0.2883814,
       "cost_per_conversion": null
     }
   },
@@ -38,13 +38,13 @@
       "timeZone": "America/New_York"
     },
     "metrics": {
-      "cost": 31.19851,
-      "impressions": 6474.0,
-      "clicks": 91.0,
+      "cost": 31.305895,
+      "impressions": 5066.0,
+      "clicks": 88.0,
       "conversions": 0.0,
       "conversion_value": 0.0,
-      "ctr": 0.014056224899598393,
-      "avg_cpc": 0.3428407692307692,
+      "ctr": 0.017370706671930518,
+      "avg_cpc": 0.35574880681818183,
       "cost_per_conversion": null
     }
   },
@@ -54,11 +54,11 @@
       "status": "ENABLED",
       "type": "SEARCH",
       "metrics": {
-        "clicks": "10",
+        "clicks": "5",
         "conversionsValue": 0,
         "conversions": 0,
-        "costMicros": "4265743",
-        "impressions": "406"
+        "costMicros": "1441907",
+        "impressions": "350"
       }
     }
   ],
@@ -75,10 +75,10 @@
             "id": "24155889803"
           },
           "metrics": {
-            "clicks": "10",
+            "clicks": "5",
             "conversions": 0,
-            "costMicros": "4265743",
-            "impressions": "406"
+            "costMicros": "1441907",
+            "impressions": "350"
           }
         }
       ]
@@ -117,7 +117,7 @@
             "clicks": "0",
             "conversions": 0,
             "costMicros": "0",
-            "impressions": "4"
+            "impressions": "3"
           },
           "searchTermView": {
             "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~Zm9vdGJhbGwgY2FyZHM",
@@ -137,51 +137,11 @@
             "clicks": "0",
             "conversions": 0,
             "costMicros": "0",
-            "impressions": "4"
+            "impressions": "3"
           },
           "searchTermView": {
             "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~c3BvcnRzIGNhcmRz",
             "searchTerm": "sports cards"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
-            "clicks": "1",
-            "conversions": 0,
-            "costMicros": "500000",
-            "impressions": "4"
-          },
-          "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~dG9wIDIwIGJhc2ViYWxsIGNhcmRzIHdvcnRoIG1vbmV5",
-            "searchTerm": "top 20 baseball cards worth money"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
-            "clicks": "1",
-            "conversions": 0,
-            "costMicros": "410000",
-            "impressions": "3"
-          },
-          "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~Y29sbGVjdGlibGUgaXRlbXM",
-            "searchTerm": "collectible items"
           }
         },
         {
@@ -254,6 +214,26 @@
             "name": "Ad group 1"
           },
           "metrics": {
+            "clicks": "0",
+            "conversions": 0,
+            "costMicros": "0",
+            "impressions": "2"
+          },
+          "searchTermView": {
+            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~dG9wIDIwIGJhc2ViYWxsIGNhcmRzIHdvcnRoIG1vbmV5",
+            "searchTerm": "top 20 baseball cards worth money"
+          }
+        },
+        {
+          "campaign": {
+            "resourceName": "customers/1698641196/campaigns/24155889803",
+            "name": "Campaign #1"
+          },
+          "adGroup": {
+            "resourceName": "customers/1698641196/adGroups/207843285548",
+            "name": "Ad group 1"
+          },
+          "metrics": {
             "clicks": "1",
             "conversions": 0,
             "costMicros": "290000",
@@ -280,48 +260,8 @@
             "impressions": "1"
           },
           "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~MjAyNiBjb3NtaWMgY2hyb21lIGJhc2ViYWxsIGhvYmJ5IGJveA",
-            "searchTerm": "2026 cosmic chrome baseball hobby box"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
-            "clicks": "0",
-            "conversions": 0,
-            "costMicros": "0",
-            "impressions": "1"
-          },
-          "searchTermView": {
             "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~MjAyNiBsZWFmIHJlZCBjYXJwZXQ",
             "searchTerm": "2026 leaf red carpet"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
-            "clicks": "0",
-            "conversions": 0,
-            "costMicros": "0",
-            "impressions": "1"
-          },
-          "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~MjAyNiB0b3BwcyBjaHJvbWU",
-            "searchTerm": "2026 topps chrome"
           }
         },
         {
@@ -434,46 +374,6 @@
             "name": "Ad group 1"
           },
           "metrics": {
-            "clicks": "1",
-            "conversions": 0,
-            "costMicros": "510000",
-            "impressions": "1"
-          },
-          "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~YmVzdCBjb2xsZWN0aWJsZXM",
-            "searchTerm": "best collectibles"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
-            "clicks": "0",
-            "conversions": 0,
-            "costMicros": "0",
-            "impressions": "1"
-          },
-          "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~Ymxleg",
-            "searchTerm": "blez"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
             "clicks": "0",
             "conversions": 0,
             "costMicros": "0",
@@ -540,28 +440,8 @@
             "impressions": "1"
           },
           "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~Y2FyZHMgbmVhciBtZQ",
-            "searchTerm": "cards near me"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
-            "clicks": "0",
-            "conversions": 0,
-            "costMicros": "0",
-            "impressions": "1"
-          },
-          "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~Y29vbCBjYXJkcw",
-            "searchTerm": "cool cards"
+            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~Y29sbGVjdGlibGUgaXRlbXM",
+            "searchTerm": "collectible items"
           }
         },
         {
@@ -720,26 +600,6 @@
             "impressions": "1"
           },
           "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~cG9rZXVubG9ja2Vk",
-            "searchTerm": "pokeunlocked"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
-            "clicks": "0",
-            "conversions": 0,
-            "costMicros": "0",
-            "impressions": "1"
-          },
-          "searchTermView": {
             "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~c3RhZGl1bSBjbHViIGJhc2tldGJhbGw",
             "searchTerm": "stadium club basketball"
           }
@@ -782,26 +642,6 @@
           "searchTermView": {
             "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~dG9wIG9mIHRoZSBzdGVwcyBjYXJkIHNob3A",
             "searchTerm": "top of the steps card shop"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
-            "clicks": "0",
-            "conversions": 0,
-            "costMicros": "0",
-            "impressions": "1"
-          },
-          "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~dG9wcCB0aWVyIGJyZWFrcw",
-            "searchTerm": "topp tier breaks"
           }
         },
         {
@@ -900,26 +740,6 @@
             "impressions": "1"
           },
           "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~dG9wcHMgY2hyb21lIGZvb3RiYWxsIDIwMjY",
-            "searchTerm": "topps chrome football 2026"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
-            "clicks": "0",
-            "conversions": 0,
-            "costMicros": "0",
-            "impressions": "1"
-          },
-          "searchTermView": {
             "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~dHJhZGluZyBjYXJkIHNob3Bz",
             "searchTerm": "trading card shops"
           }
@@ -954,46 +774,6 @@
             "name": "Ad group 1"
           },
           "metrics": {
-            "clicks": "1",
-            "conversions": 0,
-            "costMicros": "1220000",
-            "impressions": "1"
-          },
-          "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~dmludGFnZSBjb2xsZWN0YWJsZXM",
-            "searchTerm": "vintage collectables"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
-            "clicks": "0",
-            "conversions": 0,
-            "costMicros": "0",
-            "impressions": "1"
-          },
-          "searchTermView": {
-            "resourceName": "customers/1698641196/searchTermViews/24155889803~207843285548~d2UgdGhlIGhvYmJ5",
-            "searchTerm": "we the hobby"
-          }
-        },
-        {
-          "campaign": {
-            "resourceName": "customers/1698641196/campaigns/24155889803",
-            "name": "Campaign #1"
-          },
-          "adGroup": {
-            "resourceName": "customers/1698641196/adGroups/207843285548",
-            "name": "Ad group 1"
-          },
-          "metrics": {
             "clicks": "0",
             "conversions": 0,
             "costMicros": "0",
@@ -1015,10 +795,10 @@
             "name": "Campaign #1"
           },
           "metrics": {
-            "clicks": "5",
+            "clicks": "2",
             "conversions": 0,
-            "costMicros": "2224720",
-            "impressions": "287"
+            "costMicros": "320884",
+            "impressions": "246"
           },
           "geographicView": {
             "resourceName": "customers/1698641196/geographicViews/2840~AREA_OF_INTEREST",
@@ -1031,10 +811,10 @@
             "name": "Campaign #1"
           },
           "metrics": {
-            "clicks": "5",
+            "clicks": "3",
             "conversions": 0,
-            "costMicros": "2041023",
-            "impressions": "119"
+            "costMicros": "1121023",
+            "impressions": "104"
           },
           "geographicView": {
             "resourceName": "customers/1698641196/geographicViews/2840~LOCATION_OF_PRESENCE",
@@ -1055,7 +835,7 @@
             "clicks": "0",
             "conversions": 0,
             "costMicros": "0",
-            "impressions": "7"
+            "impressions": "3"
           },
           "segments": {
             "device": "DESKTOP"
@@ -1067,10 +847,10 @@
             "name": "Campaign #1"
           },
           "metrics": {
-            "clicks": "10",
+            "clicks": "5",
             "conversions": 0,
-            "costMicros": "4265743",
-            "impressions": "325"
+            "costMicros": "1441907",
+            "impressions": "279"
           },
           "segments": {
             "device": "MOBILE"
@@ -1085,7 +865,7 @@
             "clicks": "0",
             "conversions": 0,
             "costMicros": "0",
-            "impressions": "74"
+            "impressions": "68"
           },
           "segments": {
             "device": "TABLET"
@@ -1118,5 +898,5 @@
       ]
     }
   },
-  "retrieved_at": "2026-12-20T03:08:41.702242+00:00"
+  "retrieved_at": "2026-12-21T16:28:53.917930+00:00"
 }
