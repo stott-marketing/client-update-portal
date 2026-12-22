@@ -1,42 +1,42 @@
 {
   "cards": {
     "active_users": {
-      "last30": "800",
-      "mom": -7.9,
-      "prev30": "869",
-      "total_apr1_today": "28811"
+      "last30": "810",
+      "mom": 22.4,
+      "prev30": "662",
+      "total_apr1_today": "28861"
     },
     "engagement_rate": {
-      "last30": "0.39213483146067418",
-      "mom": -8.6,
-      "prev30": "0.42886812045690548",
-      "total_apr1_today": "0.3915548868329225"
+      "last30": "0.38666666666666666",
+      "mom": -13.1,
+      "prev30": "0.44504021447721182",
+      "total_apr1_today": "0.39201382223075448"
     },
     "key_events": {
-      "last30": "6",
-      "mom": -60.0,
-      "prev30": "15",
-      "total_apr1_today": "93"
+      "last30": "5",
+      "mom": -68.8,
+      "prev30": "16",
+      "total_apr1_today": "94"
     },
     "sessions": {
-      "last30": "890",
-      "mom": -7.6,
-      "prev30": "963",
-      "total_apr1_today": "31237"
+      "last30": "900",
+      "mom": 20.6,
+      "prev30": "746",
+      "total_apr1_today": "31254"
     }
   },
   "channels": [
     {
-      "active_users": "24374",
+      "active_users": "24418",
       "channel": "Direct",
       "key_events": "34",
-      "sessions": "25387"
+      "sessions": "25423"
     },
     {
-      "active_users": "2520",
+      "active_users": "2523",
       "channel": "Organic Search",
-      "key_events": "49",
-      "sessions": "3341"
+      "key_events": "50",
+      "sessions": "3349"
     },
     {
       "active_users": "675",
@@ -45,10 +45,10 @@
       "sessions": "709"
     },
     {
-      "active_users": "467",
+      "active_users": "469",
       "channel": "Referral",
       "key_events": "0",
-      "sessions": "637"
+      "sessions": "639"
     },
     {
       "active_users": "387",
@@ -57,10 +57,10 @@
       "sessions": "432"
     },
     {
-      "active_users": "192",
+      "active_users": "195",
       "channel": "Cross-network",
       "key_events": "3",
-      "sessions": "222"
+      "sessions": "225"
     },
     {
       "active_users": "132",
@@ -96,57 +96,57 @@
   "client_slug": "airocide-systems",
   "ga4_property_id": "534063449",
   "metrics_last30": {
-    "active_users": "800",
-    "ecommerce_purchases": "6",
-    "engagement_rate": "0.39213483146067418",
-    "key_events": "6",
-    "new_users": "777",
-    "sessions": "890",
-    "total_purchasers": "6",
+    "active_users": "810",
+    "ecommerce_purchases": "5",
+    "engagement_rate": "0.38666666666666666",
+    "key_events": "5",
+    "new_users": "787",
+    "sessions": "900",
+    "total_purchasers": "5",
     "total_revenue": "1334"
   },
   "metrics_prev30": {
-    "active_users": "869",
-    "ecommerce_purchases": "15",
-    "engagement_rate": "0.42886812045690548",
-    "key_events": "15",
-    "new_users": "851",
-    "sessions": "963",
-    "total_purchasers": "15",
-    "total_revenue": "4389"
+    "active_users": "662",
+    "ecommerce_purchases": "16",
+    "engagement_rate": "0.44504021447721182",
+    "key_events": "16",
+    "new_users": "643",
+    "sessions": "746",
+    "total_purchasers": "16",
+    "total_revenue": "4518"
   },
   "metrics_total_apr1_to_today": {
-    "active_users": "28811",
-    "ecommerce_purchases": "93",
-    "engagement_rate": "0.3915548868329225",
-    "key_events": "93",
-    "new_users": "29015",
-    "sessions": "31237",
-    "total_purchasers": "93",
-    "total_revenue": "30007"
+    "active_users": "28861",
+    "ecommerce_purchases": "94",
+    "engagement_rate": "0.39201382223075448",
+    "key_events": "94",
+    "new_users": "29049",
+    "sessions": "31254",
+    "total_purchasers": "94",
+    "total_revenue": "30405"
   },
   "mom_percent_last30_vs_prev30": {
-    "active_users": -7.9,
-    "ecommerce_purchases": -60.0,
-    "engagement_rate": -8.6,
-    "key_events": -60.0,
-    "new_users": -8.7,
-    "sessions": -7.6,
-    "total_purchasers": -60.0,
-    "total_revenue": -69.6
+    "active_users": 22.4,
+    "ecommerce_purchases": -68.8,
+    "engagement_rate": -13.1,
+    "key_events": -68.8,
+    "new_users": 22.4,
+    "sessions": 20.6,
+    "total_purchasers": -68.8,
+    "total_revenue": -70.5
   },
   "mom_period": {
     "last30": {
-      "end": "2026-12-20",
-      "start": "2026-11-21"
+      "end": "2026-12-21",
+      "start": "2026-11-22"
     },
     "prev30": {
-      "end": "2026-11-20",
-      "start": "2026-10-22"
+      "end": "2026-11-21",
+      "start": "2026-10-23"
     }
   },
   "period": {
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "start": "2026-04-01"
   },
   "search_atlas": {
@@ -173,13 +173,13 @@
     "traffic_change_percent": 0.0
   },
   "search_console": {
-    "clicks": 1773,
-    "impressions": 77905
+    "clicks": 1775,
+    "impressions": 78698
   },
-  "updatedAt": "2026-12-21T18:28:32.329241+00:00",
+  "updatedAt": "2026-12-22T16:25:34.563245+00:00",
   "window": {
-    "end": "2026-12-20",
-    "label": "Apr 1 -> 2026-12-20 (Live)",
+    "end": "2026-12-21",
+    "label": "Apr 1 -> 2026-12-21 (Live)",
     "mom_label": "MoM: Last 30 vs Prev 30",
     "start": "2026-04-01"
   }
