@@ -41,10 +41,10 @@
         ],
         "metricValues": [
           {
-            "value": "37790"
+            "value": "37809"
           },
           {
-            "value": "25073"
+            "value": "25077"
           },
           {
             "value": "0"
@@ -62,10 +62,10 @@
         ],
         "metricValues": [
           {
-            "value": "26203"
+            "value": "26212"
           },
           {
-            "value": "24974"
+            "value": "24977"
           },
           {
             "value": "0"
@@ -83,10 +83,10 @@
         ],
         "metricValues": [
           {
-            "value": "25111"
+            "value": "25116"
           },
           {
-            "value": "24931"
+            "value": "24934"
           },
           {
             "value": "0"
@@ -104,10 +104,10 @@
         ],
         "metricValues": [
           {
-            "value": "14235"
+            "value": "14252"
           },
           {
-            "value": "9888"
+            "value": "9890"
           },
           {
             "value": "0"
@@ -125,10 +125,10 @@
         ],
         "metricValues": [
           {
-            "value": "5629"
+            "value": "5658"
           },
           {
-            "value": "2609"
+            "value": "2632"
           },
           {
             "value": "0"
@@ -146,10 +146,10 @@
         ],
         "metricValues": [
           {
-            "value": "3782"
+            "value": "3792"
           },
           {
-            "value": "1420"
+            "value": "1428"
           },
           {
             "value": "0"
@@ -188,10 +188,10 @@
         ],
         "metricValues": [
           {
-            "value": "3043"
+            "value": "3053"
           },
           {
-            "value": "2172"
+            "value": "2174"
           },
           {
             "value": "0"
@@ -209,10 +209,31 @@
         ],
         "metricValues": [
           {
-            "value": "2528"
+            "value": "2549"
           },
           {
-            "value": "2182"
+            "value": "2203"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "shop.airocide.com"
+          },
+          {
+            "value": "first_visit"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "2078"
+          },
+          {
+            "value": "2076"
           },
           {
             "value": "0"
@@ -234,27 +255,6 @@
           },
           {
             "value": "1824"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "shop.airocide.com"
-          },
-          {
-            "value": "first_visit"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "2057"
-          },
-          {
-            "value": "2055"
           },
           {
             "value": "0"
@@ -314,10 +314,10 @@
         ],
         "metricValues": [
           {
-            "value": "1497"
+            "value": "1503"
           },
           {
-            "value": "903"
+            "value": "909"
           },
           {
             "value": "0"
@@ -335,10 +335,10 @@
         ],
         "metricValues": [
           {
-            "value": "1029"
+            "value": "1031"
           },
           {
-            "value": "742"
+            "value": "744"
           },
           {
             "value": "0"
@@ -356,10 +356,10 @@
         ],
         "metricValues": [
           {
-            "value": "1009"
+            "value": "1010"
           },
           {
-            "value": "646"
+            "value": "647"
           },
           {
             "value": "0"
@@ -1653,10 +1653,10 @@
         ],
         "metricValues": [
           {
-            "value": "8680"
+            "value": "8688"
           },
           {
-            "value": "7111"
+            "value": "7116"
           },
           {
             "value": "0"
@@ -1677,10 +1677,10 @@
         ],
         "metricValues": [
           {
-            "value": "2438"
+            "value": "2441"
           },
           {
-            "value": "1696"
+            "value": "1697"
           },
           {
             "value": "0"
@@ -1701,10 +1701,10 @@
         ],
         "metricValues": [
           {
-            "value": "1940"
+            "value": "1953"
           },
           {
-            "value": "1195"
+            "value": "1204"
           },
           {
             "value": "0"
@@ -1725,10 +1725,10 @@
         ],
         "metricValues": [
           {
-            "value": "1847"
+            "value": "1848"
           },
           {
-            "value": "1256"
+            "value": "1257"
           },
           {
             "value": "0"
@@ -1749,7 +1749,7 @@
         ],
         "metricValues": [
           {
-            "value": "1833"
+            "value": "1834"
           },
           {
             "value": "1209"
@@ -1912,7 +1912,7 @@
             "value": "www.airocide.com"
           },
           {
-            "value": "/data-centers/"
+            "value": "/airocide-fighter-flex-mini/"
           }
         ],
         "metricValues": [
@@ -1920,7 +1920,7 @@
             "value": "1435"
           },
           {
-            "value": "998"
+            "value": "997"
           },
           {
             "value": "0"
@@ -1936,15 +1936,15 @@
             "value": "www.airocide.com"
           },
           {
-            "value": "/airocide-fighter-flex-mini/"
+            "value": "/data-centers/"
           }
         ],
         "metricValues": [
           {
-            "value": "1433"
+            "value": "1435"
           },
           {
-            "value": "997"
+            "value": "998"
           },
           {
             "value": "0"
@@ -2013,10 +2013,10 @@
         ],
         "metricValues": [
           {
-            "value": "1379"
+            "value": "1381"
           },
           {
-            "value": "982"
+            "value": "984"
           },
           {
             "value": "0"
@@ -2109,10 +2109,10 @@
         ],
         "metricValues": [
           {
-            "value": "1198"
+            "value": "1199"
           },
           {
-            "value": "861"
+            "value": "862"
           },
           {
             "value": "0"
@@ -2157,10 +2157,10 @@
         ],
         "metricValues": [
           {
-            "value": "706"
+            "value": "708"
           },
           {
-            "value": "474"
+            "value": "476"
           },
           {
             "value": "0"
@@ -2325,10 +2325,10 @@
         ],
         "metricValues": [
           {
-            "value": "197"
+            "value": "201"
           },
           {
-            "value": "146"
+            "value": "150"
           },
           {
             "value": "0"
@@ -2373,10 +2373,10 @@
         ],
         "metricValues": [
           {
-            "value": "154"
+            "value": "155"
           },
           {
-            "value": "154"
+            "value": "155"
           },
           {
             "value": "0"
@@ -2605,6 +2605,30 @@
       {
         "dimensionValues": [
           {
+            "value": "shop.airocide.com"
+          },
+          {
+            "value": "/collections/air-purifiers"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "91"
+          },
+          {
+            "value": "91"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
             "value": "www.airocide.com"
           },
           {
@@ -2641,30 +2665,6 @@
           },
           {
             "value": "65"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "shop.airocide.com"
-          },
-          {
-            "value": "/collections/air-purifiers"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "88"
-          },
-          {
-            "value": "88"
           },
           {
             "value": "0"
@@ -2733,10 +2733,10 @@
         ],
         "metricValues": [
           {
-            "value": "80"
+            "value": "81"
           },
           {
-            "value": "67"
+            "value": "68"
           },
           {
             "value": "0"
@@ -3885,10 +3885,10 @@
         ],
         "metricValues": [
           {
-            "value": "12"
+            "value": "13"
           },
           {
-            "value": "11"
+            "value": "12"
           },
           {
             "value": "0"
@@ -4357,6 +4357,30 @@
       {
         "dimensionValues": [
           {
+            "value": "shop.airocide.com"
+          },
+          {
+            "value": "/pages/faq/"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "9"
+          },
+          {
+            "value": "9"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
             "value": "www.airocide.com"
           },
           {
@@ -4432,7 +4456,7 @@
             "value": "shop.airocide.com"
           },
           {
-            "value": "/cart"
+            "value": "/blogs/news/how-cleaner-air-leads-to-better-sleep"
           }
         ],
         "metricValues": [
@@ -4440,7 +4464,7 @@
             "value": "8"
           },
           {
-            "value": "6"
+            "value": "5"
           },
           {
             "value": "0"
@@ -4456,7 +4480,7 @@
             "value": "shop.airocide.com"
           },
           {
-            "value": "/pages/faq/"
+            "value": "/cart"
           }
         ],
         "metricValues": [
@@ -4464,7 +4488,7 @@
             "value": "8"
           },
           {
-            "value": "8"
+            "value": "6"
           },
           {
             "value": "0"
@@ -4681,30 +4705,6 @@
           },
           {
             "value": "6"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "shop.airocide.com"
-          },
-          {
-            "value": "/blogs/news/how-cleaner-air-leads-to-better-sleep"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "7"
-          },
-          {
-            "value": "4"
           },
           {
             "value": "0"
@@ -5129,6 +5129,54 @@
           },
           {
             "value": "/sitemap.xml"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "4"
+          },
+          {
+            "value": "4"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "shop.airocide.com"
+          },
+          {
+            "value": "/blogs/news/airocide-takes-part-in-2021-florida-international-trade-expo"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "4"
+          },
+          {
+            "value": "4"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "shop.airocide.com"
+          },
+          {
+            "value": "/blogs/news/mers-the-other-deadly-coronavirus"
           }
         ],
         "metricValues": [
@@ -5593,30 +5641,6 @@
           },
           {
             "value": "2"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "shop.airocide.com"
-          },
-          {
-            "value": "/blogs/news/airocide-takes-part-in-2021-florida-international-trade-expo"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "3"
-          },
-          {
-            "value": "3"
           },
           {
             "value": "0"
@@ -6449,30 +6473,6 @@
           },
           {
             "value": "/blogs/news/fenway-park-and-jetblue-park-are-now-a-part-of-the-applied-uv-air-purifier-revolution"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "2"
-          },
-          {
-            "value": "2"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "shop.airocide.com"
-          },
-          {
-            "value": "/blogs/news/mers-the-other-deadly-coronavirus"
           }
         ],
         "metricValues": [
@@ -8892,10 +8892,10 @@
         ],
         "metricValues": [
           {
-            "value": "26759"
+            "value": "26763"
           },
           {
-            "value": "25076"
+            "value": "25080"
           },
           {
             "value": "0"
@@ -8919,10 +8919,10 @@
         ],
         "metricValues": [
           {
-            "value": "3141"
+            "value": "3163"
           },
           {
-            "value": "2611"
+            "value": "2634"
           },
           {
             "value": "72"
@@ -9184,7 +9184,7 @@
     ]
   },
   "period": {
-    "end": "2026-12-21",
+    "end": "2026-12-22",
     "start": "2026-04-01"
   },
   "property_id": "534063449"
