@@ -1,6 +1,6 @@
 {
   "period": {
-    "end": "2026-12-24",
+    "end": "2026-12-25",
     "start": "2026-04-01"
   },
   "raw": {
@@ -47,10 +47,10 @@
         ],
         "metricValues": [
           {
-            "value": "25475"
+            "value": "25512"
           },
           {
-            "value": "24496"
+            "value": "24513"
           },
           {
             "value": "34"
@@ -71,10 +71,10 @@
         ],
         "metricValues": [
           {
-            "value": "3362"
+            "value": "3367"
           },
           {
-            "value": "2530"
+            "value": "2533"
           },
           {
             "value": "50"
@@ -167,10 +167,10 @@
         ],
         "metricValues": [
           {
-            "value": "236"
+            "value": "244"
           },
           {
-            "value": "200"
+            "value": "206"
           },
           {
             "value": "4"
@@ -215,10 +215,10 @@
         ],
         "metricValues": [
           {
-            "value": "106"
+            "value": "107"
           },
           {
-            "value": "86"
+            "value": "87"
           },
           {
             "value": "1"
@@ -314,10 +314,10 @@
       ],
       "metricValues": [
         {
-          "value": "25475"
+          "value": "25512"
         },
         {
-          "value": "24496"
+          "value": "24513"
         },
         {
           "value": "34"
@@ -338,10 +338,10 @@
       ],
       "metricValues": [
         {
-          "value": "3362"
+          "value": "3367"
         },
         {
-          "value": "2530"
+          "value": "2533"
         },
         {
           "value": "50"
@@ -434,10 +434,10 @@
       ],
       "metricValues": [
         {
-          "value": "236"
+          "value": "244"
         },
         {
-          "value": "200"
+          "value": "206"
         },
         {
           "value": "4"
@@ -482,10 +482,10 @@
       ],
       "metricValues": [
         {
-          "value": "106"
+          "value": "107"
         },
         {
-          "value": "86"
+          "value": "87"
         },
         {
           "value": "1"
