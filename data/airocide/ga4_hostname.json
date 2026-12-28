@@ -41,10 +41,10 @@
         ],
         "metricValues": [
           {
-            "value": "37864"
+            "value": "37870"
           },
           {
-            "value": "25130"
+            "value": "25139"
           },
           {
             "value": "0"
@@ -62,10 +62,10 @@
         ],
         "metricValues": [
           {
-            "value": "26251"
+            "value": "26256"
           },
           {
-            "value": "25017"
+            "value": "25024"
           },
           {
             "value": "0"
@@ -83,10 +83,10 @@
         ],
         "metricValues": [
           {
-            "value": "25148"
+            "value": "25153"
           },
           {
-            "value": "24973"
+            "value": "24979"
           },
           {
             "value": "0"
@@ -104,10 +104,10 @@
         ],
         "metricValues": [
           {
-            "value": "14289"
+            "value": "14291"
           },
           {
-            "value": "9923"
+            "value": "9925"
           },
           {
             "value": "0"
@@ -125,10 +125,10 @@
         ],
         "metricValues": [
           {
-            "value": "5804"
+            "value": "5843"
           },
           {
-            "value": "2718"
+            "value": "2745"
           },
           {
             "value": "0"
@@ -146,10 +146,10 @@
         ],
         "metricValues": [
           {
-            "value": "3852"
+            "value": "3869"
           },
           {
-            "value": "1449"
+            "value": "1455"
           },
           {
             "value": "0"
@@ -188,10 +188,10 @@
         ],
         "metricValues": [
           {
-            "value": "3069"
+            "value": "3071"
           },
           {
-            "value": "2189"
+            "value": "2191"
           },
           {
             "value": "0"
@@ -209,10 +209,10 @@
         ],
         "metricValues": [
           {
-            "value": "2638"
+            "value": "2664"
           },
           {
-            "value": "2286"
+            "value": "2312"
           },
           {
             "value": "0"
@@ -230,10 +230,10 @@
         ],
         "metricValues": [
           {
-            "value": "2161"
+            "value": "2187"
           },
           {
-            "value": "2159"
+            "value": "2185"
           },
           {
             "value": "0"
@@ -314,10 +314,10 @@
         ],
         "metricValues": [
           {
-            "value": "1539"
+            "value": "1545"
           },
           {
-            "value": "932"
+            "value": "936"
           },
           {
             "value": "0"
@@ -335,10 +335,10 @@
         ],
         "metricValues": [
           {
-            "value": "1042"
+            "value": "1043"
           },
           {
-            "value": "747"
+            "value": "748"
           },
           {
             "value": "0"
@@ -356,10 +356,10 @@
         ],
         "metricValues": [
           {
-            "value": "1029"
+            "value": "1033"
           },
           {
-            "value": "659"
+            "value": "663"
           },
           {
             "value": "0"
@@ -419,10 +419,10 @@
         ],
         "metricValues": [
           {
-            "value": "265"
+            "value": "272"
           },
           {
-            "value": "172"
+            "value": "175"
           },
           {
             "value": "0"
@@ -440,10 +440,10 @@
         ],
         "metricValues": [
           {
-            "value": "227"
+            "value": "228"
           },
           {
-            "value": "218"
+            "value": "219"
           },
           {
             "value": "0"
@@ -482,10 +482,10 @@
         ],
         "metricValues": [
           {
-            "value": "161"
+            "value": "162"
           },
           {
-            "value": "156"
+            "value": "157"
           },
           {
             "value": "0"
@@ -545,10 +545,10 @@
         ],
         "metricValues": [
           {
-            "value": "94"
+            "value": "97"
           },
           {
-            "value": "75"
+            "value": "77"
           },
           {
             "value": "0"
@@ -566,10 +566,10 @@
         ],
         "metricValues": [
           {
-            "value": "82"
+            "value": "84"
           },
           {
-            "value": "71"
+            "value": "72"
           },
           {
             "value": "0"
@@ -608,13 +608,13 @@
         ],
         "metricValues": [
           {
-            "value": "73"
+            "value": "76"
           },
           {
-            "value": "73"
+            "value": "76"
           },
           {
-            "value": "23365"
+            "value": "24430"
           }
         ]
       },
@@ -671,10 +671,10 @@
         ],
         "metricValues": [
           {
-            "value": "36"
+            "value": "37"
           },
           {
-            "value": "24"
+            "value": "25"
           },
           {
             "value": "0"
@@ -1640,7 +1640,7 @@
         "type": "TYPE_CURRENCY"
       }
     ],
-    "rowCount": 571,
+    "rowCount": 577,
     "rows": [
       {
         "dimensionValues": [
@@ -1653,10 +1653,10 @@
         ],
         "metricValues": [
           {
-            "value": "8712"
+            "value": "8716"
           },
           {
-            "value": "7131"
+            "value": "7134"
           },
           {
             "value": "0"
@@ -1701,10 +1701,10 @@
         ],
         "metricValues": [
           {
-            "value": "2008"
+            "value": "2023"
           },
           {
-            "value": "1233"
+            "value": "1245"
           },
           {
             "value": "0"
@@ -2013,10 +2013,10 @@
         ],
         "metricValues": [
           {
-            "value": "1382"
+            "value": "1383"
           },
           {
-            "value": "985"
+            "value": "986"
           },
           {
             "value": "0"
@@ -2157,10 +2157,10 @@
         ],
         "metricValues": [
           {
-            "value": "720"
+            "value": "722"
           },
           {
-            "value": "483"
+            "value": "485"
           },
           {
             "value": "0"
@@ -2181,10 +2181,10 @@
         ],
         "metricValues": [
           {
-            "value": "544"
+            "value": "547"
           },
           {
-            "value": "383"
+            "value": "386"
           },
           {
             "value": "0"
@@ -2301,10 +2301,10 @@
         ],
         "metricValues": [
           {
-            "value": "227"
+            "value": "229"
           },
           {
-            "value": "179"
+            "value": "181"
           },
           {
             "value": "0"
@@ -2325,10 +2325,10 @@
         ],
         "metricValues": [
           {
-            "value": "208"
+            "value": "209"
           },
           {
-            "value": "153"
+            "value": "154"
           },
           {
             "value": "0"
@@ -2373,10 +2373,10 @@
         ],
         "metricValues": [
           {
-            "value": "159"
+            "value": "160"
           },
           {
-            "value": "159"
+            "value": "160"
           },
           {
             "value": "0"
@@ -2397,10 +2397,10 @@
         ],
         "metricValues": [
           {
-            "value": "141"
+            "value": "142"
           },
           {
-            "value": "104"
+            "value": "105"
           },
           {
             "value": "0"
@@ -2421,10 +2421,10 @@
         ],
         "metricValues": [
           {
-            "value": "135"
+            "value": "136"
           },
           {
-            "value": "111"
+            "value": "112"
           },
           {
             "value": "0"
@@ -2493,10 +2493,10 @@
         ],
         "metricValues": [
           {
-            "value": "112"
+            "value": "117"
           },
           {
-            "value": "112"
+            "value": "117"
           },
           {
             "value": "0"
@@ -2749,18 +2749,18 @@
       {
         "dimensionValues": [
           {
-            "value": "airocide.com"
+            "value": "shop.airocide.com"
           },
           {
-            "value": "/pages/technology"
+            "value": "/products/aps-1000rck"
           }
         ],
         "metricValues": [
           {
-            "value": "79"
+            "value": "81"
           },
           {
-            "value": "46"
+            "value": "74"
           },
           {
             "value": "0"
@@ -2773,10 +2773,10 @@
       {
         "dimensionValues": [
           {
-            "value": "shop.airocide.com"
+            "value": "airocide.com"
           },
           {
-            "value": "/products/aps-1000rck"
+            "value": "/pages/technology"
           }
         ],
         "metricValues": [
@@ -2784,7 +2784,7 @@
             "value": "79"
           },
           {
-            "value": "72"
+            "value": "46"
           },
           {
             "value": "0"
@@ -6688,6 +6688,30 @@
             "value": "shop.airocide.com"
           },
           {
+            "value": "/checkouts/cn/hWNHxdxu5Gj6AIyCRTLD3gdG/en-us"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "2"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "shop.airocide.com"
+          },
+          {
             "value": "/checkouts/cn/hWNJ9zVd2oyFANdDZkZoO0vw/en-us"
           }
         ],
@@ -8817,30 +8841,6 @@
             "value": "0"
           }
         ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "airocide.com"
-          },
-          {
-            "value": "/checkouts/cn/hWNCSV2oEtRPPIEo3Ndu6Ini/en-us"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "1"
-          },
-          {
-            "value": "1"
-          },
-          {
-            "value": "0"
-          },
-          {
-            "value": "0"
-          }
-        ]
       }
     ]
   },
@@ -8892,10 +8892,10 @@
         ],
         "metricValues": [
           {
-            "value": "26824"
+            "value": "26849"
           },
           {
-            "value": "25134"
+            "value": "25143"
           },
           {
             "value": "0"
@@ -8919,22 +8919,22 @@
         ],
         "metricValues": [
           {
-            "value": "3260"
+            "value": "3278"
           },
           {
-            "value": "2720"
+            "value": "2747"
           },
           {
-            "value": "73"
+            "value": "76"
           },
           {
-            "value": "23365"
+            "value": "24430"
           },
           {
-            "value": "73"
+            "value": "76"
           },
           {
-            "value": "73"
+            "value": "76"
           }
         ]
       },
@@ -9184,7 +9184,7 @@
     ]
   },
   "period": {
-    "end": "2026-12-26",
+    "end": "2026-12-27",
     "start": "2026-04-01"
   },
   "property_id": "534063449"
