@@ -2,29 +2,29 @@
   "source": "GA4 Data API",
   "property_id": "322064772",
   "period": {
-    "start": "2026-11-21",
-    "end": "2026-12-20"
+    "start": "2026-11-28",
+    "end": "2026-12-27"
   },
   "previous_period": {
-    "start": "2026-10-22",
-    "end": "2026-11-20"
+    "start": "2026-10-29",
+    "end": "2026-11-27"
   },
   "metrics": {
-    "active_users": "759",
-    "new_users": "742",
-    "sessions": "952",
-    "engaged_sessions": "574",
-    "engagement_rate": "0.6029411764705882",
-    "average_engagement_time": "113.37422966386555",
+    "active_users": "823",
+    "new_users": "810",
+    "sessions": "1035",
+    "engaged_sessions": "630",
+    "engagement_rate": "0.60869565217391308",
+    "average_engagement_time": "110.29122222125604",
     "key_events": "1"
   },
   "previous_metrics": {
-    "active_users": "698",
-    "new_users": "685",
-    "sessions": "805",
-    "engaged_sessions": "486",
-    "engagement_rate": "0.60372670807453421",
-    "average_engagement_time": "119.29991561118013",
+    "active_users": "716",
+    "new_users": "704",
+    "sessions": "853",
+    "engaged_sessions": "516",
+    "engagement_rate": "0.60492379835873389",
+    "average_engagement_time": "130.27337733177023",
     "key_events": "0"
   },
   "channels": {
@@ -56,10 +56,10 @@
         ],
         "metricValues": [
           {
-            "value": "567"
+            "value": "617"
           },
           {
-            "value": "416"
+            "value": "458"
           },
           {
             "value": "0"
@@ -74,10 +74,10 @@
         ],
         "metricValues": [
           {
-            "value": "318"
+            "value": "332"
           },
           {
-            "value": "284"
+            "value": "297"
           },
           {
             "value": "0"
@@ -92,28 +92,10 @@
         ],
         "metricValues": [
           {
-            "value": "32"
+            "value": "40"
           },
           {
-            "value": "31"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Unassigned"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "12"
-          },
-          {
-            "value": "12"
+            "value": "37"
           },
           {
             "value": "0"
@@ -128,10 +110,28 @@
         ],
         "metricValues": [
           {
-            "value": "9"
+            "value": "22"
           },
           {
-            "value": "9"
+            "value": "19"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Unassigned"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "14"
+          },
+          {
+            "value": "12"
           },
           {
             "value": "0"
@@ -146,54 +146,18 @@
         ],
         "metricValues": [
           {
-            "value": "9"
+            "value": "10"
           },
           {
-            "value": "8"
+            "value": "9"
           },
           {
             "value": "1"
           }
         ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Paid Search"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "4"
-          },
-          {
-            "value": "4"
-          },
-          {
-            "value": "0"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Cross-network"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "2"
-          },
-          {
-            "value": "2"
-          },
-          {
-            "value": "0"
-          }
-        ]
       }
     ],
-    "rowCount": 8,
+    "rowCount": 6,
     "metadata": {
       "currencyCode": "USD",
       "timeZone": "America/New_York"
@@ -229,10 +193,10 @@
         ],
         "metricValues": [
           {
-            "value": "928"
+            "value": "1000"
           },
           {
-            "value": "755"
+            "value": "814"
           },
           {
             "value": "0"
@@ -247,10 +211,10 @@
         ],
         "metricValues": [
           {
-            "value": "17"
+            "value": "25"
           },
           {
-            "value": "14"
+            "value": "19"
           },
           {
             "value": "0"
@@ -260,15 +224,15 @@
       {
         "dimensionValues": [
           {
-            "value": ""
+            "value": "/?fbclid=IwY2xjawWX6O9leHRuA2FlbQIxMABwZG9mBWJyaWQRMXEzbGtKZW9OQmdXWXBDT09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfuwRLGEpTXs5RrLNfsU1FEkXMpBb-bifPjhduGcbV8fzHCn4ntktXdQUIgV8_aem_19_tah2Hv-SeQZPyxABCAQ"
           }
         ],
         "metricValues": [
           {
-            "value": "3"
+            "value": "2"
           },
           {
-            "value": "0"
+            "value": "1"
           },
           {
             "value": "0"
@@ -314,7 +278,79 @@
       {
         "dimensionValues": [
           {
-            "value": "/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-uYHBaQOMN4V5gPdtNMuRgRn5NhWDqwPimZq8lHcMvXkTGCKnwT4OJtHtnpQ_aem_VwxN9DZuPW7bLwgki3JaCg"
+            "value": "/?fbclid=IwY2xjawWXmJpleHRuA2FlbQIxMABwZG9mBWJyaWQRMVRYSERkMEFvc0Z2UTh3b2tzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEffpbUsUgpEKC9k5a2Svp17bH6uR1vZmAnGcl5rI6WaOXuSyidxH9JxPsPprs_aem_2YUZfZ8CWB6iA-Q4TRAr_A"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/?fbclid=IwY2xjawWXuA5leHRuA2FlbQIxMABwZG9mBWJyaWQRMUk4TGM0d0I1U1o3elp6cHBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfuCskOeQMUGBBBHeY9kXZaq-QK-7Zp_Ja3K4mky22NdnE7wbi1eiRTAtT_38_aem_ODYf_gx9SvdQzgwGkOVXfQ"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/?fbclid=IwY2xjawWXvQtleHRuA2FlbQIxMABwZG9mAWJyaWQRMTRac2VoT2w4cTVtQlV1VnJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfUZLPliQquAyam5tF5lpfY49Zb0oOQnJacD2kdFKYn5iPrqF_r9VYeD-ZwU8_aem_Gw-qQVAt_jVZ5i27D3tdhw"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/?fbclid=IwY2xjawWYiXdleHRuA2FlbQIxMABwZG9mAWJyaWQRMUZqODBoSjBiYUJHMXI1MVpzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfQEwgIV4DtuLCRum6aLPApJARiYFv-mJwH7RfY5xya1yOn5vEL2HDxNOrgm0_aem_LPEhopdaTMn_UPGZTHGzvA"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/?fbclid=IwY2xjawWYuf9leHRuA2FlbQIxMABwZG9mAWJyaWQRMWhkYnowUkZWRUlQYmlmVjZzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfcp7CnaB8RTbEdJu1KJk_kqDMT98UNOwlD91cOdBH1tX2P2GilKyZ0-krIUI_aem_owoUUHkhspCujkXw8q3X7w"
           }
         ],
         "metricValues": [
@@ -348,12 +384,12 @@
         ]
       }
     ],
-    "rowCount": 7,
+    "rowCount": 11,
     "metadata": {
       "currencyCode": "USD",
       "timeZone": "America/New_York"
     },
     "kind": "analyticsData#runReport"
   },
-  "retrieved_at": "2026-12-21T17:36:15.368542+00:00"
+  "retrieved_at": "2026-12-28T17:24:59.907367+00:00"
 }

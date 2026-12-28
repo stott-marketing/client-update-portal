@@ -2,16 +2,16 @@
   "source": "Google Search Console API",
   "site": "sc-domain:davolishouseofcards.com",
   "period": {
-    "start": "2026-11-21",
-    "end": "2026-12-20"
+    "start": "2026-11-28",
+    "end": "2026-12-27"
   },
   "summary": {
     "rows": [
       {
-        "clicks": 448,
-        "impressions": 6579,
-        "ctr": 0.06809545523635811,
-        "position": 4.594315245478036
+        "clicks": 488,
+        "impressions": 6925,
+        "ctr": 0.07046931407942238,
+        "position": 4.681155234657039
       }
     ],
     "responseAggregationType": "byProperty"
@@ -22,172 +22,172 @@
         "keys": [
           "davoli's house of cards"
         ],
-        "clicks": 66,
-        "impressions": 315,
-        "ctr": 0.20952380952380953,
-        "position": 1.9904761904761905
+        "clicks": 74,
+        "impressions": 358,
+        "ctr": 0.20670391061452514,
+        "position": 1.6452513966480447
       },
       {
         "keys": [
           "card shops near me"
         ],
-        "clicks": 35,
-        "impressions": 336,
-        "ctr": 0.10416666666666667,
-        "position": 3.607142857142857
+        "clicks": 32,
+        "impressions": 313,
+        "ctr": 0.10223642172523961,
+        "position": 3.961661341853035
       },
       {
         "keys": [
           "davolis house of cards"
         ],
-        "clicks": 16,
-        "impressions": 67,
-        "ctr": 0.23880597014925373,
-        "position": 1.955223880597015
-      },
-      {
-        "keys": [
-          "trading card shops near me"
-        ],
-        "clicks": 9,
-        "impressions": 86,
-        "ctr": 0.10465116279069768,
-        "position": 5.627906976744186
-      },
-      {
-        "keys": [
-          "pokemon cards near me"
-        ],
-        "clicks": 8,
-        "impressions": 83,
-        "ctr": 0.0963855421686747,
-        "position": 6.795180722891566
-      },
-      {
-        "keys": [
-          "sports card shops near me"
-        ],
-        "clicks": 8,
-        "impressions": 95,
-        "ctr": 0.08421052631578947,
-        "position": 4.421052631578947
-      },
-      {
-        "keys": [
-          "card store near me"
-        ],
-        "clicks": 5,
-        "impressions": 66,
-        "ctr": 0.07575757575757576,
-        "position": 4.045454545454545
+        "clicks": 14,
+        "impressions": 52,
+        "ctr": 0.2692307692307692,
+        "position": 1.7307692307692308
       },
       {
         "keys": [
           "card shop near me"
         ],
-        "clicks": 4,
-        "impressions": 73,
-        "ctr": 0.0547945205479452,
-        "position": 4.191780821917808
+        "clicks": 12,
+        "impressions": 84,
+        "ctr": 0.14285714285714285,
+        "position": 3.7261904761904763
       },
       {
         "keys": [
-          "pokemon near me"
+          "trading card shops near me"
+        ],
+        "clicks": 12,
+        "impressions": 88,
+        "ctr": 0.13636363636363635,
+        "position": 5.9772727272727275
+      },
+      {
+        "keys": [
+          "pokemon cards near me"
+        ],
+        "clicks": 9,
+        "impressions": 79,
+        "ctr": 0.11392405063291139,
+        "position": 7.544303797468355
+      },
+      {
+        "keys": [
+          "card store near me"
+        ],
+        "clicks": 6,
+        "impressions": 78,
+        "ctr": 0.07692307692307693,
+        "position": 4.153846153846153
+      },
+      {
+        "keys": [
+          "sports card shops near me"
+        ],
+        "clicks": 6,
+        "impressions": 99,
+        "ctr": 0.06060606060606061,
+        "position": 4.313131313131313
+      },
+      {
+        "keys": [
+          "davoli house of cards"
+        ],
+        "clicks": 5,
+        "impressions": 30,
+        "ctr": 0.16666666666666666,
+        "position": 7.1
+      },
+      {
+        "keys": [
+          "davolis"
+        ],
+        "clicks": 5,
+        "impressions": 31,
+        "ctr": 0.16129032258064516,
+        "position": 4.903225806451613
+      },
+      {
+        "keys": [
+          "house of cards st johns"
+        ],
+        "clicks": 5,
+        "impressions": 18,
+        "ctr": 0.2777777777777778,
+        "position": 1.1666666666666667
+      },
+      {
+        "keys": [
+          "card shops st augustine"
         ],
         "clicks": 4,
-        "impressions": 17,
-        "ctr": 0.23529411764705882,
-        "position": 6.9411764705882355
+        "impressions": 26,
+        "ctr": 0.15384615384615385,
+        "position": 6.961538461538462
+      },
+      {
+        "keys": [
+          "sport card shops near me"
+        ],
+        "clicks": 4,
+        "impressions": 22,
+        "ctr": 0.18181818181818182,
+        "position": 3.090909090909091
       },
       {
         "keys": [
           "sports cards"
         ],
         "clicks": 4,
-        "impressions": 21,
-        "ctr": 0.19047619047619047,
-        "position": 4.619047619047619
+        "impressions": 22,
+        "ctr": 0.18181818181818182,
+        "position": 4.818181818181818
+      },
+      {
+        "keys": [
+          "pokemon near me"
+        ],
+        "clicks": 3,
+        "impressions": 19,
+        "ctr": 0.15789473684210525,
+        "position": 10.105263157894736
       },
       {
         "keys": [
           "sports cards near me"
         ],
-        "clicks": 4,
-        "impressions": 60,
-        "ctr": 0.06666666666666667,
-        "position": 2.8666666666666667
-      },
-      {
-        "keys": [
-          "baseball card shops near me"
-        ],
         "clicks": 3,
-        "impressions": 44,
-        "ctr": 0.06818181818181818,
-        "position": 3.977272727272727
+        "impressions": 53,
+        "ctr": 0.05660377358490566,
+        "position": 2.8867924528301887
       },
       {
         "keys": [
           "baseball card stores near me"
         ],
-        "clicks": 3,
-        "impressions": 11,
-        "ctr": 0.2727272727272727,
-        "position": 4
+        "clicks": 2,
+        "impressions": 6,
+        "ctr": 0.3333333333333333,
+        "position": 4.333333333333334
       },
       {
         "keys": [
-          "davoli house of cards"
+          "board game store"
         ],
-        "clicks": 3,
-        "impressions": 26,
-        "ctr": 0.11538461538461539,
-        "position": 8.23076923076923
-      },
-      {
-        "keys": [
-          "davolis"
-        ],
-        "clicks": 3,
-        "impressions": 36,
-        "ctr": 0.08333333333333333,
-        "position": 4.416666666666666
-      },
-      {
-        "keys": [
-          "tcg stores near me"
-        ],
-        "clicks": 3,
-        "impressions": 20,
-        "ctr": 0.15,
-        "position": 6
+        "clicks": 2,
+        "impressions": 3,
+        "ctr": 0.6666666666666666,
+        "position": 1.6666666666666665
       },
       {
         "keys": [
           "card shop"
         ],
         "clicks": 2,
-        "impressions": 53,
-        "ctr": 0.03773584905660377,
-        "position": 4.113207547169811
-      },
-      {
-        "keys": [
-          "card shops"
-        ],
-        "clicks": 2,
-        "impressions": 55,
-        "ctr": 0.03636363636363636,
-        "position": 5.072727272727272
-      },
-      {
-        "keys": [
-          "card shops st augustine"
-        ],
-        "clicks": 2,
-        "impressions": 9,
-        "ctr": 0.2222222222222222,
-        "position": 5.555555555555555
+        "impressions": 54,
+        "ctr": 0.037037037037037035,
+        "position": 4.148148148148149
       },
       {
         "keys": [
@@ -203,63 +203,72 @@
           "game stores near me"
         ],
         "clicks": 2,
-        "impressions": 11,
-        "ctr": 0.18181818181818182,
-        "position": 2.6363636363636367
+        "impressions": 14,
+        "ctr": 0.14285714285714285,
+        "position": 2.7142857142857144
       },
       {
         "keys": [
-          "pokemon cards jacksonville fl"
+          "local card shops"
         ],
         "clicks": 2,
-        "impressions": 10,
-        "ctr": 0.2,
-        "position": 8.8
+        "impressions": 11,
+        "ctr": 0.18181818181818182,
+        "position": 5.7272727272727275
       },
       {
         "keys": [
-          "sell pokemon cards near me"
+          "mtg near me"
         ],
         "clicks": 2,
         "impressions": 4,
         "ctr": 0.5,
-        "position": 1.25
-      },
-      {
-        "keys": [
-          "sport card shops near me"
-        ],
-        "clicks": 2,
-        "impressions": 19,
-        "ctr": 0.10526315789473684,
-        "position": 2.6315789473684212
+        "position": 6.75
       },
       {
         "keys": [
           "sports card shops jacksonville fl"
         ],
         "clicks": 2,
-        "impressions": 14,
-        "ctr": 0.14285714285714285,
-        "position": 6.142857142857143
+        "impressions": 18,
+        "ctr": 0.1111111111111111,
+        "position": 6
       },
       {
         "keys": [
-          "sports card store near me"
+          "tcg stores near me"
         ],
         "clicks": 2,
-        "impressions": 16,
-        "ctr": 0.125,
-        "position": 3.25
+        "impressions": 12,
+        "ctr": 0.16666666666666666,
+        "position": 6.083333333333333
+      },
+      {
+        "keys": [
+          "trading card shops jacksonville fl"
+        ],
+        "clicks": 2,
+        "impressions": 11,
+        "ctr": 0.18181818181818182,
+        "position": 5.454545454545454
       },
       {
         "keys": [
           "trading card stores near me"
         ],
         "clicks": 2,
-        "impressions": 14,
-        "ctr": 0.14285714285714285,
-        "position": 2.7142857142857144
+        "impressions": 10,
+        "ctr": 0.2,
+        "position": 3.3
+      },
+      {
+        "keys": [
+          "trading cards near me"
+        ],
+        "clicks": 2,
+        "impressions": 7,
+        "ctr": 0.2857142857142857,
+        "position": 8.571428571428571
       },
       {
         "keys": [
@@ -272,21 +281,21 @@
       },
       {
         "keys": [
-          "baseball cards jacksonville fl"
+          "baseball card shops near me"
         ],
         "clicks": 1,
-        "impressions": 7,
-        "ctr": 0.14285714285714285,
-        "position": 10.142857142857142
+        "impressions": 40,
+        "ctr": 0.025,
+        "position": 4.425
       },
       {
         "keys": [
-          "baseball cards near me"
+          "baseball cards jacksonville fl"
         ],
         "clicks": 1,
-        "impressions": 14,
-        "ctr": 0.07142857142857142,
-        "position": 2.7857142857142856
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 12.2
       },
       {
         "keys": [
@@ -308,15 +317,6 @@
       },
       {
         "keys": [
-          "best cards shops near me"
-        ],
-        "clicks": 1,
-        "impressions": 1,
-        "ctr": 1,
-        "position": 1
-      },
-      {
-        "keys": [
           "best place to sell baseball cards near me"
         ],
         "clicks": 1,
@@ -335,21 +335,21 @@
       },
       {
         "keys": [
-          "board game store"
-        ],
-        "clicks": 1,
-        "impressions": 1,
-        "ctr": 1,
-        "position": 1
-      },
-      {
-        "keys": [
           "board game stores near me"
         ],
         "clicks": 1,
-        "impressions": 1,
-        "ctr": 1,
+        "impressions": 2,
+        "ctr": 0.5,
         "position": 2
+      },
+      {
+        "keys": [
+          "board games store near me"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 1.5
       },
       {
         "keys": [
@@ -365,9 +365,9 @@
           "buy pokemon cards near me"
         ],
         "clicks": 1,
-        "impressions": 5,
-        "ctr": 0.2,
-        "position": 8.6
+        "impressions": 6,
+        "ctr": 0.16666666666666666,
+        "position": 9.166666666666666
       },
       {
         "keys": [
@@ -380,6 +380,60 @@
       },
       {
         "keys": [
+          "card grading near me"
+        ],
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 1
+      },
+      {
+        "keys": [
+          "card hobby shops near me"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "keys": [
+          "card restoration near me"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "keys": [
+          "card restoration service"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 1
+      },
+      {
+        "keys": [
+          "card shop st johns"
+        ],
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 3
+      },
+      {
+        "keys": [
+          "card shops"
+        ],
+        "clicks": 1,
+        "impressions": 47,
+        "ctr": 0.02127659574468085,
+        "position": 5.170212765957447
+      },
+      {
+        "keys": [
           "card shops in jacksonville"
         ],
         "clicks": 1,
@@ -389,11 +443,20 @@
       },
       {
         "keys": [
+          "card shops in jacksonville fl"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 10.5
+      },
+      {
+        "keys": [
           "card shows near me this weekend"
         ],
         "clicks": 1,
-        "impressions": 13,
-        "ctr": 0.07692307692307693,
+        "impressions": 14,
+        "ctr": 0.07142857142857142,
         "position": 1
       },
       {
@@ -407,12 +470,21 @@
       },
       {
         "keys": [
+          "card store"
+        ],
+        "clicks": 1,
+        "impressions": 16,
+        "ctr": 0.0625,
+        "position": 3.3125
+      },
+      {
+        "keys": [
           "card stores near me"
         ],
         "clicks": 1,
-        "impressions": 28,
-        "ctr": 0.03571428571428571,
-        "position": 3.2142857142857144
+        "impressions": 27,
+        "ctr": 0.037037037037037035,
+        "position": 3.1481481481481484
       },
       {
         "keys": [
@@ -428,27 +500,45 @@
           "cardshop near me"
         ],
         "clicks": 1,
-        "impressions": 2,
-        "ctr": 0.5,
-        "position": 2
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
       },
       {
         "keys": [
-          "davoli's house of cards photos"
+          "check near me"
         ],
         "clicks": 1,
-        "impressions": 10,
-        "ctr": 0.1,
-        "position": 2.4
+        "impressions": 1,
+        "ctr": 1,
+        "position": 8
       },
       {
         "keys": [
-          "davoli's house of cards reviews"
+          "collectible card stores near me"
         ],
         "clicks": 1,
-        "impressions": 138,
-        "ctr": 0.007246376811594203,
-        "position": 6.659420289855072
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "keys": [
+          "collectible cards stores near me"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "keys": [
+          "football card shops"
+        ],
+        "clicks": 1,
+        "impressions": 4,
+        "ctr": 0.25,
+        "position": 6.5
       },
       {
         "keys": [
@@ -461,39 +551,57 @@
       },
       {
         "keys": [
-          "football card stores near me"
-        ],
-        "clicks": 1,
-        "impressions": 5,
-        "ctr": 0.2,
-        "position": 2
-      },
-      {
-        "keys": [
           "football cards"
         ],
         "clicks": 1,
-        "impressions": 5,
-        "ctr": 0.2,
-        "position": 3.8
+        "impressions": 7,
+        "ctr": 0.14285714285714285,
+        "position": 4.142857142857142
+      },
+      {
+        "keys": [
+          "football cards near me"
+        ],
+        "clicks": 1,
+        "impressions": 20,
+        "ctr": 0.05,
+        "position": 3.2
+      },
+      {
+        "keys": [
+          "football cards near me in stock"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "keys": [
+          "game store near me"
+        ],
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 0.1111111111111111,
+        "position": 5.888888888888889
+      },
+      {
+        "keys": [
+          "gift card stores near me"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
       },
       {
         "keys": [
           "house of cards card shop"
         ],
         "clicks": 1,
-        "impressions": 12,
-        "ctr": 0.08333333333333333,
-        "position": 3.9166666666666665
-      },
-      {
-        "keys": [
-          "house of cards near me"
-        ],
-        "clicks": 1,
-        "impressions": 6,
-        "ctr": 0.16666666666666666,
-        "position": 2.333333333333333
+        "impressions": 13,
+        "ctr": 0.07692307692307693,
+        "position": 4.384615384615385
       },
       {
         "keys": [
@@ -506,12 +614,12 @@
       },
       {
         "keys": [
-          "local card shops"
+          "local game stores near me"
         ],
         "clicks": 1,
-        "impressions": 7,
-        "ctr": 0.14285714285714285,
-        "position": 4.857142857142858
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
       },
       {
         "keys": [
@@ -533,21 +641,21 @@
       },
       {
         "keys": [
-          "magic card store"
-        ],
-        "clicks": 1,
-        "impressions": 1,
-        "ctr": 1,
-        "position": 1
-      },
-      {
-        "keys": [
           "magic cards near me"
         ],
         "clicks": 1,
         "impressions": 1,
         "ctr": 1,
         "position": 9
+      },
+      {
+        "keys": [
+          "magic the gathering cards near me"
+        ],
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 1
       },
       {
         "keys": [
@@ -560,12 +668,21 @@
       },
       {
         "keys": [
+          "magic the gathering store near me"
+        ],
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 1.8
+      },
+      {
+        "keys": [
           "mtg stores near me"
         ],
         "clicks": 1,
-        "impressions": 2,
-        "ctr": 0.5,
-        "position": 4
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
       },
       {
         "keys": [
@@ -581,9 +698,9 @@
           "one piece cards near me"
         ],
         "clicks": 1,
-        "impressions": 6,
-        "ctr": 0.16666666666666666,
-        "position": 3.1666666666666665
+        "impressions": 7,
+        "ctr": 0.14285714285714285,
+        "position": 5.428571428571429
       },
       {
         "keys": [
@@ -596,66 +713,66 @@
       },
       {
         "keys": [
-          "playing cards"
-        ],
-        "clicks": 1,
-        "impressions": 2,
-        "ctr": 0.5,
-        "position": 3
-      },
-      {
-        "keys": [
           "playing cards near me"
         ],
         "clicks": 1,
-        "impressions": 4,
-        "ctr": 0.25,
-        "position": 6.75
+        "impressions": 1,
+        "ctr": 1,
+        "position": 8
       },
       {
         "keys": [
-          "pokemon card shops"
+          "pokeman cards"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 2
+      },
+      {
+        "keys": [
+          "pokemon card shop"
         ],
         "clicks": 1,
         "impressions": 10,
         "ctr": 0.1,
-        "position": 8.5
+        "position": 8
       },
       {
         "keys": [
           "pokemon card shops near me"
         ],
         "clicks": 1,
-        "impressions": 55,
-        "ctr": 0.01818181818181818,
-        "position": 4.654545454545454
+        "impressions": 56,
+        "ctr": 0.017857142857142856,
+        "position": 4.410714285714286
       },
       {
         "keys": [
           "pokemon card shows near me"
         ],
         "clicks": 1,
-        "impressions": 10,
-        "ctr": 0.1,
-        "position": 1.3
-      },
-      {
-        "keys": [
-          "pokemon card stores near me"
-        ],
-        "clicks": 1,
-        "impressions": 4,
-        "ctr": 0.25,
-        "position": 1.25
+        "impressions": 7,
+        "ctr": 0.14285714285714285,
+        "position": 1.5714285714285714
       },
       {
         "keys": [
           "pokemon cards"
         ],
         "clicks": 1,
-        "impressions": 23,
-        "ctr": 0.043478260869565216,
-        "position": 4.173913043478261
+        "impressions": 32,
+        "ctr": 0.03125,
+        "position": 5.09375
+      },
+      {
+        "keys": [
+          "pokemon cards jacksonville fl"
+        ],
+        "clicks": 1,
+        "impressions": 7,
+        "ctr": 0.14285714285714285,
+        "position": 9.714285714285714
       },
       {
         "keys": [
@@ -671,9 +788,18 @@
           "pokemon cards shop near me"
         ],
         "clicks": 1,
-        "impressions": 9,
-        "ctr": 0.1111111111111111,
-        "position": 8.11111111111111
+        "impressions": 8,
+        "ctr": 0.125,
+        "position": 6.25
+      },
+      {
+        "keys": [
+          "pokemon packs near me"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 1.5
       },
       {
         "keys": [
@@ -682,7 +808,7 @@
         "clicks": 1,
         "impressions": 11,
         "ctr": 0.09090909090909091,
-        "position": 5.454545454545454
+        "position": 5.818181818181818
       },
       {
         "keys": [
@@ -691,34 +817,43 @@
         "clicks": 1,
         "impressions": 12,
         "ctr": 0.08333333333333333,
-        "position": 5.166666666666667
+        "position": 4.666666666666666
       },
       {
         "keys": [
-          "sell football cards near me"
+          "sell pokemon cards near me"
         ],
         "clicks": 1,
-        "impressions": 2,
-        "ctr": 0.5,
-        "position": 3
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 6.666666666666667
+      },
+      {
+        "keys": [
+          "selling baseball cards near me"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
       },
       {
         "keys": [
           "sport card shows near me this weekend"
         ],
         "clicks": 1,
-        "impressions": 2,
-        "ctr": 0.5,
+        "impressions": 1,
+        "ctr": 1,
         "position": 1
       },
       {
         "keys": [
-          "sports card shop near me"
+          "sports card shops near me that buy cards"
         ],
         "clicks": 1,
-        "impressions": 11,
-        "ctr": 0.09090909090909091,
-        "position": 3
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
       },
       {
         "keys": [
@@ -731,30 +866,21 @@
       },
       {
         "keys": [
-          "sports card store"
-        ],
-        "clicks": 1,
-        "impressions": 21,
-        "ctr": 0.047619047619047616,
-        "position": 5.095238095238095
-      },
-      {
-        "keys": [
           "sports card stores"
         ],
         "clicks": 1,
-        "impressions": 2,
-        "ctr": 0.5,
-        "position": 2.5
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 2.333333333333333
       },
       {
         "keys": [
           "sports card stores near me"
         ],
         "clicks": 1,
-        "impressions": 15,
-        "ctr": 0.06666666666666667,
-        "position": 4.333333333333334
+        "impressions": 13,
+        "ctr": 0.07692307692307693,
+        "position": 5.615384615384615
       },
       {
         "keys": [
@@ -763,79 +889,88 @@
         "clicks": 1,
         "impressions": 4,
         "ctr": 0.25,
-        "position": 1
+        "position": 3.75
       },
       {
         "keys": [
-          "st augustine card shop"
+          "sports memorabilia"
         ],
         "clicks": 1,
-        "impressions": 10,
-        "ctr": 0.1,
-        "position": 2.7
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 6.8
+      },
+      {
+        "keys": [
+          "sports memorabilia store near me"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 5
       },
       {
         "keys": [
           "tcg card shops near me"
         ],
         "clicks": 1,
-        "impressions": 7,
-        "ctr": 0.14285714285714285,
-        "position": 5.571428571428571
-      },
-      {
-        "keys": [
-          "tcg near me"
-        ],
-        "clicks": 1,
-        "impressions": 3,
-        "ctr": 0.3333333333333333,
-        "position": 9.666666666666666
+        "impressions": 4,
+        "ctr": 0.25,
+        "position": 5
       },
       {
         "keys": [
           "tcg shops near me"
         ],
         "clicks": 1,
-        "impressions": 20,
-        "ctr": 0.05,
-        "position": 9.25
+        "impressions": 16,
+        "ctr": 0.0625,
+        "position": 12.125
       },
       {
         "keys": [
-          "tcg store one piece"
+          "tcg store"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 4
+      },
+      {
+        "keys": [
+          "top loaders near me"
         ],
         "clicks": 1,
         "impressions": 1,
         "ctr": 1,
-        "position": 8
+        "position": 3
       },
       {
         "keys": [
-          "trading card shops jacksonville fl"
+          "topps football cards near me"
         ],
         "clicks": 1,
-        "impressions": 4,
-        "ctr": 0.25,
-        "position": 1.25
+        "impressions": 3,
+        "ctr": 0.3333333333333333,
+        "position": 2.666666666666667
       },
       {
         "keys": [
-          "trading card shops near me open now"
+          "trading card shop"
         ],
         "clicks": 1,
-        "impressions": 1,
-        "ctr": 1,
-        "position": 1
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 1.5
       },
       {
         "keys": [
           "trading card store near me"
         ],
         "clicks": 1,
-        "impressions": 21,
-        "ctr": 0.047619047619047616,
-        "position": 4.142857142857142
+        "impressions": 14,
+        "ctr": 0.07142857142857142,
+        "position": 3.0714285714285716
       },
       {
         "keys": [
@@ -848,30 +983,30 @@
       },
       {
         "keys": [
-          "trading cards near me"
-        ],
-        "clicks": 1,
-        "impressions": 6,
-        "ctr": 0.16666666666666666,
-        "position": 10
-      },
-      {
-        "keys": [
-          "where can i buy pokemon cards near me"
-        ],
-        "clicks": 1,
-        "impressions": 3,
-        "ctr": 0.3333333333333333,
-        "position": 2.333333333333333
-      },
-      {
-        "keys": [
-          "where can i go to get my pokemon cards graded"
+          "where can buy pokemon cards near me"
         ],
         "clicks": 1,
         "impressions": 1,
         "ctr": 1,
         "position": 2
+      },
+      {
+        "keys": [
+          "where can i get my cards graded"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 3
+      },
+      {
+        "keys": [
+          "where can i sell my trading cards near me"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 7
       },
       {
         "keys": [
@@ -881,15 +1016,6 @@
         "impressions": 4,
         "ctr": 0.25,
         "position": 1
-      },
-      {
-        "keys": [
-          "where to get pokemon cards"
-        ],
-        "clicks": 1,
-        "impressions": 2,
-        "ctr": 0.5,
-        "position": 2
       },
       {
         "keys": [
@@ -929,15 +1055,6 @@
       },
       {
         "keys": [
-          "2018 football card boxes"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "2026 topps chrome football near me"
         ],
         "clicks": 0,
@@ -947,21 +1064,21 @@
       },
       {
         "keys": [
-          "30th anniversary etb near me"
+          "26th"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 1,
         "ctr": 0,
         "position": 1
       },
       {
         "keys": [
-          "30th anniversary pokemon"
+          "30th celebration upc near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 6.5
+        "position": 1
       },
       {
         "keys": [
@@ -974,21 +1091,21 @@
       },
       {
         "keys": [
-          "32092"
+          "abacoa card shop"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 2
+        "position": 24
       },
       {
         "keys": [
-          "ace sports cards"
+          "ahead passion near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 2
+        "position": 1
       },
       {
         "keys": [
@@ -1001,21 +1118,21 @@
       },
       {
         "keys": [
-          "anime merch store near me"
+          "anime near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 1
+        "position": 17
       },
       {
         "keys": [
           "anime shops near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 4,
         "ctr": 0,
-        "position": 21
+        "position": 17.25
       },
       {
         "keys": [
@@ -1028,30 +1145,12 @@
       },
       {
         "keys": [
-          "anime store near me"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 19
-      },
-      {
-        "keys": [
-          "anime store nearby"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "anime stores near me"
         ],
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 16,
         "ctr": 0,
-        "position": 7.5
+        "position": 8.5625
       },
       {
         "keys": [
@@ -1064,7 +1163,16 @@
       },
       {
         "keys": [
-          "around the area"
+          "are any stores open tomorrow near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 14
+      },
+      {
+        "keys": [
+          "are there any that do work"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -1076,18 +1184,9 @@
           "baseball card"
         ],
         "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 8.5
-      },
-      {
-        "keys": [
-          "baseball card boxes near me"
-        ],
-        "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 6
+        "position": 8
       },
       {
         "keys": [
@@ -1103,9 +1202,9 @@
           "baseball card collectors near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 4,
         "ctr": 0,
-        "position": 1
+        "position": 3
       },
       {
         "keys": [
@@ -1130,9 +1229,9 @@
           "baseball card shop near me"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 2.75
+        "position": 3.3333333333333335
       },
       {
         "keys": [
@@ -1150,16 +1249,16 @@
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 5
+        "position": 5.5
       },
       {
         "keys": [
           "baseball card shops near me open now"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 4
+        "position": 2.666666666666667
       },
       {
         "keys": [
@@ -1181,15 +1280,6 @@
       },
       {
         "keys": [
-          "baseball card store"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "keys": [
           "baseball card store near me"
         ],
         "clicks": 0,
@@ -1199,25 +1289,34 @@
       },
       {
         "keys": [
-          "baseball card supplies near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 5
-      },
-      {
-        "keys": [
           "baseball cards"
         ],
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 3,
         "ctr": 0,
-        "position": 5.2
+        "position": 6.666666666666667
       },
       {
         "keys": [
           "baseball cards for sale near me"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "baseball cards near me"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 2.8235294117647056
+      },
+      {
+        "keys": [
+          "baseball cards near me in stock"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -1235,12 +1334,12 @@
       },
       {
         "keys": [
-          "baseball cards stores near me"
+          "baseball memorabilia"
         ],
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 1,
         "ctr": 0,
-        "position": 2.625
+        "position": 2
       },
       {
         "keys": [
@@ -1253,10 +1352,10 @@
       },
       {
         "keys": [
-          "basketball card shops near me"
+          "baseball stores near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
         "position": 1
       },
@@ -1289,7 +1388,34 @@
       },
       {
         "keys": [
-          "best card store near me"
+          "best card restoration service"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "best card shops in florida"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "best place to buy doordash cards"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "best place to buy football cards"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -1325,6 +1451,15 @@
       },
       {
         "keys": [
+          "best place to buy trading cards near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "best place to sell baseball cards"
         ],
         "clicks": 0,
@@ -1343,12 +1478,21 @@
       },
       {
         "keys": [
-          "best pokemon card shops near me"
+          "best place to sell sports cards near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 9
+        "position": 8
+      },
+      {
+        "keys": [
+          "best pokemon card shops near me"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
       },
       {
         "keys": [
@@ -1379,39 +1523,39 @@
       },
       {
         "keys": [
+          "birthday cards"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "board game shops near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "board game store near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "board game stores"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 9
-      },
-      {
-        "keys": [
-          "board games near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "booster box"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "buy and sell trading cards near me"
-        ],
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 2.333333333333333
       },
       {
         "keys": [
@@ -1442,15 +1586,6 @@
       },
       {
         "keys": [
-          "buyback stores near me"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 11
-      },
-      {
-        "keys": [
           "can you compare their prices?"
         ],
         "clicks": 0,
@@ -1463,9 +1598,27 @@
           "card"
         ],
         "clicks": 0,
-        "impressions": 24,
+        "impressions": 14,
         "ctr": 0,
-        "position": 4.541666666666666
+        "position": 5.071428571428571
+      },
+      {
+        "keys": [
+          "card ahows near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "card appraisal near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
       },
       {
         "keys": [
@@ -1478,21 +1631,21 @@
       },
       {
         "keys": [
+          "card collectable stores near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
           "card collecter"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 3
-      },
-      {
-        "keys": [
-          "card collectible shops near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 13
       },
       {
         "keys": [
@@ -1511,6 +1664,15 @@
         "impressions": 2,
         "ctr": 0,
         "position": 1.5
+      },
+      {
+        "keys": [
+          "card collector near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
       },
       {
         "keys": [
@@ -1568,12 +1730,12 @@
       },
       {
         "keys": [
-          "card grading near me"
+          "card game stores near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 5,
         "ctr": 0,
-        "position": 1
+        "position": 3.2
       },
       {
         "keys": [
@@ -1595,15 +1757,6 @@
       },
       {
         "keys": [
-          "card shoo"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "card shop abacoa"
         ],
         "clicks": 0,
@@ -1619,6 +1772,15 @@
         "impressions": 1,
         "ctr": 0,
         "position": 1
+      },
+      {
+        "keys": [
+          "card shop collectibles"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 3.25
       },
       {
         "keys": [
@@ -1643,25 +1805,25 @@
           "card shop jacksonville fl"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 7.666666666666667
+        "position": 11
       },
       {
         "keys": [
           "card shop mear me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 4
+        "position": 1
       },
       {
         "keys": [
           "card shop near me open"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
         "position": 11
       },
@@ -1672,7 +1834,7 @@
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 1
+        "position": 9
       },
       {
         "keys": [
@@ -1685,12 +1847,12 @@
       },
       {
         "keys": [
-          "card shop nest me"
+          "card shop nearby"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 1
+        "position": 12
       },
       {
         "keys": [
@@ -1715,9 +1877,9 @@
           "card shop pokemon"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 4
+        "position": 3
       },
       {
         "keys": [
@@ -1733,27 +1895,9 @@
           "card shop st augustine"
         ],
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 25,
         "ctr": 0,
-        "position": 5.6875
-      },
-      {
-        "keys": [
-          "card shop."
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "card shopes near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
+        "position": 5.8
       },
       {
         "keys": [
@@ -1766,21 +1910,21 @@
       },
       {
         "keys": [
+          "card shops hiring near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "card shops in florida"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 32
-      },
-      {
-        "keys": [
-          "card shops in jacksonville fl"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 20
       },
       {
         "keys": [
@@ -1793,21 +1937,12 @@
       },
       {
         "keys": [
-          "card shops jacksonville"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 3
-      },
-      {
-        "keys": [
           "card shops jacksonville fl"
         ],
         "clicks": 0,
         "impressions": 4,
         "ctr": 0,
-        "position": 12.5
+        "position": 6.75
       },
       {
         "keys": [
@@ -1829,21 +1964,21 @@
       },
       {
         "keys": [
-          "card shops near me pokemon"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 5
-      },
-      {
-        "keys": [
-          "card shops near me that buy pokemon cards"
+          "card shops near me open today"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 1
+      },
+      {
+        "keys": [
+          "card shops near me pokemon"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
       },
       {
         "keys": [
@@ -1877,9 +2012,9 @@
           "card shops nearby"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 3,
         "ctr": 0,
-        "position": 4
+        "position": 6.666666666666667
       },
       {
         "keys": [
@@ -1895,27 +2030,18 @@
           "card shops open now"
         ],
         "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 3
-      },
-      {
-        "keys": [
-          "card shops open on thanksgiving"
-        ],
-        "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 5
+        "position": 4.5
       },
       {
         "keys": [
-          "card shops open today"
+          "card shops open tomorrow"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 1,
         "ctr": 0,
-        "position": 6
+        "position": 8
       },
       {
         "keys": [
@@ -1937,21 +2063,12 @@
       },
       {
         "keys": [
-          "card shops that buy cards"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 9
-      },
-      {
-        "keys": [
           "card shops that buy cards near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 2.666666666666667
+        "position": 3.5
       },
       {
         "keys": [
@@ -1994,18 +2111,18 @@
           "card show jacksonville"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 10,
         "ctr": 0,
-        "position": 1.1666666666666667
+        "position": 1.1
       },
       {
         "keys": [
           "card show jacksonville fl"
         ],
         "clicks": 0,
-        "impressions": 64,
+        "impressions": 77,
         "ctr": 0,
-        "position": 1.109375
+        "position": 1.0909090909090908
       },
       {
         "keys": [
@@ -2072,6 +2189,15 @@
       },
       {
         "keys": [
+          "card shows in jacksonville"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "card shows in jacksonville florida"
         ],
         "clicks": 0,
@@ -2081,7 +2207,7 @@
       },
       {
         "keys": [
-          "card shows nea rme"
+          "card shows in my area"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -2090,12 +2216,21 @@
       },
       {
         "keys": [
+          "card shows jacksonville fl"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "card shows near me"
         ],
         "clicks": 0,
-        "impressions": 31,
+        "impressions": 32,
         "ctr": 0,
-        "position": 1.6451612903225805
+        "position": 1.875
       },
       {
         "keys": [
@@ -2129,7 +2264,7 @@
           "card shows this weekend near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
         "position": 1
       },
@@ -2138,7 +2273,7 @@
           "card shows today near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
         "position": 1
       },
@@ -2153,39 +2288,12 @@
       },
       {
         "keys": [
-          "card shows with psa grading near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "card stires near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "card store"
-        ],
-        "clicks": 0,
-        "impressions": 14,
-        "ctr": 0,
-        "position": 5.071428571428571
-      },
-      {
-        "keys": [
           "card store jacksonville fl"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 23
+        "position": 12
       },
       {
         "keys": [
@@ -2201,9 +2309,18 @@
           "card stores"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 6,
         "ctr": 0,
-        "position": 10
+        "position": 7.833333333333333
+      },
+      {
+        "keys": [
+          "card stores by me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
       },
       {
         "keys": [
@@ -2216,21 +2333,21 @@
       },
       {
         "keys": [
+          "card stores newr me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
           "card trading"
         ],
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
         "position": 15
-      },
-      {
-        "keys": [
-          "card trading events near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
       },
       {
         "keys": [
@@ -2255,36 +2372,9 @@
           "card trading store near me"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 4,
         "ctr": 0,
-        "position": 8.166666666666668
-      },
-      {
-        "keys": [
-          "card vault tom brady near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "card.shops near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "keys": [
-          "cardcollector"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 3
+        "position": 5.75
       },
       {
         "keys": [
@@ -2297,21 +2387,12 @@
       },
       {
         "keys": [
-          "cards and comics"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 16
-      },
-      {
-        "keys": [
           "cards near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 2.5
+        "position": 2.333333333333333
       },
       {
         "keys": [
@@ -2336,9 +2417,9 @@
           "cards shops near me"
         ],
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 4,
         "ctr": 0,
-        "position": 9.5
+        "position": 14.75
       },
       {
         "keys": [
@@ -2363,52 +2444,34 @@
           "cards store near me"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 2,
         "ctr": 0,
-        "position": 6.25
+        "position": 8.5
+      },
+      {
+        "keys": [
+          "cards stores near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
       },
       {
         "keys": [
           "cardshop"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 3,
         "ctr": 0,
-        "position": 11
-      },
-      {
-        "keys": [
-          "catd shop near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "chinese pokemon cards near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "keys": [
-          "chinese pokemon near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 8
+        "position": 7.666666666666667
       },
       {
         "keys": [
           "closest card shop near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
         "position": 1
       },
@@ -2441,6 +2504,33 @@
       },
       {
         "keys": [
+          "collectable store near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 24
+      },
+      {
+        "keys": [
+          "collectable stores near me"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 17
+      },
+      {
+        "keys": [
+          "collectables store near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
           "collectible shop near me"
         ],
         "clicks": 0,
@@ -2453,9 +2543,18 @@
           "collectible stores near me"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 5,
         "ctr": 0,
-        "position": 11.833333333333334
+        "position": 14
+      },
+      {
+        "keys": [
+          "collectibles store near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 38
       },
       {
         "keys": [
@@ -2465,15 +2564,6 @@
         "impressions": 1,
         "ctr": 0,
         "position": 7
-      },
-      {
-        "keys": [
-          "collector card shops near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 3
       },
       {
         "keys": [
@@ -2504,6 +2594,15 @@
       },
       {
         "keys": [
+          "college sports store near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
           "comic book store near me"
         ],
         "clicks": 0,
@@ -2513,30 +2612,21 @@
       },
       {
         "keys": [
-          "comic books stores near me"
+          "coolstuffgames jacksonville"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 63
+      },
+      {
+        "keys": [
+          "crd shops near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 1
-      },
-      {
-        "keys": [
-          "coolstuffgames jacksonville"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 58
-      },
-      {
-        "keys": [
-          "cwrd"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 3
       },
       {
         "keys": [
@@ -2546,6 +2636,15 @@
         "impressions": 1,
         "ctr": 0,
         "position": 36
+      },
+      {
+        "keys": [
+          "daves card"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
       },
       {
         "keys": [
@@ -2597,18 +2696,18 @@
           "davoli"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 1.3333333333333333
+        "position": 1.5
       },
       {
         "keys": [
           "davoli's"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 2.5
+        "position": 18.333333333333332
       },
       {
         "keys": [
@@ -2621,12 +2720,39 @@
       },
       {
         "keys": [
+          "davoli's house of cards photos"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 2.142857142857143
+      },
+      {
+        "keys": [
+          "davoli's house of cards reviews"
+        ],
+        "clicks": 0,
+        "impressions": 166,
+        "ctr": 0,
+        "position": 7.349397590361446
+      },
+      {
+        "keys": [
           "davols"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 4
+      },
+      {
+        "keys": [
+          "delta reign pokemon near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
       },
       {
         "keys": [
@@ -2678,9 +2804,9 @@
           "dollar store near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 1.5
+        "position": 1
       },
       {
         "keys": [
@@ -2693,12 +2819,39 @@
       },
       {
         "keys": [
+          "dungeon crawler carl trading cards where to buy"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "dungeons and dragons collectibles"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 4
+      },
+      {
+        "keys": [
+          "fanatics football cards"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "football"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
       },
       {
         "keys": [
@@ -2738,21 +2891,21 @@
       },
       {
         "keys": [
-          "football card shops"
+          "football card shop near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 1,
         "ctr": 0,
-        "position": 8.333333333333332
+        "position": 9
       },
       {
         "keys": [
           "football card shops near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 4,
         "ctr": 0,
-        "position": 1
+        "position": 3.75
       },
       {
         "keys": [
@@ -2765,21 +2918,12 @@
       },
       {
         "keys": [
-          "football cards for sale"
+          "football card stores near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 3
-      },
-      {
-        "keys": [
-          "football cards near me"
-        ],
-        "clicks": 0,
-        "impressions": 18,
-        "ctr": 0,
-        "position": 2.166666666666667
+        "position": 5
       },
       {
         "keys": [
@@ -2798,6 +2942,15 @@
         "impressions": 1,
         "ctr": 0,
         "position": 6
+      },
+      {
+        "keys": [
+          "football hobby boxes near me"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
       },
       {
         "keys": [
@@ -2837,6 +2990,15 @@
       },
       {
         "keys": [
+          "for sale st augustine"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "fun stores near me"
         ],
         "clicks": 0,
@@ -2855,12 +3017,21 @@
       },
       {
         "keys": [
+          "game shops near me"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
           "game store"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0,
-        "position": 4.333333333333334
+        "position": 5.25
       },
       {
         "keys": [
@@ -2868,24 +3039,6 @@
         ],
         "clicks": 0,
         "impressions": 2,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "game store near me"
-        ],
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 5.833333333333333
-      },
-      {
-        "keys": [
-          "games near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
         "ctr": 0,
         "position": 1
       },
@@ -2903,27 +3056,18 @@
           "gaming stores near me"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 2,
         "ctr": 0,
-        "position": 2.75
-      },
-      {
-        "keys": [
-          "gift cards for cash"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
+        "position": 3
       },
       {
         "keys": [
           "gift shops near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 5,
         "ctr": 0,
-        "position": 3.6666666666666665
+        "position": 3.8
       },
       {
         "keys": [
@@ -2963,12 +3107,30 @@
       },
       {
         "keys": [
+          "greeting card shops near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "keys": [
           "hallmark store near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 1
+      },
+      {
+        "keys": [
+          "hobby boxes near me"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9
       },
       {
         "keys": [
@@ -2984,9 +3146,9 @@
           "hobby card shops near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 1,
         "ctr": 0,
-        "position": 6
+        "position": 12
       },
       {
         "keys": [
@@ -3002,9 +3164,9 @@
           "hobby shop near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 8.333333333333332
+        "position": 10
       },
       {
         "keys": [
@@ -3017,21 +3179,12 @@
       },
       {
         "keys": [
-          "hobby shops"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 7
-      },
-      {
-        "keys": [
           "hobby shops near me"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 3,
         "ctr": 0,
-        "position": 7.166666666666667
+        "position": 10
       },
       {
         "keys": [
@@ -3056,9 +3209,9 @@
           "hobby store near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 4,
         "ctr": 0,
-        "position": 3
+        "position": 2.75
       },
       {
         "keys": [
@@ -3098,15 +3251,6 @@
       },
       {
         "keys": [
-          "hours"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 2
-      },
-      {
-        "keys": [
           "house of aports"
         ],
         "clicks": 0,
@@ -3121,16 +3265,16 @@
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 9
+        "position": 3
       },
       {
         "keys": [
-          "house of cards hours"
+          "house of cards near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 8,
         "ctr": 0,
-        "position": 5
+        "position": 4.375
       },
       {
         "keys": [
@@ -3139,34 +3283,34 @@
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 1
+        "position": 2.5
       },
       {
         "keys": [
           "house of cards shop near me"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 1,
         "ctr": 0,
-        "position": 4.5
+        "position": 2
       },
       {
         "keys": [
-          "house of cards st johns"
+          "house of cards sports cards"
         ],
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 1,
         "ctr": 0,
-        "position": 1.4444444444444444
+        "position": 12
       },
       {
         "keys": [
           "house of cards store"
         ],
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 10,
         "ctr": 0,
-        "position": 3
+        "position": 2.8
       },
       {
         "keys": [
@@ -3188,12 +3332,30 @@
       },
       {
         "keys": [
+          "how much is each worth"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
           "how much to get a sports card graded"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 10
+      },
+      {
+        "keys": [
+          "how to get it graded?"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
       },
       {
         "keys": [
@@ -3215,12 +3377,30 @@
       },
       {
         "keys": [
-          "i like pokemon cards"
+          "i am looking to sell"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 9
+        "position": 4
+      },
+      {
+        "keys": [
+          "i said 10 not 5"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "in florida"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
       },
       {
         "keys": [
@@ -3233,12 +3413,21 @@
       },
       {
         "keys": [
-          "is there a card shop near me"
+          "is it open"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 1
+        "position": 6
+      },
+      {
+        "keys": [
+          "is the dollar store open"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
       },
       {
         "keys": [
@@ -3251,12 +3440,12 @@
       },
       {
         "keys": [
-          "is there a pokemon store near me"
+          "is there any card shops near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 1
+        "position": 5
       },
       {
         "keys": [
@@ -3290,18 +3479,18 @@
           "jacksonville card shops"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 21
+        "position": 14
       },
       {
         "keys": [
           "jacksonville card show"
         ],
         "clicks": 0,
-        "impressions": 36,
+        "impressions": 46,
         "ctr": 0,
-        "position": 1.0277777777777777
+        "position": 1
       },
       {
         "keys": [
@@ -3315,6 +3504,15 @@
       {
         "keys": [
           "jacksonville card show today"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "jacksonville card shows"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -3353,18 +3551,27 @@
           "jax card show"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 6,
         "ctr": 0,
-        "position": 2.25
+        "position": 1.8333333333333335
       },
       {
         "keys": [
-          "jax tcg"
+          "jax tcg card shop"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 13
+        "position": 16
+      },
+      {
+        "keys": [
+          "jerseys cards"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2
       },
       {
         "keys": [
@@ -3380,7 +3587,7 @@
           "lcs near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
         "position": 1
       },
@@ -3400,25 +3607,25 @@
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 4
+        "position": 5
+      },
+      {
+        "keys": [
+          "local card shop"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
       },
       {
         "keys": [
           "local card shops near me"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 2,
         "ctr": 0,
-        "position": 5.75
-      },
-      {
-        "keys": [
-          "local card shows near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
+        "position": 4.5
       },
       {
         "keys": [
@@ -3431,12 +3638,12 @@
       },
       {
         "keys": [
-          "local sports card shops"
+          "local in stock"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 3
+        "position": 2
       },
       {
         "keys": [
@@ -3446,6 +3653,24 @@
         "impressions": 1,
         "ctr": 0,
         "position": 7
+      },
+      {
+        "keys": [
+          "local stock availability"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "local stores near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
       },
       {
         "keys": [
@@ -3470,9 +3695,9 @@
           "lorcana cards near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 1.6666666666666665
+        "position": 1
       },
       {
         "keys": [
@@ -3485,21 +3710,12 @@
       },
       {
         "keys": [
-          "lost thunder"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 9
-      },
-      {
-        "keys": [
           "lost thunder 3 card pack"
         ],
         "clicks": 0,
-        "impressions": 38,
+        "impressions": 33,
         "ctr": 0,
-        "position": 8.552631578947368
+        "position": 9
       },
       {
         "keys": [
@@ -3515,25 +3731,25 @@
           "lost thunder pack"
         ],
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 4,
         "ctr": 0,
-        "position": 11.714285714285714
+        "position": 12.75
       },
       {
         "keys": [
           "lost thunder pack price"
         ],
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 2,
         "ctr": 0,
-        "position": 9.75
+        "position": 8.5
       },
       {
         "keys": [
           "lost thunder packs"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
         "position": 13
       },
@@ -3548,12 +3764,12 @@
       },
       {
         "keys": [
-          "magic gathering card value"
+          "magic card shop"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 19
+        "position": 10
       },
       {
         "keys": [
@@ -3566,57 +3782,48 @@
       },
       {
         "keys": [
-          "magic the gathering"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 2
-      },
-      {
-        "keys": [
           "magic the gathering card shops near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 5,
         "ctr": 0,
-        "position": 11
+        "position": 6.8
       },
       {
         "keys": [
-          "magic the gathering cards"
+          "magic the gathering card store"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 9
+        "position": 1
       },
       {
         "keys": [
-          "magic the gathering cards near me"
+          "magic the gathering cards nearby"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "magic the gathering near me"
         ],
         "clicks": 0,
         "impressions": 3,
         "ctr": 0,
-        "position": 5
+        "position": 5.666666666666667
       },
       {
         "keys": [
           "magic the gathering shop near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 3
-      },
-      {
-        "keys": [
-          "magic the gathering store near me"
-        ],
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 1.5
+        "position": 2.333333333333333
       },
       {
         "keys": [
@@ -3629,12 +3836,21 @@
       },
       {
         "keys": [
+          "manga store"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
           "manga stores near me"
         ],
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 5,
         "ctr": 0,
-        "position": 5.375
+        "position": 4.8
       },
       {
         "keys": [
@@ -3650,18 +3866,9 @@
           "memorabilia store near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 10
-      },
-      {
-        "keys": [
-          "mom and pop stores near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 9
+        "position": 9.5
       },
       {
         "keys": [
@@ -3674,30 +3881,12 @@
       },
       {
         "keys": [
-          "mtg near me"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 12.5
-      },
-      {
-        "keys": [
           "mtg shop near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 1
-      },
-      {
-        "keys": [
-          "mtg shops near me"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 1.5
       },
       {
         "keys": [
@@ -3710,30 +3899,21 @@
       },
       {
         "keys": [
-          "near jacksonville"
+          "nba hobby boxes for sale"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 3
+        "position": 5
       },
       {
         "keys": [
           "near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 4,
         "ctr": 0,
-        "position": 3
-      },
-      {
-        "keys": [
-          "nearby card shops"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 5
+        "position": 1.5
       },
       {
         "keys": [
@@ -3791,6 +3971,15 @@
       },
       {
         "keys": [
+          "next card show near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "nfl card shops near me"
         ],
         "clicks": 0,
@@ -3800,7 +3989,34 @@
       },
       {
         "keys": [
+          "nfl cards near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "nfl jerseys near me"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "keys": [
           "nfl picks"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "nfl shop near me"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -3827,19 +4043,19 @@
       },
       {
         "keys": [
-          "nfl store near me"
+          "nfl store"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 1
+        "position": 9
       },
       {
         "keys": [
-          "nfl topps cards near me"
+          "nfl store near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
         "position": 6
       },
@@ -3857,18 +4073,9 @@
           "nintendo store"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 4
-      },
-      {
-        "keys": [
-          "nocatee, fl"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 2
+        "position": 3.6666666666666665
       },
       {
         "keys": [
@@ -3881,15 +4088,6 @@
       },
       {
         "keys": [
-          "old video game stores near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 8
-      },
-      {
-        "keys": [
           "olivia rodrigo trading cards"
         ],
         "clicks": 0,
@@ -3899,7 +4097,7 @@
       },
       {
         "keys": [
-          "olivia rodrigo trading cards nearby"
+          "on site card grading near me"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -3908,12 +4106,12 @@
       },
       {
         "keys": [
-          "one near me"
+          "on sunday"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 3
+        "position": 2
       },
       {
         "keys": [
@@ -3935,6 +4133,24 @@
       },
       {
         "keys": [
+          "one piece card shops"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "one piece cards"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
           "one piece tcg shop near me"
         ],
         "clicks": 0,
@@ -3947,36 +4163,9 @@
           "one piece trading cards nearby"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 9
-      },
-      {
-        "keys": [
-          "op18 booster box near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "keys": [
-          "op18 near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "place that buys pokemon cards near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 3
+        "position": 10
       },
       {
         "keys": [
@@ -4025,15 +4214,6 @@
       },
       {
         "keys": [
-          "places that buy pok\u00e9mon cards near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "places that buy sports cards"
         ],
         "clicks": 0,
@@ -4049,24 +4229,6 @@
         "impressions": 2,
         "ctr": 0,
         "position": 9
-      },
-      {
-        "keys": [
-          "places that buy sports memorabilia near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "places that sell cards near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
       },
       {
         "keys": [
@@ -4098,15 +4260,6 @@
       {
         "keys": [
           "places to buy pokemon cards near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "places to buy pok\u00e9mon cards near me"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -4151,15 +4304,6 @@
       },
       {
         "keys": [
-          "pokemon 30th anniversary near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "pokemon 30th celebration in stock near me"
         ],
         "clicks": 0,
@@ -4187,6 +4331,15 @@
       },
       {
         "keys": [
+          "pokemon booster boxes near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
           "pokemon booster packs near me"
         ],
         "clicks": 0,
@@ -4205,6 +4358,15 @@
       },
       {
         "keys": [
+          "pokemon card buyers near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 17
+      },
+      {
+        "keys": [
           "pokemon card convention near me"
         ],
         "clicks": 0,
@@ -4214,21 +4376,21 @@
       },
       {
         "keys": [
-          "pokemon card dealers near me"
+          "pokemon card near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 9
+        "position": 20
       },
       {
         "keys": [
-          "pokemon card nearby"
+          "pokemon card pack"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 24
+        "position": 7
       },
       {
         "keys": [
@@ -4241,21 +4403,12 @@
       },
       {
         "keys": [
-          "pokemon card price"
+          "pokemon card packs near me in stock"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 7
-      },
-      {
-        "keys": [
-          "pokemon card shop"
-        ],
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 6.857142857142857
+        "position": 3
       },
       {
         "keys": [
@@ -4264,25 +4417,34 @@
         "clicks": 0,
         "impressions": 17,
         "ctr": 0,
-        "position": 6.470588235294118
+        "position": 6.9411764705882355
       },
       {
         "keys": [
           "pokemon card shop near me open now"
         ],
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 2,
         "ctr": 0,
-        "position": 6.285714285714286
+        "position": 10.5
+      },
+      {
+        "keys": [
+          "pokemon card shops"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 6.6923076923076925
       },
       {
         "keys": [
           "pokemon card shops jacksonville fl"
         ],
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 10,
         "ctr": 0,
-        "position": 6.545454545454546
+        "position": 6.5
       },
       {
         "keys": [
@@ -4304,25 +4466,25 @@
       },
       {
         "keys": [
+          "pokemon card shops open near me"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
           "pokemon card show jacksonville fl"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 5,
         "ctr": 0,
         "position": 1
       },
       {
         "keys": [
           "pokemon card show near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "pokemon card show near me today"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -4340,7 +4502,7 @@
       },
       {
         "keys": [
-          "pokemon card shows today"
+          "pokemon card shows near me this weekend"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -4352,18 +4514,18 @@
           "pokemon card store"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 4,
         "ctr": 0,
-        "position": 8
+        "position": 5.75
       },
       {
         "keys": [
           "pokemon card store near me"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 4,
         "ctr": 0,
-        "position": 7.333333333333333
+        "position": 1.75
       },
       {
         "keys": [
@@ -4376,7 +4538,7 @@
       },
       {
         "keys": [
-          "pokemon card stores nesr me"
+          "pokemon card stores near me"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -4385,7 +4547,7 @@
       },
       {
         "keys": [
-          "pokemon card trading events near me"
+          "pokemon card stores nesr me"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -4412,57 +4574,30 @@
       },
       {
         "keys": [
-          "pokemon carda"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "keys": [
-          "pokemon cards bear me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 12
-      },
-      {
-        "keys": [
           "pokemon cards for sale near me"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 4.25
+        "position": 1
       },
       {
         "keys": [
           "pokemon cards in stock"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 5.5
+        "position": 5.666666666666667
       },
       {
         "keys": [
           "pokemon cards in stock near me"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 8,
         "ctr": 0,
-        "position": 1.5
-      },
-      {
-        "keys": [
-          "pokemon cards in stock near me in stock"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 9
+        "position": 3.75
       },
       {
         "keys": [
@@ -4487,18 +4622,18 @@
           "pokemon cards near me for sale"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 2,
         "ctr": 0,
-        "position": 6.25
+        "position": 4.5
       },
       {
         "keys": [
           "pokemon cards near me in stock"
         ],
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 6,
         "ctr": 0,
-        "position": 4
+        "position": 4.166666666666666
       },
       {
         "keys": [
@@ -4511,21 +4646,21 @@
       },
       {
         "keys": [
-          "pokemon cards selling near me"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 5
-      },
-      {
-        "keys": [
           "pokemon cards st augustine"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 7,
         "ctr": 0,
-        "position": 9.833333333333334
+        "position": 10.428571428571429
+      },
+      {
+        "keys": [
+          "pokemon cards stock"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
       },
       {
         "keys": [
@@ -4538,15 +4673,6 @@
       },
       {
         "keys": [
-          "pokemon cards store near me"
-        ],
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "pokemon cards stores"
         ],
         "clicks": 0,
@@ -4556,10 +4682,37 @@
       },
       {
         "keys": [
-          "pokemon center near me"
+          "pokemon cards stores near me"
         ],
         "clicks": 0,
         "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "pokemon cards where to buy near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "pokemon cards within 20 mi"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "pokemon center near me"
+        ],
+        "clicks": 0,
+        "impressions": 2,
         "ctr": 0,
         "position": 1
       },
@@ -4583,12 +4736,30 @@
       },
       {
         "keys": [
+          "pokemon in stock near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "pokemon league"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
           "pokemon lost thunder"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 38
+        "position": 43
       },
       {
         "keys": [
@@ -4598,6 +4769,15 @@
         "impressions": 1,
         "ctr": 0,
         "position": 27
+      },
+      {
+        "keys": [
+          "pokemon markets near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
       },
       {
         "keys": [
@@ -4616,15 +4796,6 @@
         "impressions": 1,
         "ctr": 0,
         "position": 10
-      },
-      {
-        "keys": [
-          "pokemon near ne"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 20
       },
       {
         "keys": [
@@ -4667,7 +4838,7 @@
           "pokemon shops"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
         "position": 10
       },
@@ -4691,12 +4862,21 @@
       },
       {
         "keys": [
+          "pokemon show near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "pokemon store"
         ],
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 12,
         "ctr": 0,
-        "position": 5.818181818181818
+        "position": 6.5
       },
       {
         "keys": [
@@ -4705,25 +4885,16 @@
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 4
-      },
-      {
-        "keys": [
-          "pokemon store open"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 2
+        "position": 20
       },
       {
         "keys": [
           "pokemon store st augustine"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 9
+        "position": 10
       },
       {
         "keys": [
@@ -4732,7 +4903,7 @@
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 1
+        "position": 2.5
       },
       {
         "keys": [
@@ -4741,11 +4912,11 @@
         "clicks": 0,
         "impressions": 10,
         "ctr": 0,
-        "position": 5
+        "position": 6.4
       },
       {
         "keys": [
-          "pokemon stores nearby"
+          "pokemon stores that buy cards near me"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -4754,21 +4925,21 @@
       },
       {
         "keys": [
-          "pokemon stuff near me"
+          "pokemon tcg near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 10
+        "position": 1
       },
       {
         "keys": [
           "pokemon tcg store"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 3,
         "ctr": 0,
-        "position": 7
+        "position": 4.666666666666666
       },
       {
         "keys": [
@@ -4787,15 +4958,6 @@
         "impressions": 1,
         "ctr": 0,
         "position": 1
-      },
-      {
-        "keys": [
-          "pokemon trade store near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6
       },
       {
         "keys": [
@@ -4847,18 +5009,27 @@
           "pok\u00e9mon card shops near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 5.666666666666667
+        "position": 7
       },
       {
         "keys": [
           "pok\u00e9mon cards"
         ],
         "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "pok\u00e9mon cards for sale near me"
+        ],
+        "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 8
+        "position": 2
       },
       {
         "keys": [
@@ -4867,16 +5038,16 @@
         "clicks": 0,
         "impressions": 6,
         "ctr": 0,
-        "position": 4.5
+        "position": 5.666666666666667
       },
       {
         "keys": [
           "pok\u00e9mon cards near me in stock"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 1
+        "position": 3.5
       },
       {
         "keys": [
@@ -4925,15 +5096,6 @@
       },
       {
         "keys": [
-          "pok\u00e9mon store near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "pok\u00e9mon stores"
         ],
         "clicks": 0,
@@ -4952,28 +5114,19 @@
       },
       {
         "keys": [
-          "pok\u00e9mon trading cards"
+          "ponte vedra sports cards"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 8
+        "position": 5
       },
       {
         "keys": [
           "psa card grading near me"
         ],
         "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "psa grading locations near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
         "position": 1
       },
@@ -4991,9 +5144,9 @@
           "rally point cards"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 52.5
+        "position": 52
       },
       {
         "keys": [
@@ -5042,6 +5195,15 @@
       },
       {
         "keys": [
+          "sealed booster boxes"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
           "search this area"
         ],
         "clicks": 0,
@@ -5078,15 +5240,6 @@
       },
       {
         "keys": [
-          "sell memorabilia near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 10
-      },
-      {
-        "keys": [
           "sell pokemon cards"
         ],
         "clicks": 0,
@@ -5096,12 +5249,39 @@
       },
       {
         "keys": [
+          "sell sports cards for cash instantly"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
           "sell sports cards near me"
         ],
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 2,
         "ctr": 0,
-        "position": 7.4
+        "position": 6
+      },
+      {
+        "keys": [
+          "sell used games"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "selling"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
       },
       {
         "keys": [
@@ -5150,15 +5330,6 @@
       },
       {
         "keys": [
-          "shortest drive"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 2
-      },
-      {
-        "keys": [
           "signed sports memorabilia near me"
         ],
         "clicks": 0,
@@ -5186,15 +5357,6 @@
       },
       {
         "keys": [
-          "soccer card stores near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "keys": [
           "soccer cards near me"
         ],
         "clicks": 0,
@@ -5204,30 +5366,12 @@
       },
       {
         "keys": [
-          "souvenirs near me"
-        ],
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 8
-      },
-      {
-        "keys": [
-          "sport card near me"
+          "sport card shop"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 4
-      },
-      {
-        "keys": [
-          "sport card shop"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 2
+        "position": 1
       },
       {
         "keys": [
@@ -5237,6 +5381,15 @@
         "impressions": 1,
         "ctr": 0,
         "position": 10
+      },
+      {
+        "keys": [
+          "sport card shops"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
       },
       {
         "keys": [
@@ -5254,16 +5407,16 @@
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 5.5
+        "position": 4.5
       },
       {
         "keys": [
           "sport cards shops near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 1.5
+        "position": 3.6666666666666665
       },
       {
         "keys": [
@@ -5288,9 +5441,9 @@
           "sport memorabilia store near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 14
+        "position": 4
       },
       {
         "keys": [
@@ -5306,9 +5459,9 @@
           "sporting goods store in st augustine florida"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 60.5
+        "position": 61.333333333333336
       },
       {
         "keys": [
@@ -5327,6 +5480,15 @@
         "impressions": 1,
         "ctr": 0,
         "position": 2
+      },
+      {
+        "keys": [
+          "sports card"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
       },
       {
         "keys": [
@@ -5387,36 +5549,36 @@
           "sports card near me"
         ],
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0,
-        "position": 5.6
+        "position": 6
       },
       {
         "keys": [
           "sports card shop"
         ],
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 6,
         "ctr": 0,
-        "position": 5.714285714285714
+        "position": 5.666666666666667
       },
       {
         "keys": [
-          "sports card shop open now"
+          "sports card shop near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 15,
         "ctr": 0,
-        "position": 1
+        "position": 3.533333333333333
       },
       {
         "keys": [
           "sports card shops"
         ],
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 9,
         "ctr": 0,
-        "position": 5.7
+        "position": 5.666666666666667
       },
       {
         "keys": [
@@ -5434,7 +5596,7 @@
         "clicks": 0,
         "impressions": 8,
         "ctr": 0,
-        "position": 4.125
+        "position": 5
       },
       {
         "keys": [
@@ -5450,9 +5612,9 @@
           "sports card shops near me open now"
         ],
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0,
-        "position": 2.6
+        "position": 3
       },
       {
         "keys": [
@@ -5468,16 +5630,16 @@
           "sports card shows near me"
         ],
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 6,
         "ctr": 0,
-        "position": 2.375
+        "position": 1.5
       },
       {
         "keys": [
           "sports card shows near me this weekend"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
         "position": 1
       },
@@ -5492,12 +5654,30 @@
       },
       {
         "keys": [
+          "sports card store"
+        ],
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": 0,
+        "position": 5.947368421052632
+      },
+      {
+        "keys": [
+          "sports card store near me"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 5.75
+      },
+      {
+        "keys": [
           "sports cards and collectibles near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 3.5
+        "position": 6
       },
       {
         "keys": [
@@ -5513,16 +5693,25 @@
           "sports cards buyers near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
         "position": 4
+      },
+      {
+        "keys": [
+          "sports cards dealers near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
       },
       {
         "keys": [
           "sports cards for sale near me"
         ],
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 1,
         "ctr": 0,
         "position": 1
       },
@@ -5594,7 +5783,7 @@
           "sports cards shop near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
         "position": 10
       },
@@ -5612,34 +5801,25 @@
           "sports cards shops near me"
         ],
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 14,
         "ctr": 0,
-        "position": 7.333333333333333
+        "position": 6.928571428571429
       },
       {
         "keys": [
           "sports cards shows near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
         "position": 1
-      },
-      {
-        "keys": [
-          "sports cards store"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 3
       },
       {
         "keys": [
           "sports cards stores"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 3,
         "ctr": 0,
         "position": 4
       },
@@ -5648,9 +5828,9 @@
           "sports collectibles near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 5
+        "position": 3
       },
       {
         "keys": [
@@ -5681,15 +5861,6 @@
       },
       {
         "keys": [
-          "sports memorabilia"
-        ],
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 4.75
-      },
-      {
-        "keys": [
           "sports memorabilia appraisal near me"
         ],
         "clicks": 0,
@@ -5699,30 +5870,21 @@
       },
       {
         "keys": [
-          "sports memorabilia collectors near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 30
-      },
-      {
-        "keys": [
           "sports memorabilia jacksonville fl"
         ],
         "clicks": 0,
-        "impressions": 14,
+        "impressions": 12,
         "ctr": 0,
-        "position": 8.357142857142858
+        "position": 8.666666666666668
       },
       {
         "keys": [
           "sports memorabilia near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 6,
         "ctr": 0,
-        "position": 6.666666666666667
+        "position": 7.333333333333333
       },
       {
         "keys": [
@@ -5744,10 +5906,19 @@
       },
       {
         "keys": [
+          "sports memorabilia store"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
           "sports memorabilia stores"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
         "position": 6
       },
@@ -5758,16 +5929,34 @@
         "clicks": 0,
         "impressions": 6,
         "ctr": 0,
-        "position": 5.666666666666667
+        "position": 6.5
+      },
+      {
+        "keys": [
+          "sports shop near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "sports store"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
       },
       {
         "keys": [
           "sports store near me"
         ],
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 7,
         "ctr": 0,
-        "position": 9.4
+        "position": 8.285714285714285
       },
       {
         "keys": [
@@ -5789,12 +5978,21 @@
       },
       {
         "keys": [
-          "sports trading cards near me"
+          "sports trading card store"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 4
+        "position": 6
+      },
+      {
+        "keys": [
+          "sports trading cards near me"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3
       },
       {
         "keys": [
@@ -5807,21 +6005,21 @@
       },
       {
         "keys": [
-          "sportscard shop near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "st augustine"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 4
+        "position": 4.666666666666666
+      },
+      {
+        "keys": [
+          "st augustine card shop"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 3.823529411764706
       },
       {
         "keys": [
@@ -5834,15 +6032,6 @@
       },
       {
         "keys": [
-          "store pokemon"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 20
-      },
-      {
-        "keys": [
           "store that buys pokemon cards near me"
         ],
         "clicks": 0,
@@ -5852,21 +6041,12 @@
       },
       {
         "keys": [
-          "stores around me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 9
-      },
-      {
-        "keys": [
           "stores near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 20.5
+        "position": 18
       },
       {
         "keys": [
@@ -5882,18 +6062,18 @@
           "stores near me that sell needohs"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
         "position": 1
       },
       {
         "keys": [
-          "stores that buy sports cards near me"
+          "stores open near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 7
+        "position": 10
       },
       {
         "keys": [
@@ -5945,9 +6125,9 @@
           "tcg card shops"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 9.5
+        "position": 10
       },
       {
         "keys": [
@@ -5987,21 +6167,21 @@
       },
       {
         "keys": [
+          "tcg near me"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
           "tcg open near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 2
-      },
-      {
-        "keys": [
-          "tcg pokemon near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 5
       },
       {
         "keys": [
@@ -6017,9 +6197,9 @@
           "tcg shop"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 5
+        "position": 3
       },
       {
         "keys": [
@@ -6035,18 +6215,9 @@
           "tcg shops"
         ],
         "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 10.5
-      },
-      {
-        "keys": [
-          "tcg shops open now"
-        ],
-        "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 5
+        "position": 16
       },
       {
         "keys": [
@@ -6059,21 +6230,12 @@
       },
       {
         "keys": [
-          "tcg store"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 4.5
-      },
-      {
-        "keys": [
           "tcg store near me"
         ],
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 8.5
+        "position": 5
       },
       {
         "keys": [
@@ -6086,12 +6248,12 @@
       },
       {
         "keys": [
-          "tcg stores nesr me"
+          "tcg stores near me open now"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 1
+        "position": 8
       },
       {
         "keys": [
@@ -6101,6 +6263,15 @@
         "impressions": 1,
         "ctr": 0,
         "position": 4
+      },
+      {
+        "keys": [
+          "thank you cards"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
       },
       {
         "keys": [
@@ -6116,9 +6287,18 @@
           "the card shop"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 7.5
+        "position": 8.666666666666668
+      },
+      {
+        "keys": [
+          "the hobby card show"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
       },
       {
         "keys": [
@@ -6140,6 +6320,15 @@
       },
       {
         "keys": [
+          "tom brady's card shop"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
           "top rated"
         ],
         "clicks": 0,
@@ -6149,12 +6338,30 @@
       },
       {
         "keys": [
+          "top rated card shop"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "top rated pokemon cards near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 14
+      },
+      {
+        "keys": [
+          "toploaders near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
       },
       {
         "keys": [
@@ -6170,9 +6377,9 @@
           "topps baseball cards near me"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 1
+        "position": 2
       },
       {
         "keys": [
@@ -6203,12 +6410,12 @@
       },
       {
         "keys": [
-          "topps football cards near me"
+          "topps football cards near me in stock"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 1
+        "position": 8
       },
       {
         "keys": [
@@ -6257,6 +6464,24 @@
       },
       {
         "keys": [
+          "trading card"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "trading card binder near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "trading card game"
         ],
         "clicks": 0,
@@ -6275,21 +6500,21 @@
       },
       {
         "keys": [
-          "trading card shop"
+          "trading card places near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 2
+        "position": 1
       },
       {
         "keys": [
           "trading card shop near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 11
+        "position": 13
       },
       {
         "keys": [
@@ -6298,11 +6523,20 @@
         "clicks": 0,
         "impressions": 4,
         "ctr": 0,
-        "position": 2.25
+        "position": 4.75
       },
       {
         "keys": [
-          "trading card shows near me"
+          "trading card shops near me open now"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "trading card shows near me this weekend"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -6314,9 +6548,18 @@
           "trading card store"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 7,
         "ctr": 0,
-        "position": 4.333333333333334
+        "position": 5.285714285714286
+      },
+      {
+        "keys": [
+          "trading card store nearby"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
       },
       {
         "keys": [
@@ -6332,9 +6575,9 @@
           "trading cards"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 6,
         "ctr": 0,
-        "position": 3.75
+        "position": 3.8333333333333335
       },
       {
         "keys": [
@@ -6347,24 +6590,6 @@
       },
       {
         "keys": [
-          "trading cards shop"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "keys": [
-          "trading cards shops near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 7
-      },
-      {
-        "keys": [
           "trading crads"
         ],
         "clicks": 0,
@@ -6374,12 +6599,12 @@
       },
       {
         "keys": [
-          "trading store"
+          "trading sports cards near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 12
+        "position": 10
       },
       {
         "keys": [
@@ -6392,12 +6617,12 @@
       },
       {
         "keys": [
-          "used gaming stores near me"
+          "upcoming card shows near me today"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 7
+        "position": 1
       },
       {
         "keys": [
@@ -6437,21 +6662,12 @@
       },
       {
         "keys": [
-          "video game store near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 17
-      },
-      {
-        "keys": [
           "video game stores near me"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 5,
         "ctr": 0,
-        "position": 9.5
+        "position": 10.2
       },
       {
         "keys": [
@@ -6464,12 +6680,30 @@
       },
       {
         "keys": [
+          "we buy baseball cards"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
           "what about sports"
         ],
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
         "position": 7
+      },
+      {
+        "keys": [
+          "what about st augustine"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 14
       },
       {
         "keys": [
@@ -6482,12 +6716,12 @@
       },
       {
         "keys": [
-          "what game stores are near me"
+          "what is open today near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 15
+        "position": 7
       },
       {
         "keys": [
@@ -6527,12 +6761,30 @@
       },
       {
         "keys": [
-          "what stores are open thanksgiving day"
+          "what stores are open near me right now"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 19
+        "position": 16
+      },
+      {
+        "keys": [
+          "what stores are open on christmas"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "what stores carry pokemon cards"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 17
       },
       {
         "keys": [
@@ -6545,12 +6797,21 @@
       },
       {
         "keys": [
-          "what\u2019s the closest place"
+          "what stores sell pokemon cards"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 4
+        "position": 1
+      },
+      {
+        "keys": [
+          "what time does card shop close"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
       },
       {
         "keys": [
@@ -6560,24 +6821,6 @@
         "impressions": 2,
         "ctr": 0,
         "position": 1
-      },
-      {
-        "keys": [
-          "where can i buy"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "keys": [
-          "where can i buy a box"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
       },
       {
         "keys": [
@@ -6647,9 +6890,27 @@
           "where can i buy pokemon cards"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 4.75
+        "position": 4.333333333333334
+      },
+      {
+        "keys": [
+          "where can i buy pokemon cards near me"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "where can i buy pok\u00e9mon cards near me?"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
       },
       {
         "keys": [
@@ -6659,6 +6920,15 @@
         "impressions": 1,
         "ctr": 0,
         "position": 1
+      },
+      {
+        "keys": [
+          "where can i buy sealed mlb trading card wax boxes?"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
       },
       {
         "keys": [
@@ -6680,19 +6950,10 @@
       },
       {
         "keys": [
-          "where can i buy them from"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "where can i buy these boxes?"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
         "position": 3
       },
@@ -6707,12 +6968,30 @@
       },
       {
         "keys": [
+          "where can i find pokemon cards near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 14
+      },
+      {
+        "keys": [
           "where can i find trading cards in stock at a store near me?"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 3
+      },
+      {
+        "keys": [
+          "where can i get it"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
       },
       {
         "keys": [
@@ -6773,9 +7052,18 @@
           "where can i sell pokemon cards near me"
         ],
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 2,
         "ctr": 0,
-        "position": 2.8
+        "position": 5.5
+      },
+      {
+        "keys": [
+          "where can i sell sports cards"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
       },
       {
         "keys": [
@@ -6785,15 +7073,6 @@
         "impressions": 5,
         "ctr": 0,
         "position": 7.2
-      },
-      {
-        "keys": [
-          "where can i trade pokemon cards near me"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 4
       },
       {
         "keys": [
@@ -6827,27 +7106,9 @@
           "where can you sell baseball cards"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 3,
         "ctr": 0,
-        "position": 5
-      },
-      {
-        "keys": [
-          "where can you sell sports cards near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 5
-      },
-      {
-        "keys": [
-          "where could i buy pokemon cards"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
+        "position": 3
       },
       {
         "keys": [
@@ -6869,33 +7130,6 @@
       },
       {
         "keys": [
-          "where do you go to get pokemon cards graded"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "where in person"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 2
-      },
-      {
-        "keys": [
-          "where is the pok\u00e9mon"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "where to buy"
         ],
         "clicks": 0,
@@ -6914,15 +7148,6 @@
       },
       {
         "keys": [
-          "where to buy a football near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "where to buy a hobby box"
         ],
         "clicks": 0,
@@ -6932,7 +7157,7 @@
       },
       {
         "keys": [
-          "where to buy baseball cards near me"
+          "where to buy dungeon crawler carl trading cards"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -6941,16 +7166,25 @@
       },
       {
         "keys": [
-          "where to buy cards near me"
+          "where to buy football trading cards near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 7
+        "position": 1
       },
       {
         "keys": [
-          "where to buy dungeon crawler carl trading cards"
+          "where to buy graded pokemon cards"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "where to buy lorcana cards"
         ],
         "clicks": 0,
         "impressions": 1,
@@ -6968,48 +7202,12 @@
       },
       {
         "keys": [
-          "where to buy my little pony trading cards"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 23
-      },
-      {
-        "keys": [
           "where to buy needohs near me"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 1
-      },
-      {
-        "keys": [
-          "where to buy one"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 9
-      },
-      {
-        "keys": [
-          "where to buy one piece cards near me"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "where to buy packs"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 3
       },
       {
         "keys": [
@@ -7034,9 +7232,9 @@
           "where to buy pokemon cards"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 10,
         "ctr": 0,
-        "position": 4
+        "position": 3.2
       },
       {
         "keys": [
@@ -7058,21 +7256,30 @@
       },
       {
         "keys": [
-          "where to buy sports cards near me"
-        ],
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 5
-      },
-      {
-        "keys": [
           "where to buy topps marvel cards"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 8
+      },
+      {
+        "keys": [
+          "where to find topps baseball cards"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "where to find trading cards"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
       },
       {
         "keys": [
@@ -7103,15 +7310,6 @@
       },
       {
         "keys": [
-          "where to get football cards"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
           "where to get playing cards near me"
         ],
         "clicks": 0,
@@ -7139,6 +7337,33 @@
       },
       {
         "keys": [
+          "where to get pokemon cards near me"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "where to get pok\u00e9mon cards graded"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "keys": [
+          "where to get them"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
           "where to sale pokemon cards"
         ],
         "clicks": 0,
@@ -7160,9 +7385,9 @@
           "where to sell baseball cards near me"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 5
+        "position": 10.333333333333334
       },
       {
         "keys": [
@@ -7286,9 +7511,9 @@
           "who buys baseball cards near me"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 8.666666666666668
+        "position": 9.5
       },
       {
         "keys": [
@@ -7310,12 +7535,12 @@
       },
       {
         "keys": [
-          "who has pokemon cards in stock near me"
+          "who buys pokemon cards near me"
         ],
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 1
+        "position": 9.5
       },
       {
         "keys": [
@@ -7328,12 +7553,12 @@
       },
       {
         "keys": [
-          "who sells pokemon cards"
+          "who sells gamestop gift cards"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 10
+        "position": 2
       },
       {
         "keys": [
@@ -7346,21 +7571,21 @@
       },
       {
         "keys": [
+          "with cheap prices"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
           "within 30 miles"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 7
-      },
-      {
-        "keys": [
-          "wnba and nba"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 3
       },
       {
         "keys": [
@@ -7388,6 +7613,15 @@
         "impressions": 4,
         "ctr": 0,
         "position": 6.75
+      },
+      {
+        "keys": [
+          "yes please"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
       },
       {
         "keys": [
@@ -7425,28 +7659,28 @@
         "keys": [
           "https://davolishouseofcards.com/"
         ],
-        "clicks": 368,
-        "impressions": 5316,
-        "ctr": 0.0692249811888638,
-        "position": 3.7793453724604964
+        "clicks": 398,
+        "impressions": 5614,
+        "ctr": 0.0708941930887068,
+        "position": 3.870502315639473
       },
       {
         "keys": [
           "https://www.davolishouseofcards.com/"
         ],
-        "clicks": 78,
-        "impressions": 2262,
-        "ctr": 0.034482758620689655,
-        "position": 5.443854995579134
+        "clicks": 89,
+        "impressions": 2323,
+        "ctr": 0.0383125269048644,
+        "position": 5.520447696943608
       },
       {
         "keys": [
           "https://www.davolishouseofcards.com/products"
         ],
-        "clicks": 8,
-        "impressions": 585,
-        "ctr": 0.013675213675213675,
-        "position": 6.36068376068376
+        "clicks": 9,
+        "impressions": 652,
+        "ctr": 0.013803680981595092,
+        "position": 4.9447852760736195
       },
       {
         "keys": [
@@ -7462,36 +7696,27 @@
           "https://hs.davolishouseofcards.com/pricing"
         ],
         "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 2.833333333333333
-      },
-      {
-        "keys": [
-          "https://www.davolishouseofcards.com/category"
-        ],
-        "clicks": 0,
         "impressions": 3,
         "ctr": 0,
-        "position": 4
+        "position": 2.666666666666667
       },
       {
         "keys": [
           "https://www.davolishouseofcards.com/product"
         ],
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 11,
         "ctr": 0,
-        "position": 5.25
+        "position": 4.818181818181818
       },
       {
         "keys": [
           "https://www.davolishouseofcards.com/products/Lost-Thunder-3-Card-Pack-p805245403"
         ],
         "clicks": 0,
-        "impressions": 141,
+        "impressions": 107,
         "ctr": 0,
-        "position": 10.72340425531915
+        "position": 10.962616822429906
       },
       {
         "keys": [
@@ -7507,27 +7732,27 @@
           "https://www.davolishouseofcards.com/products/account"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0,
-        "position": 31
+        "position": 23.75
       },
       {
         "keys": [
           "https://www.davolishouseofcards.com/products/cart"
         ],
         "clicks": 0,
-        "impressions": 23,
+        "impressions": 28,
         "ctr": 0,
-        "position": 5.6521739130434785
+        "position": 7.785714285714286
       },
       {
         "keys": [
           "https://www.davolishouseofcards.com/products/pages/about"
         ],
         "clicks": 0,
-        "impressions": 21,
+        "impressions": 24,
         "ctr": 0,
-        "position": 13.380952380952381
+        "position": 12.625
       },
       {
         "keys": [
@@ -7545,16 +7770,16 @@
         "clicks": 0,
         "impressions": 4,
         "ctr": 0,
-        "position": 4
+        "position": 5
       },
       {
         "keys": [
           "https://www.davolishouseofcards.com/products/pages/shipping-payment"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 7
+        "position": 47.5
       },
       {
         "keys": [
@@ -7563,10 +7788,10 @@
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 8
+        "position": 61
       }
     ],
     "responseAggregationType": "byPage"
   },
-  "retrieved_at": "2026-12-21T17:36:21.382204+00:00"
+  "retrieved_at": "2026-12-28T17:25:11.952314+00:00"
 }
