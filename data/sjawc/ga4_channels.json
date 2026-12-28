@@ -33,13 +33,13 @@
       ],
       "metricValues": [
         {
-          "value": "2089"
+          "value": "1817"
         },
         {
-          "value": "2045"
+          "value": "1776"
         },
         {
-          "value": "206"
+          "value": "224"
         }
       ]
     },
@@ -51,13 +51,13 @@
       ],
       "metricValues": [
         {
-          "value": "688"
+          "value": "802"
         },
         {
-          "value": "578"
+          "value": "685"
         },
         {
-          "value": "23"
+          "value": "22"
         }
       ]
     },
@@ -69,13 +69,13 @@
       ],
       "metricValues": [
         {
-          "value": "236"
+          "value": "264"
         },
         {
-          "value": "144"
+          "value": "158"
         },
         {
-          "value": "20"
+          "value": "28"
         }
       ]
     },
@@ -87,13 +87,13 @@
       ],
       "metricValues": [
         {
-          "value": "169"
+          "value": "180"
         },
         {
-          "value": "117"
+          "value": "124"
         },
         {
-          "value": "18"
+          "value": "24"
         }
       ]
     },
@@ -105,13 +105,13 @@
       ],
       "metricValues": [
         {
-          "value": "130"
+          "value": "110"
         },
         {
-          "value": "113"
+          "value": "102"
         },
         {
-          "value": "36"
+          "value": "31"
         }
       ]
     },
@@ -123,13 +123,13 @@
       ],
       "metricValues": [
         {
-          "value": "105"
+          "value": "85"
         },
         {
-          "value": "97"
+          "value": "80"
         },
         {
-          "value": "55"
+          "value": "47"
         }
       ]
     },
@@ -141,31 +141,13 @@
       ],
       "metricValues": [
         {
-          "value": "95"
+          "value": "74"
         },
         {
-          "value": "58"
+          "value": "47"
         },
         {
-          "value": "6"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "Referral"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "37"
-        },
-        {
-          "value": "33"
-        },
-        {
-          "value": "7"
+          "value": "4"
         }
       ]
     },
@@ -177,13 +159,31 @@
       ],
       "metricValues": [
         {
-          "value": "35"
+          "value": "36"
         },
         {
-          "value": "35"
+          "value": "36"
         },
         {
-          "value": "11"
+          "value": "12"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "Referral"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "36"
+        },
+        {
+          "value": "32"
+        },
+        {
+          "value": "8"
         }
       ]
     },
@@ -195,31 +195,13 @@
       ],
       "metricValues": [
         {
-          "value": "33"
+          "value": "27"
         },
         {
-          "value": "30"
+          "value": "23"
         },
         {
-          "value": "35"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "Paid Other"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "15"
-        },
-        {
-          "value": "15"
-        },
-        {
-          "value": "8"
+          "value": "20"
         }
       ]
     },
@@ -231,13 +213,31 @@
       ],
       "metricValues": [
         {
-          "value": "9"
+          "value": "10"
         },
         {
           "value": "6"
         },
         {
           "value": "0"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "Paid Other"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "10"
+        },
+        {
+          "value": "10"
+        },
+        {
+          "value": "3"
         }
       ]
     }
