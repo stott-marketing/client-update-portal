@@ -16,7 +16,7 @@ def safe_tag(value):
 def pack(response):
     ds=[x["name"] for x in response.get("dimensionHeaders",[])]
     ms=[x["name"] for x in response.get("metricHeaders",[])]
-    return [dict(zip(ds,[x["value"] for x in row["dimensionValues"]]))|dict(zip(ms,[float(x["value"]) for x in row["metricValues"]])) for row in response.get("rows",[])]
+    return [dict(zip(ds,[x["value"] for x in row.get("dimensionValues",[])]))|dict(zip(ms,[float(x["value"]) for x in row["metricValues"]])) for row in response.get("rows",[])]
 def string_filter(field,values):
     return {"filter":{"fieldName":field,"inListFilter":{"values":values,"caseSensitive":False}}}
 def run(token,dimensions,metrics,start,end,filters=None):
@@ -31,48 +31,36 @@ def gsc(token,start,end,branded):
     url="https://www.googleapis.com/webmasters/v3/sites/"+urllib.parse.quote(AIROCIDE["search_console_site_url"],safe="")+"/searchAnalytics/query"
     rows=request_json(url,method="POST",headers={"Authorization":f"Bearer {token}"},body=body).get("rows",[])
     return {k:rows[0][k] for k in ("clicks","impressions","ctr","position")} if rows else {"clicks":0,"impressions":0,"ctr":None,"position":None}
+def and_filter(*rules): return {"andGroup":{"expressions":list(rules)}}
+def or_filter(*rules): return {"orGroup":{"expressions":list(rules)}}
+def print_rows(label,rows):
+    for row in rows:
+        print("PR_ROW|"+label+"|"+"|".join(f"{k}={safe_tag(v) if isinstance(v,str) else v}" for k,v in row.items()))
+    if not rows: print("PR_EMPTY|"+label)
 def main():
     token=google_access_token(AIROCIDE["google_profile"])
-    dims=["hostName","sessionSource","sessionMedium","sessionManualCampaignName"]
+    tagged=string_filter("sessionManualCampaignName",["kes_acquisition"])
+    referral=and_filter(string_filter("sessionSource",["accessnewswire.com"]),string_filter("sessionMedium",["referral"]))
+    combined=or_filter(tagged,referral)
+    www=string_filter("hostName",["www.airocide.com"])
+    shop=string_filter("hostName",["shop.airocide.com"])
     metrics=["sessions","activeUsers","engagedSessions","engagementRate"]
-    filters=string_filter("hostName",HOSTS)
-    rows=run(token,dims,metrics,START,END,filters)
-    result={"ga4_period":{"start":str(START),"end":str(END)},"campaign_candidates":[],"other_rows_count":0,"gsc":{}}
-    matches=[]
-    for row in rows:
-        tag=row["sessionManualCampaignName"]
-        src=row["sessionSource"]
-        medium=row["sessionMedium"]
-        tagged=tag not in ("","(not set)","(direct)","(organic)","(referral)")
-        match=bool(MARKER.search(" ".join((tag,src,medium))))
-        social_tag=tagged and bool(SOCIAL.search(src))
-        if match or social_tag:
-            safe={k:safe_tag(v) if isinstance(v,str) else v for k,v in row.items()}
-            safe["candidate_type"]="release-related marker" if match else "other tagged social; unconfirmed"
-            result["campaign_candidates"].append(safe)
-            if match and tagged: matches.append(tag)
-        else: result["other_rows_count"]+=1
-    # Get event counts explicitly for candidate campaigns; form_submit is not a validated lead.
-    if matches:
-        filt={"andGroup":{"expressions":[filters,string_filter("sessionManualCampaignName",sorted(set(matches))),string_filter("eventName",["form_submit","form_start","file_download"])]}}
-        try:
-            result["candidate_events"]=[{k:safe_tag(v) if isinstance(v,str) else v for k,v in row.items()} for row in run(token,dims+["eventName"],["eventCount"],START,END,filt)]
-        except urllib.error.HTTPError as exc: result["candidate_events_error"]="GA4 HTTP "+str(exc.code)
-        # Path-only landing page, no query parameters saved.
-        filt={"andGroup":{"expressions":[filters,string_filter("sessionManualCampaignName",sorted(set(matches)))]}}
-        try:
-            pages=run(token,["hostName","sessionManualCampaignName","landingPage"],["sessions"],START,END,filt)
-            result["candidate_landing_pages"]=[{k:safe_tag(v) if isinstance(v,str) else v for k,v in row.items()} for row in pages if MARKER.search(row.get("landingPage","")) or row.get("landingPage") in ("/","/contact/")]
-        except urllib.error.HTTPError as exc: result["candidate_landing_pages_error"]="GA4 HTTP "+str(exc.code)
+    print(f"PR_PERIOD|{START}|{END}")
+    for label,filters in (("commercial_tagged",and_filter(www,tagged)),("commercial_referral",and_filter(www,referral,{"notExpression":tagged})),("commercial_combined",and_filter(www,combined)),("residential_combined",and_filter(shop,combined))):
+        print_rows(label,run(token,[],metrics,START,END,filters))
+        event_filters=and_filter(filters,string_filter("eventName",["form_submit","form_start","file_download"]))
+        print_rows(label+"_events",run(token,["eventName"],["eventCount"],START,END,event_filters))
+    print_rows("commercial_sources",run(token,["sessionSource","sessionMedium","sessionManualCampaignName"],metrics,START,END,and_filter(www,combined)))
+    try: print_rows("commercial_tagged_content",run(token,["sessionManualSource","sessionManualMedium","sessionManualAdContent"],metrics,START,END,and_filter(www,tagged)))
+    except urllib.error.HTTPError as exc: print("PR_UNAVAILABLE|commercial_tagged_content|"+str(exc.code))
+    print_rows("commercial_tagged_landings",run(token,["landingPage"],["sessions"],START,END,and_filter(www,tagged)))
+    page=string_filter("pagePath",["/airocide-acquires-kes-technologies-replacement-lamp-business","/airocide-acquires-kes-technologies-replacement-lamp-business/"])
+    try: print_rows("release_page",run(token,[],["screenPageViews","activeUsers"],START,END,and_filter(www,page)))
+    except urllib.error.HTTPError as exc: print("PR_UNAVAILABLE|release_page|"+str(exc.code))
     days=(GSC_END-START).days+1
     pre_end=START-timedelta(days=1); pre_start=pre_end-timedelta(days=days-1)
     for label,a,b in (("before",pre_start,pre_end),("after",START,GSC_END)):
-        try:
-            result["gsc"][label]={"start":str(a),"end":str(b),"brand":gsc(token,a,b,True),"all":gsc(token,a,b,False)}
-        except urllib.error.HTTPError as exc: result["gsc"][label]={"error":"GSC HTTP "+str(exc.code)}
-    # Output intentionally limited to aggregate marketing data. Do not print raw responses or query strings.
-    print("PR_AUDIT_RESULT="+json.dumps(result,separators=(",",":")))
+        print_rows("gsc_"+label,[{"start":str(a),"end":str(b),"type":typ}|gsc(token,a,b,typ=="brand") for typ in ("brand","all")])
 if __name__=="__main__":
     try: main()
-    except urllib.error.HTTPError as exc:
-        raise SystemExit("Google API HTTP "+str(exc.code)) from None
+    except urllib.error.HTTPError as exc: raise SystemExit("Google API HTTP "+str(exc.code)) from None
