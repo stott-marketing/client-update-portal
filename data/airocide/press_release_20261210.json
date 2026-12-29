@@ -1,0 +1,160 @@
+{
+  "release_date": "2026-12-10",
+  "campaign": "kes_acquisition",
+  "audit_date": "2026-12-29",
+  "period": {
+    "start": "2026-12-10",
+    "end": "2026-12-28"
+  },
+  "commercial_tagged": {
+    "sessions": 7,
+    "activeUsers": 5,
+    "engagedSessions": 5,
+    "engagementRate": 0.7142857142857143
+  },
+  "commercial_referral": {
+    "sessions": 3,
+    "activeUsers": 2,
+    "engagedSessions": 2,
+    "engagementRate": 0.6666666666666666
+  },
+  "commercial_combined": {
+    "sessions": 10,
+    "activeUsers": 6,
+    "engagedSessions": 7,
+    "engagementRate": 0.7
+  },
+  "residential": {
+    "sessions": 1,
+    "activeUsers": 1,
+    "engagedSessions": 1,
+    "engagementRate": 1
+  },
+  "sources": [
+    {
+      "sessionSource": "facebook",
+      "sessionMedium": "social",
+      "sessionManualCampaignName": "kes_acquisition",
+      "sessions": 4,
+      "activeUsers": 3,
+      "engagedSessions": 2,
+      "engagementRate": 0.5
+    },
+    {
+      "sessionSource": "accessnewswire.com",
+      "sessionMedium": "referral",
+      "sessionManualCampaignName": "(referral)",
+      "sessions": 3,
+      "activeUsers": 2,
+      "engagedSessions": 2,
+      "engagementRate": 0.6666666666666666
+    },
+    {
+      "sessionSource": "accessnewswire",
+      "sessionMedium": "press_release",
+      "sessionManualCampaignName": "kes_acquisition",
+      "sessions": 2,
+      "activeUsers": 1,
+      "engagedSessions": 2,
+      "engagementRate": 1
+    },
+    {
+      "sessionSource": "linkedin",
+      "sessionMedium": "social",
+      "sessionManualCampaignName": "kes_acquisition",
+      "sessions": 1,
+      "activeUsers": 1,
+      "engagedSessions": 1,
+      "engagementRate": 1
+    }
+  ],
+  "content": [
+    {
+      "sessionManualSource": "facebook",
+      "sessionManualMedium": "social",
+      "sessionManualAdContent": "(not set)",
+      "sessions": 4,
+      "activeUsers": 3,
+      "engagedSessions": 2,
+      "engagementRate": 0.5
+    },
+    {
+      "sessionManualSource": "accessnewswire",
+      "sessionManualMedium": "press_release",
+      "sessionManualAdContent": "boilerplate",
+      "sessions": 2,
+      "activeUsers": 1,
+      "engagedSessions": 2,
+      "engagementRate": 1
+    },
+    {
+      "sessionManualSource": "linkedin",
+      "sessionManualMedium": "social",
+      "sessionManualAdContent": "(not set)",
+      "sessions": 1,
+      "activeUsers": 1,
+      "engagedSessions": 1,
+      "engagementRate": 1
+    }
+  ],
+  "landings": [
+    {
+      "landingPage": "/airocide-acquires-kes-technologies-replacement-lamp-business",
+      "sessions": 6
+    },
+    {
+      "landingPage": "/",
+      "sessions": 1
+    }
+  ],
+  "page": {
+    "screenPageViews": 12,
+    "activeUsers": 6
+  },
+  "commercial_events": {
+    "form_submit": 0,
+    "form_start": 0,
+    "file_download": 0
+  },
+  "gsc": {
+    "before": {
+      "start": "2026-11-23",
+      "end": "2026-12-09",
+      "type": "brand",
+      "clicks": 59,
+      "impressions": 573,
+      "ctr": 0.10296684118673648,
+      "position": 4.333333333333334
+    },
+    "after": {
+      "start": "2026-12-10",
+      "end": "2026-12-26",
+      "type": "brand",
+      "clicks": 36,
+      "impressions": 523,
+      "ctr": 0.06883365200764818,
+      "position": 4.384321223709369
+    },
+    "all_before": {
+      "start": "2026-11-23",
+      "end": "2026-12-09",
+      "type": "all",
+      "clicks": 158,
+      "impressions": 10394,
+      "ctr": 0.01520107754473735,
+      "position": 15.532230132768905
+    },
+    "all_after": {
+      "start": "2026-12-10",
+      "end": "2026-12-26",
+      "type": "all",
+      "clicks": 103,
+      "impressions": 10420,
+      "ctr": 0.009884836852207294,
+      "position": 19.677735124760076
+    }
+  },
+  "access_newswire_reporting": "not_available",
+  "method": "GA4 session filter exact kes_acquisition manual campaign or accessnewswire.com referral, scoped to www.airocide.com; deduplicated users from aggregate query. Shop hostname measured separately. GSC brand regex Airocide spelling variants, SteriLumen and Fighter Flex; finalized equal-length windows; association only.",
+  "audit_workflow_run": 52569905724
+}

@@ -363,6 +363,82 @@ def public_updates_script(client_slug: str) -> str:
 """
 
 
+def press_release_html(data: dict) -> str:
+    commercial = data["commercial_combined"]
+    tagged = data["commercial_tagged"]
+    referral = data["commercial_referral"]
+    before, after = data["gsc"]["before"], data["gsc"]["after"]
+    all_before, all_after = data["gsc"]["all_before"], data["gsc"]["all_after"]
+    rows = []
+    for item in data["sources"]:
+        label = {"facebook": "Facebook", "linkedin": "LinkedIn", "accessnewswire": "ACCESS Newswire", "accessnewswire.com": "ACCESS Newswire"}.get(item["sessionSource"], item["sessionSource"])
+        method = "UTM-tagged campaign" if item["sessionManualCampaignName"] == data["campaign"] else "Untagged referral"
+        rows.append(f"<tr><td>{safe(label)}</td><td>{safe(method)}</td><td>{number(item['sessions'])}</td><td>{number(item['engagedSessions'])}</td></tr>")
+    source_rows = "\n".join(rows)
+    total_landings = sum(item["sessions"] for item in data["landings"] if "airocide-acquires-kes-technologies-replacement-lamp-business" in item["landingPage"])
+    gsc_rows = "\n".join(f"<tr><td>{label}</td><td>{number(a)}</td><td>{number(b)}</td><td>{pct_change(a,b)}</td></tr>" for label,a,b in [
+        ("Brand-related search clicks",before["clicks"],after["clicks"]),
+        ("Brand-related search impressions",before["impressions"],after["impressions"]),
+        ("All organic search clicks",all_before["clicks"],all_after["clicks"]),
+        ("All organic search impressions",all_before["impressions"],all_after["impressions"]),
+    ])
+    return f"""        <section class="card" id="press-release-performance">
+          <h2>Press Release &amp; Media Performance</h2>
+          <p class="summary"><strong>KES Technologies acquisition announcement | December 10, 2026</strong>. As part of the release and social media promotion, UTM tracking was implemented on available links to measure activity reaching the Airocide website. This independent website analysis excludes ACCESS Newswire's proprietary distribution, readership, potential reach and link-click analytics, which are not available to Stott Marketing.</p>
+          <p class="source-note">GA4 campaign attribution: {safe(period_label(data["period"]))}. Verified December 29, 2026. Exact UTM campaign: <strong>{safe(data["campaign"])}</strong>.</p>
+          <div class="grid-3">
+            <article class="panel growth">
+              <h3>Identifiable commercial activity</h3>
+              <div class="stat-list">
+                <div class="stat"><span>Sessions</span><strong>{number(commercial["sessions"])}</strong></div>
+                <div class="stat"><span>Active users</span><strong>{number(commercial["activeUsers"])}</strong></div>
+                <div class="stat"><span>Engaged sessions</span><strong>{number(commercial["engagedSessions"])}</strong></div>
+                <div class="stat"><span>Engagement rate</span><strong>{pct(commercial["engagementRate"])}</strong></div>
+              </div>
+            </article>
+            <article class="panel seo">
+              <h3>Attribution and lead activity</h3>
+              <div class="stat-list">
+                <div class="stat"><span>UTM-tagged sessions</span><strong>{number(tagged["sessions"])}</strong></div>
+                <div class="stat"><span>Additional Newswire referral sessions</span><strong>{number(referral["sessions"])}</strong></div>
+                <div class="stat"><span>Tracked form submissions</span><strong>{number(data["commercial_events"]["form_submit"])}</strong></div>
+                <div class="stat"><span>Tracked form starts</span><strong>{number(data["commercial_events"]["form_start"])}</strong></div>
+              </div>
+            </article>
+            <article class="panel foundation">
+              <h3>Announcement page activity</h3>
+              <div class="stat-list">
+                <div class="stat"><span>Page views (all sources)</span><strong>{number(data["page"]["screenPageViews"])}</strong></div>
+                <div class="stat"><span>Active users (all sources)</span><strong>{number(data["page"]["activeUsers"])}</strong></div>
+                <div class="stat"><span>Tagged sessions landing on announcement</span><strong>{number(total_landings)}</strong></div>
+              </div>
+              <p><a href="https://www.airocide.com/airocide-acquires-kes-technologies-replacement-lamp-business/" target="_blank" rel="noopener">View announcement on Airocide.com</a></p>
+            </article>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Source</th><th>Attribution</th><th>Sessions</th><th>Engaged sessions</th></tr></thead>
+              <tbody>{source_rows}</tbody>
+            </table>
+          </div>
+          <p class="source-note">Commercial totals use www.airocide.com and combine the exact campaign with contemporaneous accessnewswire.com referrals; the latter are not individually confirmed release clicks. Active users are deduplicated within the combined GA4 query. Two tagged Newswire sessions carried the boilerplate content label; no separate full-release link label appeared in the observed campaign rows. GA4 cannot measure release clicks that never reached a tracked page. One additional residential shop referral session is independently tracked and excluded from commercial totals. No tracked form submissions, form starts or file downloads were found for the combined commercial filter; phone inquiries are not attributed.</p>
+          <h3>Brand-related search activity</h3>
+          <p class="summary">Google Search Console comparison of equal 17-day windows: {safe(period_label(before))} versus {safe(period_label(after))}. Brand-related search includes Airocide spelling variants, SteriLumen and Fighter Flex. This is directional context, not evidence of causation by the press release; holiday seasonality and other marketing can influence the results.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Search metric</th><th>Before release</th><th>After release</th><th>Change</th></tr></thead>
+            <tbody>{gsc_rows}</tbody>
+          </table></div>
+          <h3>Verified public distribution examples</h3>
+          <p class="summary">The announcement was published on ACCESS Newswire and publicly visible in syndicated coverage, including StreetInsider, NEWSnet Los Angeles and Newsfilter. These examples confirm distribution, not total media pickups, unique readership or independent editorial coverage.</p>
+          <ul class="progress-list">
+            <li><a href="https://www.accessnewswire.com/newsroom/en/consumer-and-retail-products/airocide-systems-completes-strategic-acquisition-of-kes-technologies-a-1551205" target="_blank" rel="noopener">Original ACCESS Newswire release</a></li>
+            <li><a href="https://www.streetinsider.com/ACCESS%2BNewswire/Airocide%2BSystems%2BCompletes%2BStrategic%2BAcquisition%2Bof%2BKES%2BTechnologies%27%2BAirocide%2BReplacement%2BLamp%2Band%2BCartridge%2BBusiness/27461282.html" target="_blank" rel="noopener">StreetInsider</a></li>
+            <li><a href="https://losangeles.newsnetmedia.com/story/632832/airocide-systems-completes-strategic-acquisition-of-kes-technologies-airocide-replacement-lamp-and-cartridge-business/" target="_blank" rel="noopener">NEWSnet Los Angeles</a></li>
+            <li><a href="https://newsfilter.io/articles/airocide-systems-completes-strategic-acquisition-of-kes-technologies-airocide-6b543c4972895b039f92977e021b70ee" target="_blank" rel="noopener">Newsfilter</a></li>
+          </ul>
+          <p class="source-note">Sources: Google Analytics 4, finalized Google Search Console, public publication examples. ACCESS Newswire analytics: unavailable. This dated campaign snapshot is separate from the daily site-wide reporting refresh.</p>
+        </section>"""
+
 def page() -> str:
     refresh = load("refresh_summary.json")
     ga4 = load("ga4.json")
@@ -790,6 +866,8 @@ def page() -> str:
           </div>
           <p class="source-note">Historical WPForms entry recovery may be available if prior stored submissions are needed. Otherwise, reporting can move forward using newly stored form submissions from the current setup.</p>
         </section>
+
+{press_release_html(load("press_release_20261210.json"))}
 
         <section class="card">
           <h2>Growth Infrastructure Assessment</h2>
