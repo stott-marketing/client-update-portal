@@ -34,7 +34,9 @@ def refresh_visibility(access_token, site_url, current, previous):
             return {k: rows[0].get(k) for k in ("clicks", "impressions", "ctr", "position")}
         current_totals = totals(current)
         previous_totals = totals(previous)
-        top = query(current, dimensions=["query"], rowLimit=5).get("rows", [])
+        rows = query(current, dimensions=["query"], rowLimit=1000).get("rows", [])
+        top = sorted((r for r in rows if any(c.isalpha() for c in (r.get("keys") or [""])[0])),
+                     key=lambda r: (r.get("clicks", 0), r.get("impressions", 0)), reverse=True)[:3]
         result["segments"][name] = {"current": current_totals, "previous": previous_totals,
             "queries": [{"query": (r.get("keys") or [""])[0], **{k: r.get(k) for k in ("clicks", "impressions", "ctr", "position")}} for r in top]}
     return result
