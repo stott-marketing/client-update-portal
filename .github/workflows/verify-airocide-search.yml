@@ -1,4 +1,4 @@
-name: Verify Airocide search performance
+name: Verify readable Airocide search queries
 on:
   push:
     branches: [airocide-search-performance]
