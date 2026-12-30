@@ -72,6 +72,7 @@ jobs:
             data/airocide/ga4_additional_prev.json \
             data/airocide/youtube.json \
             data/airocide/google_ads.json \
+            data/airocide/search_visibility.json \
             data/airocide/search_console.json \
             data/airocide/search_atlas.json \
             data/airocide/refresh_summary.json \

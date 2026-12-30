@@ -1,0 +1,88 @@
+{
+  "brand_pattern": "(?i)(airocide|aerocide|airicide|aircide|airo[ -]cide)",
+  "comparison_period": {
+    "end": "2026-11-29",
+    "start": "2026-10-31"
+  },
+  "period": {
+    "end": "2026-12-29",
+    "start": "2026-11-30"
+  },
+  "segments": {
+    "branded": {
+      "current": {
+        "clicks": 86,
+        "ctr": 0.091005291005291,
+        "impressions": 945,
+        "position": 4.432804232804233
+      },
+      "previous": {
+        "clicks": 92,
+        "ctr": 0.09072978303747535,
+        "impressions": 1014,
+        "position": 4.841222879684418
+      },
+      "queries": [
+        {
+          "clicks": 41,
+          "ctr": 0.11815561959654179,
+          "impressions": 347,
+          "position": 2.8645533141210375,
+          "query": "airocide"
+        },
+        {
+          "clicks": 22,
+          "ctr": 0.2268041237113402,
+          "impressions": 97,
+          "position": 1.9690721649484537,
+          "query": "airocide systems"
+        },
+        {
+          "clicks": 17,
+          "ctr": 0.10240963855421686,
+          "impressions": 166,
+          "position": 4.186746987951807,
+          "query": "airocide air purifier"
+        }
+      ]
+    },
+    "non_branded": {
+      "current": {
+        "clicks": 1,
+        "ctr": 0.00010144045445323595,
+        "impressions": 9858,
+        "position": 26.730269831608844
+      },
+      "previous": {
+        "clicks": 4,
+        "ctr": 0.0006509357200976403,
+        "impressions": 6145,
+        "position": 21.387306753458095
+      },
+      "queries": [
+        {
+          "clicks": 1,
+          "ctr": 0.06666666666666667,
+          "impressions": 15,
+          "position": 11.733333333333333,
+          "query": "air purifier for cannabis"
+        },
+        {
+          "clicks": 0,
+          "ctr": 0,
+          "impressions": 233,
+          "position": 22.167381974248926,
+          "query": "air purifier for mold"
+        },
+        {
+          "clicks": 0,
+          "ctr": 0,
+          "impressions": 186,
+          "position": 18.86021505376344,
+          "query": "commercial hvac air purification system"
+        }
+      ]
+    }
+  },
+  "source": "google_search_console"
+}
