@@ -520,11 +520,55 @@ def youtube_studio_card(data: dict) -> str:
         </section>"""
 
 
+def search_visibility_cards(visibility: dict, atlas: dict) -> str:
+    if not visibility.get("segments"):
+        return ""
+    segments = visibility["segments"]
+    def render_segment(key, title, panel):
+        segment = segments[key]
+        current, previous = segment["current"], segment["previous"]
+        ctr = pct(current["ctr"], 2) if current.get("ctr") is not None else "—"
+        position = number(current["position"], 1) if current.get("position") is not None else "—"
+        queries = "".join(
+            f'<div class="stat"><span>{safe(q["query"])}</span><strong>{number(q.get("clicks"))} {"click" if q.get("clicks") == 1 else "clicks"}</strong></div>'
+            for q in segment.get("queries", [])
+        )
+        return f"""<article class="panel {panel}">
+            <h3>{title}</h3><div class="stat-list">
+              <div class="stat"><span>Clicks</span><strong>{number(current.get("clicks"))}</strong></div>
+              <div class="stat"><span>Impressions</span><strong>{number(current.get("impressions"))}</strong></div>
+              <div class="stat"><span>CTR</span><strong>{ctr}</strong></div>
+              <div class="stat"><span>Average position</span><strong>{position}</strong></div>
+              <div class="stat"><span>Clicks vs. previous period</span><strong>{pct_change(float(previous.get("clicks") or 0), float(current.get("clicks") or 0))}</strong></div>
+            </div>
+            {f'<h4>Top queries</h4><div class="stat-list">{queries}</div>' if queries else ''}
+          </article>"""
+    project = atlas.get("domain") or {}
+    metrics = project.get("metrics") or {}
+    atlas_note = ""
+    if metrics:
+        status = "Last available snapshot" if atlas.get("source") == "search_atlas_cached_fallback" else "Project summary"
+        atlas_note = (f'<p class="source-note">Search Atlas | {safe(project.get("domain") or "Domain unavailable")} | '
+                      f'{status} · {number(metrics.get("keyword_count"))} keywords · '
+                      f'{number(metrics.get("top_3_keywords_count"))} in top 3. Branded split unavailable.</p>')
+    stale = " | Last successful refresh" if visibility.get("status") == "stale" else ""
+    return f"""<section class="card" id="seo-keyword-performance">
+          <h2>SEO Keyword Performance</h2>
+          <p class="source-note">Google Search Console | {safe(period_label(visibility["period"]))} vs. {safe(period_label(visibility["comparison_period"]))}{stale}</p>
+          <div class="grid-2">
+            {render_segment("branded", "Branded keywords", "foundation")}
+            {render_segment("non_branded", "Non-branded keywords", "growth")}
+          </div>
+          <p class="source-note">Branded includes Airocide and common misspellings. Anonymous queries are excluded.</p>
+          {atlas_note}
+        </section>"""
+
 def page() -> str:
     refresh = load("refresh_summary.json")
     ga4 = load("ga4.json")
     hostname_data = load("ga4_hostname.json")
     sc = load("search_console.json")
+    visibility = load("search_visibility.json") if (DATA / "search_visibility.json").exists() else {}
     atlas = load("search_atlas.json")
     milestones = load_list("milestones.json")
     youtube = load("youtube.json") if (DATA / "youtube.json").exists() else {}
@@ -784,7 +828,7 @@ def page() -> str:
               <h3>Keyword footprint</h3>
               <div class="stat-list">
                 <div class="stat"><span>April keyword baseline</span><strong>{number(april_keywords)}</strong></div>
-                <div class="stat"><span>Current tracked keywords</span><strong>{number(current_keywords)}</strong></div>
+                <div class="stat"><span>Latest available keyword count</span><strong>{number(current_keywords)}</strong></div>
                 <div class="stat"><span>Progress</span><strong>{pct_change(april_keywords, current_keywords)}</strong></div>
                 <div class="stat"><span>Top-3 keywords</span><strong>{number(se.get("top_3_keywords_count"))}</strong></div>
               </div>
@@ -849,6 +893,8 @@ def page() -> str:
             </table>
           </div>
         </section>
+
+        {search_visibility_cards(visibility, atlas)}
 
         <section class="card">
           <h2>Google Search Console Visibility</h2>
