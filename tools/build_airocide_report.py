@@ -418,6 +418,41 @@ def press_release_html(data: dict) -> str:
           </table></div>
         </section>"""
 
+def google_ads_card(ads: dict) -> str:
+    if not ads.get("metrics"):
+        return """<section class="card" id="google-ads-performance">
+          <h2>Google Ads Performance</h2>
+          <p class="source-note">Google Ads reporting unavailable.</p>
+        </section>"""
+    m = ads["metrics"]
+    currency = ads.get("currency") or "USD"
+    def amount(value):
+        if value is None:
+            return "—"
+        return money(value, 2) if currency == "USD" else f"{safe(currency)} {float(value):,.2f}"
+    period = ads.get("period") or {}
+    status = " | Last successful refresh" if ads.get("status") == "stale" else ""
+    ctr = pct(m["ctr"]) if m.get("ctr") is not None else "—"
+    return f"""<section class="card" id="google-ads-performance">
+          <h2>Google Ads Performance</h2>
+          <p class="source-note">Google Ads | {safe(period.get("start", ""))} to {safe(period.get("end", ""))}{status}</p>
+          <div class="grid-3">
+            <article class="panel foundation"><h3>Spend &amp; clicks</h3><div class="stat-list">
+              <div class="stat"><span>Spend</span><strong>{amount(m.get("spend"))}</strong></div>
+              <div class="stat"><span>Clicks</span><strong>{number(m.get("clicks"))}</strong></div>
+            </div></article>
+            <article class="panel seo"><h3>Conversions</h3><div class="stat-list">
+              <div class="stat"><span>Reported conversions</span><strong>{number(m.get("conversions"), 1)}</strong></div>
+              <div class="stat"><span>Cost per conversion</span><strong>{amount(m.get("cost_per_conversion"))}</strong></div>
+            </div></article>
+            <article class="panel growth"><h3>Ad visibility</h3><div class="stat-list">
+              <div class="stat"><span>Impressions</span><strong>{number(m.get("impressions"))}</strong></div>
+              <div class="stat"><span>Click-through rate</span><strong>{ctr}</strong></div>
+            </div></article>
+          </div>
+        </section>"""
+
+
 def page() -> str:
     refresh = load("refresh_summary.json")
     ga4 = load("ga4.json")
@@ -425,6 +460,7 @@ def page() -> str:
     sc = load("search_console.json")
     atlas = load("search_atlas.json")
     milestones = load_list("milestones.json")
+    ads = load("google_ads.json") if (DATA / "google_ads.json").exists() else {}
 
     ga = ga4["metrics"]
     atlas_is_cached = atlas.get("source") == "search_atlas_cached_fallback"
@@ -682,14 +718,7 @@ def page() -> str:
           </div>
         </section>
 
-        <section class="card" id="google-ads-performance">
-          <h2>Google Ads Performance</h2>
-          <div class="grid-3">
-            <article class="panel foundation"><h3>Spend &amp; clicks</h3><p>Reporting pending connection.</p></article>
-            <article class="panel seo"><h3>Conversions</h3><p>Reporting pending connection.</p></article>
-            <article class="panel growth"><h3>Cost per conversion</h3><p>Reporting pending connection.</p></article>
-          </div>
-        </section>
+        {google_ads_card(ads)}
 
         <section class="card">
           <h2>SEO Progress Since April 1</h2>

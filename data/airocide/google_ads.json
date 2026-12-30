@@ -1,0 +1,17 @@
+{
+  "currency": "USD",
+  "metrics": {
+    "clicks": 459,
+    "conversions": 3.0,
+    "cost_per_conversion": 148.76908699999998,
+    "ctr": 0.0367229378350268,
+    "impressions": 12499,
+    "spend": 446.307261
+  },
+  "period": {
+    "end": "2026-12-29",
+    "start": "2026-11-30"
+  },
+  "refreshed_at": "2026-12-30T20:51:57.102298+00:00",
+  "status": "connected"
+}
