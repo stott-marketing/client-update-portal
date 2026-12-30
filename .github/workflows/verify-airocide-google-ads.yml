@@ -1,0 +1,48 @@
+name: Verify Airocide Google Ads access
+on:
+  push:
+    branches: [airocide-google-ads-verification]
+    paths: [.github/workflows/verify-airocide-google-ads.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify read-only Google Ads access
+        env:
+          ADS_CONFIG: ${{ secrets.GOOGLE_ADS_CONFIG_JSON }}
+          OAUTH_CLIENT: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          TOKEN: ${{ secrets.STOTT_PRIMARY_GOOGLE_TOKEN_JSON || secrets.GOOGLE_TOKEN_JSON }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request, urllib.parse, urllib.error, re
+          def fail(message):
+              print(message)
+              raise SystemExit(1)
+          for key in ("ADS_CONFIG", "OAUTH_CLIENT", "TOKEN"):
+              if not os.environ.get(key): fail("Missing configured secret: " + key)
+          try:
+              config=json.loads(os.environ["ADS_CONFIG"])
+              client=json.loads(os.environ["OAUTH_CLIENT"])
+              token=json.loads(os.environ["TOKEN"])
+              client=client.get("installed") or client.get("web") or client
+              if token.get("client_id") and token.get("client_secret"): client=token
+              payload=urllib.parse.urlencode({"client_id":client["client_id"],"client_secret":client["client_secret"],"refresh_token":token["refresh_token"],"grant_type":"refresh_token"}).encode()
+              req=urllib.request.Request("https://oauth2.googleapis.com/token",data=payload,method="POST")
+              with urllib.request.urlopen(req,timeout=40) as response: access=json.load(response)["access_token"]
+              headers={"Authorization":"Bearer "+access,"developer-token":config["developer_token"],"Content-Type":"application/json"}
+              manager=config.get("login_customer_id") or config.get("manager_customer_id")
+              if manager: headers["login-customer-id"]=str(manager).replace("-","")
+              query="SELECT customer.currency_code, metrics.cost_micros, metrics.impressions, metrics.clicks, metrics.conversions FROM customer WHERE segments.date DURING LAST_30_DAYS"
+              req=urllib.request.Request("https://googleads.googleapis.com/v26/customers/2325073221/googleAds:searchStream",data=json.dumps({"query":query}).encode(),headers=headers,method="POST")
+              with urllib.request.urlopen(req,timeout=60) as response: batches=json.load(response)
+              rows=[r for b in batches for r in b.get("results",[])]
+              print("Google Ads read succeeded. Reporting rows:",len(rows))
+          except urllib.error.HTTPError as e:
+              body=e.read().decode(errors="replace")
+              codes=sorted(set(re.findall(r'"(?:[A-Z][A-Z_]{3,})"',body)))
+              fail("HTTP "+str(e.code)+"; error codes: "+", ".join(codes[:12]))
+          except Exception as e:
+              fail("Verification failed: "+type(e).__name__)
+          PY
