@@ -2,6 +2,11 @@
 
 Run locally with Python 3 and an authenticated GitHub CLI. The OAuth client
 must be a Google Desktop app client. No tokens are printed or saved to disk.
+
+Setup prerequisite: enable YouTube Data API v3 AND YouTube Analytics API in
+the Google Cloud project owning this OAuth client. These APIs are separate
+from GA4 and may be disabled even when other reporting connections work.
+Testing-mode OAuth refresh tokens may expire after seven days.
 """
 import argparse
 import base64
@@ -26,14 +31,42 @@ SCOPES = (
 REPO = "stott-marketing/client-update-portal"
 
 
-def fetch_json(request):
+def fetch_json(request, stage):
     try:
         with urllib.request.urlopen(request, timeout=45) as response:
             return json.load(response)
     except urllib.error.HTTPError as exc:
-        raise SystemExit(f"Google API returned HTTP {exc.code}. Check channel access and API configuration.") from None
+        # Never print the raw response, request URL/headers, or token fields.
+        reasons = set()
+        try:
+            payload = json.loads(exc.read(65536))
+            error = payload.get("error", {})
+            if isinstance(error, dict):
+                for item in error.get("errors", []):
+                    if isinstance(item, dict):
+                        reasons.add(item.get("reason", ""))
+                for item in error.get("details", []):
+                    if isinstance(item, dict):
+                        reasons.add(item.get("reason", ""))
+            elif error in ("invalid_grant", "invalid_client", "access_denied"):
+                reasons.add(error)
+        except (ValueError, TypeError, AttributeError):
+            pass
+        known = reasons.intersection({"accessNotConfigured", "SERVICE_DISABLED", "insufficientPermissions",
+                                      "forbidden", "youtubeSignupRequired", "channelNotFound",
+                                      "quotaExceeded", "dailyLimitExceeded", "invalid_grant",
+                                      "invalid_client", "access_denied"})
+        hint = "Confirm channel permissions and that both YouTube APIs are enabled in the OAuth client's Google Cloud project."
+        if reasons.intersection({"accessNotConfigured", "SERVICE_DISABLED"}):
+            hint = "API disabled: enable YouTube Data API v3 and YouTube Analytics API in the Google Cloud project owning the OAuth client, then allow time for activation."
+        elif "invalid_grant" in reasons:
+            hint = "Consent/code expired or revoked; authorize again. Testing-mode refresh tokens may expire after seven days."
+        elif reasons.intersection({"quotaExceeded", "dailyLimitExceeded"}):
+            hint = "Google API quota was exceeded; check the project's API quotas before retrying."
+        reason = ", ".join(sorted(known)) or "not disclosed"
+        raise SystemExit(f"{stage}: HTTP {exc.code}; reason: {reason}. {hint} Credentials were not saved.") from None
     except urllib.error.URLError:
-        raise SystemExit("Could not reach Google. Check network access.") from None
+        raise SystemExit(f"{stage}: could not reach Google. Check network access. Credentials were not saved.") from None
 
 
 def main():
@@ -95,13 +128,13 @@ def main():
         "code": result["code"], "client_id": client_id, "client_secret": client_secret,
         "redirect_uri": redirect, "grant_type": "authorization_code", "code_verifier": verifier,
     }).encode()
-    token = fetch_json(urllib.request.Request("https://oauth2.googleapis.com/token", data=payload))
+    token = fetch_json(urllib.request.Request("https://oauth2.googleapis.com/token", data=payload), "Google OAuth token exchange")
     if not token.get("refresh_token"):
         raise SystemExit("Google did not return a refresh token. Reauthorize with consent.")
     headers = {"Authorization": "Bearer " + token["access_token"]}
     channels = fetch_json(urllib.request.Request(
         "https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", headers=headers
-    ))
+    ), "YouTube Data API v3 — channel verification")
     if not any(c.get("snippet", {}).get("title", "").strip().casefold() == "airocide systems"
                for c in channels.get("items", [])):
         raise SystemExit("The authorized channel is not Airocide Systems. Nothing was saved.")
@@ -110,7 +143,7 @@ def main():
         "ids": "channel==MINE", "startDate": (end - timedelta(days=29)).isoformat(),
         "endDate": end.isoformat(), "metrics": "views,estimatedMinutesWatched",
     })
-    fetch_json(urllib.request.Request("https://youtubeanalytics.googleapis.com/v2/reports?" + query, headers=headers))
+    fetch_json(urllib.request.Request("https://youtubeanalytics.googleapis.com/v2/reports?" + query, headers=headers), "YouTube Analytics API — read-only reporting verification")
     secret = json.dumps({"client_id": client_id, "client_secret": client_secret,
                          "refresh_token": token["refresh_token"]})
     saved = subprocess.run(["gh", "secret", "set", "AIROCIDE_YOUTUBE_TOKEN_JSON", "--repo", REPO],
