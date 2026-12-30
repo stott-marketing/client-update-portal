@@ -827,18 +827,26 @@ def page() -> str:
 
 {press_release_html(load("press_release_20261210.json"))}
 
-        <section class="card">
-          <h2>Growth Infrastructure Assessment</h2>
+        <section class="card" id="commercial-lead-intelligence">
+          <h2>Commercial Lead Intelligence &amp; Performance</h2>
           <div class="grid-2">
             <article class="panel seo">
-              <h3>Instantly</h3>
-              <p>Outbound campaigns, deliverability, sequencing and prospecting.</p>
+              <h3>Lead Intelligence Platform</h3>
+              <p>Prospect activity and priority metrics pending.</p>
+              <p><a href="https://leads.stott.marketing/airocide/" target="_blank" rel="noopener">View Lead Intelligence Platform</a></p>
             </article>
             <article class="panel growth">
-              <h3>Go High Level</h3>
-              <p>Inbound forms, CRM, follow-up automation, SMS/email and reporting.</p>
+              <h3>Commercial Lead Quality</h3>
+              <div class="stat-list">
+                <div class="stat"><span>Form submissions</span><strong>37</strong></div>
+                <div class="stat"><span>Legitimate submissions</span><strong>12</strong></div>
+                <div class="stat"><span>New buyer prospects</span><strong>3</strong></div>
+                <div class="stat"><span>Dealer prospects</span><strong>2</strong></div>
+              </div>
+              <p class="source-note">Keith’s assessment · Nov 16–Dec 29, 2026</p>
             </article>
           </div>
+          <p class="source-note">Go High Level pipeline reporting pending.</p>
         </section>
 
         <section class="card">
