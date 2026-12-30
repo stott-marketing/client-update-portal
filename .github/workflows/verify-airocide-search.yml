@@ -1,4 +1,4 @@
-name: Preview Airocide SEO cards
+name: Validate Airocide SEO card preview
 on:
   push:
     branches: [airocide-search-performance]
