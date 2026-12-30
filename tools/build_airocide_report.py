@@ -682,12 +682,12 @@ def page() -> str:
           </div>
         </section>
 
-        <section class="card">
-          <h2>Paid Search Launch Readiness</h2>
+        <section class="card" id="google-ads-performance">
+          <h2>Google Ads Performance</h2>
           <div class="grid-3">
-            <article class="panel foundation"><h3>Account ready</h3><p>Google Ads account opened and configured for Airocide Systems.</p></article>
-            <article class="panel seo"><h3>Campaign built</h3><p>Campaign structure and search-intent targeting have been prepared for launch review.</p></article>
-            <article class="panel growth"><h3>Activation step</h3><p>Awaiting billing connection.</p></article>
+            <article class="panel foundation"><h3>Spend &amp; clicks</h3><p>Reporting pending connection.</p></article>
+            <article class="panel seo"><h3>Conversions</h3><p>Reporting pending connection.</p></article>
+            <article class="panel growth"><h3>Cost per conversion</h3><p>Reporting pending connection.</p></article>
           </div>
         </section>
 
@@ -832,21 +832,15 @@ def page() -> str:
           <div class="grid-2">
             <article class="panel seo">
               <h3>Lead Intelligence Platform</h3>
-              <p>Prospect activity and priority metrics pending.</p>
+              <p>Review Activity for identified companies and contacts, recent website engagement and potential sales opportunities.</p>
               <p><a href="https://leads.stott.marketing/airocide/" target="_blank" rel="noopener">View Lead Intelligence Platform</a></p>
             </article>
             <article class="panel growth">
-              <h3>Commercial Lead Quality</h3>
-              <div class="stat-list">
-                <div class="stat"><span>Form submissions</span><strong>37</strong></div>
-                <div class="stat"><span>Legitimate submissions</span><strong>12</strong></div>
-                <div class="stat"><span>New buyer prospects</span><strong>3</strong></div>
-                <div class="stat"><span>Dealer prospects</span><strong>2</strong></div>
-              </div>
-              <p class="source-note">Keith’s assessment · Nov 16–Dec 29, 2026</p>
+              <h3>Sales follow-up</h3>
+              <p>Review company and contact profiles for priority, conversion potential and sales decisions.</p>
+              <p class="source-note">Live platform totals and Go High Level pipeline metrics pending.</p>
             </article>
           </div>
-          <p class="source-note">Go High Level pipeline reporting pending.</p>
         </section>
 
         <section class="card">
