@@ -1,0 +1,60 @@
+name: Verify Airocide search performance
+on:
+  push:
+    branches: [airocide-search-performance]
+    paths: [.github/workflows/verify-airocide-search.yml]
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify read-only source data
+        env:
+          TOKEN: ${{ secrets.STOTT_PRIMARY_GOOGLE_TOKEN_JSON || secrets.GOOGLE_TOKEN_JSON }}
+          CLIENT: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          ATLAS: ${{ secrets.SEARCH_ATLAS_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          from pathlib import Path
+          from datetime import date, timedelta
+          from tools.airocide_search_visibility import refresh_visibility
+          token=json.loads(os.environ["TOKEN"])
+          client=json.loads(os.environ["CLIENT"])
+          client=client.get("installed") or client.get("web") or client
+          if token.get("client_id") and token.get("client_secret"): client=token
+          payload=urllib.parse.urlencode({"client_id":client["client_id"],"client_secret":client["client_secret"],"refresh_token":token["refresh_token"],"grant_type":"refresh_token"}).encode()
+          with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token",data=payload),timeout=40) as r:
+              access=json.load(r)["access_token"]
+          end=date.today()-timedelta(days=1)
+          start=end-timedelta(days=29)
+          prev_end=start-timedelta(days=1)
+          current={"start":start.isoformat(),"end":end.isoformat()}
+          previous={"start":(prev_end-timedelta(days=29)).isoformat(),"end":prev_end.isoformat()}
+          result=refresh_visibility(access,"https://www.airocide.com/",current,previous)
+          path=Path("data/airocide/search_visibility.json")
+          path.write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
+          print("Search Console aggregate queries succeeded.")
+          if os.environ.get("ATLAS"):
+              req=urllib.request.Request("https://api.searchatlas.com/api/customer/projects/projects/",headers={"X-API-Key":os.environ["ATLAS"]})
+              with urllib.request.urlopen(req,timeout=60) as r: projects=json.load(r)
+              items=projects.get("results") or projects.get("data") or []
+              matches=[p for p in items if "airocide" in str(p.get("domain_url","")).lower()]
+              print("Search Atlas matching projects:",[(p.get("domain_url"),p.get("id")) for p in matches])
+              print("Search Atlas pagination available:",bool(projects.get("next")))
+              for p in matches:
+                  se=((p.get("data_v2") or {}).get("se") or {})
+                  print("Matching project SEO fields:",sorted(se.keys()))
+          PY
+      - name: Save verified aggregate snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f data/airocide/search_visibility.json
+          git commit -m "Save verified search visibility snapshot"
+          git push
