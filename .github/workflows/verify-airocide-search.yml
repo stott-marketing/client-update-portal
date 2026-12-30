@@ -29,7 +29,10 @@ jobs:
           expected=re.search(pattern,report.read_text()).group()
           subprocess.run(["python","tools/build_airocide_report.py"],check=True)
           actual=re.search(pattern,report.read_text()).group()
-          assert actual==expected, "Generated SEO card differs from preview"
+          if actual != expected:
+              import difflib
+              print("\n".join(difflib.unified_diff(expected.splitlines(),actual.splitlines(),fromfile="preview",tofile="generated")))
+              raise AssertionError("Generated SEO card differs from preview")
           PY
           mkdir -p .preview
           python - <<'PY'
