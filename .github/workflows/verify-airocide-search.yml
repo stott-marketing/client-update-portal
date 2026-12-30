@@ -49,12 +49,17 @@ jobs:
               print("Search Atlas pagination available:",bool(projects.get("next")))
               for p in matches:
                   se=((p.get("data_v2") or {}).get("se") or {})
-                  print("Matching project SEO fields:",sorted(se.keys()))
+                  print("Matching project SEO fields:",sorted(se.keys()),"legacy fields:",sorted((p.get("data") or {}).keys()))
+              req=urllib.request.Request("https://keyword.searchatlas.com/api/v2/competitor-research/?search=airocide&page_size=100",headers={"X-API-Key":os.environ["ATLAS"]})
+              with urllib.request.urlopen(req,timeout=60) as r: explorer=json.load(r)
+              print("Site Explorer matching domains:",[(x.get("url"),x.get("country_code"),x.get("organic_keywords")) for x in explorer.get("results",[])])
           PY
       - name: Save verified aggregate snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f data/airocide/search_visibility.json
-          git commit -m "Save verified search visibility snapshot"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Save verified search visibility snapshot"
+            git push
+          fi
