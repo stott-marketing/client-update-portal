@@ -1,6 +1,6 @@
 {
   "period": {
-    "end": "2026-12-28",
+    "end": "2026-12-29",
     "start": "2026-04-01"
   },
   "raw": {
@@ -47,10 +47,10 @@
         ],
         "metricValues": [
           {
-            "value": "25595"
+            "value": "25667"
           },
           {
-            "value": "24586"
+            "value": "24594"
           },
           {
             "value": "36"
@@ -71,10 +71,10 @@
         ],
         "metricValues": [
           {
-            "value": "3374"
+            "value": "3380"
           },
           {
-            "value": "2539"
+            "value": "2548"
           },
           {
             "value": "52"
@@ -167,10 +167,10 @@
         ],
         "metricValues": [
           {
-            "value": "245"
+            "value": "247"
           },
           {
-            "value": "207"
+            "value": "208"
           },
           {
             "value": "4"
@@ -314,10 +314,10 @@
       ],
       "metricValues": [
         {
-          "value": "25595"
+          "value": "25667"
         },
         {
-          "value": "24586"
+          "value": "24594"
         },
         {
           "value": "36"
@@ -338,10 +338,10 @@
       ],
       "metricValues": [
         {
-          "value": "3374"
+          "value": "3380"
         },
         {
-          "value": "2539"
+          "value": "2548"
         },
         {
           "value": "52"
@@ -434,10 +434,10 @@
       ],
       "metricValues": [
         {
-          "value": "245"
+          "value": "247"
         },
         {
-          "value": "207"
+          "value": "208"
         },
         {
           "value": "4"
