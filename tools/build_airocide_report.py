@@ -453,6 +453,39 @@ def google_ads_card(ads: dict) -> str:
         </section>"""
 
 
+def youtube_card(data: dict) -> str:
+    link = '<a href="https://www.youtube.com/@AirocideSystems" target="_blank" rel="noopener">View YouTube channel</a>'
+    if not data.get("metrics"):
+        return f"""<section class="card" id="youtube-performance">
+          <h2>YouTube Performance</h2>
+          <div class="grid-2">
+            <article class="panel foundation"><h3>Channel analytics</h3><p>Awaiting read-only authorization.</p></article>
+            <article class="panel growth"><h3>Videos</h3><p>{link}</p></article>
+          </div>
+        </section>"""
+    m = data["metrics"]
+    period = data.get("period") or {}
+    status = " | Last successful refresh" if data.get("status") == "stale" else ""
+    subs = data.get("subscribers")
+    sub_text = number(subs) if subs is not None else "—"
+    videos = "".join(
+        f'<div class="stat"><a href="https://www.youtube.com/watch?v={safe(v["id"])}" target="_blank" rel="noopener">{safe(v["title"])}</a><strong>{number(v["views"])}</strong></div>'
+        for v in data.get("videos", [])
+    ) or "<p>No video views reported for this period.</p>"
+    return f"""<section class="card" id="youtube-performance">
+          <h2>YouTube Performance</h2>
+          <p class="source-note">YouTube Analytics | {safe(period.get("start", ""))} to {safe(period.get("end", ""))}{status}</p>
+          <div class="grid-2">
+            <article class="panel foundation"><h3>Channel metrics</h3><div class="stat-list">
+              <div class="stat"><span>Views</span><strong>{number(m.get("views"))}</strong></div>
+              <div class="stat"><span>Watch hours</span><strong>{number(float(m.get("estimatedMinutesWatched") or 0) / 60, 1)}</strong></div>
+              <div class="stat"><span>Current subscribers</span><strong>{sub_text}</strong></div>
+            </div><p>{link}</p></article>
+            <article class="panel growth"><h3>Top 3 videos by views</h3><div class="stat-list">{videos}</div></article>
+          </div>
+        </section>"""
+
+
 def page() -> str:
     refresh = load("refresh_summary.json")
     ga4 = load("ga4.json")
@@ -460,6 +493,7 @@ def page() -> str:
     sc = load("search_console.json")
     atlas = load("search_atlas.json")
     milestones = load_list("milestones.json")
+    youtube = load("youtube.json") if (DATA / "youtube.json").exists() else {}
     ads = load("google_ads.json") if (DATA / "google_ads.json").exists() else {}
 
     ga = ga4["metrics"]
@@ -704,19 +738,7 @@ def page() -> str:
           </ul>
         </section>
 
-        <section class="card">
-          <h2>Video SEO and YouTube Integration</h2>
-          <div class="grid-2">
-            <article class="panel foundation">
-              <h3>Three video assets prepared and published</h3>
-              <p>Published on YouTube and embedded on the website.</p>
-            </article>
-            <article class="panel growth">
-              <h3>Captioning &amp; accessibility</h3>
-              <p>Captions and translations prepared.</p>
-            </article>
-          </div>
-        </section>
+        {youtube_card(youtube)}
 
         {google_ads_card(ads)}
 
