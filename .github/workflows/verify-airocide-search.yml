@@ -49,10 +49,10 @@ jobs:
               print("Search Atlas pagination available:",bool(projects.get("next")))
               for p in matches:
                   se=((p.get("data_v2") or {}).get("se") or {})
-                  print("Matching project SEO fields:",sorted(se.keys()),"legacy fields:",sorted((p.get("data") or {}).keys()))
-              req=urllib.request.Request("https://keyword.searchatlas.com/api/v2/competitor-research/?search=airocide&page_size=100",headers={"X-API-Key":os.environ["ATLAS"]})
-              with urllib.request.urlopen(req,timeout=60) as r: explorer=json.load(r)
-              print("Site Explorer matching domains:",[(x.get("url"),x.get("country_code"),x.get("organic_keywords")) for x in explorer.get("results",[])])
+                  legacy=(p.get("data") or {}).get("krt") or {}
+                  print("Legacy rank tracker shape:",type(legacy).__name__,sorted(legacy.keys()) if isinstance(legacy,dict) else len(legacy))
+                  for k,v in legacy.items() if isinstance(legacy,dict) else []:
+                      print("Rank tracker field shape:",k,type(v).__name__,sorted(v.keys()) if isinstance(v,dict) else (len(v) if isinstance(v,list) else ""))
           PY
       - name: Save verified aggregate snapshot
         run: |
