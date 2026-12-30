@@ -19,12 +19,27 @@ jobs:
           if not all(os.environ.get(k) for k in ('CF_ACCESS_CLIENT_ID','CF_ACCESS_CLIENT_SECRET')):
               raise SystemExit('Required secrets are missing')
           req = urllib.request.Request('https://leads.stott.marketing/airocide/api/reporting-aggregate', headers={'CF-Access-Client-Id':os.environ['CF_ACCESS_CLIENT_ID'],'CF-Access-Client-Secret':os.environ['CF_ACCESS_CLIENT_SECRET'],'Accept':'application/json'})
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs): return None
+          opener=urllib.request.build_opener(NoRedirect)
           try:
-              with urllib.request.urlopen(req, timeout=30) as res:
-                  data=json.load(res)
-                  print('HTTP',res.status)
+              res=opener.open(req, timeout=30)
           except urllib.error.HTTPError as e:
-              raise SystemExit('HTTP '+str(e.code))
+              res=e
+          import datetime, re
+          print('Request UTC:',datetime.datetime.now(datetime.timezone.utc).isoformat())
+          print('HTTP',res.status)
+          print('Content-Type:',res.headers.get('Content-Type','(absent)'))
+          print('CF-Ray:',res.headers.get('CF-Ray','(absent)'))
+          if res.status != 200:
+              body=res.read(2048).decode('utf-8','replace')
+              for k in ('CF_ACCESS_CLIENT_ID','CF_ACCESS_CLIENT_SECRET'):
+                  body=body.replace(os.environ[k],'[REDACTED]')
+              body=re.sub(r'eyJ[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+','[REDACTED JWT]',body)
+              body=re.sub(r'(?i)(token|secret|authorization|assertion)([\\s"\x27:=]+)[A-Za-z0-9_.-]{20,}',r'\1\2[REDACTED]',body)
+              print('Response body:',body)
+              raise SystemExit(1)
+          data=json.load(res)
           def shape(v, depth=0):
               if isinstance(v,dict): return {k:shape(x,depth+1) for k,x in v.items()} if depth < 4 else 'object'
               if isinstance(v,list): return 'array length '+str(len(v))
