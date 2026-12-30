@@ -1,0 +1,23 @@
+{
+  "source": "youtube_studio_manual_export",
+  "source_file": "Content 2026-12-02_2026-12-30 Airocide Systems.zip",
+  "period": {
+    "start": "2026-12-02",
+    "end": "2026-12-29"
+  },
+  "metrics": {
+    "views": 49,
+    "watch_minutes": 53.7,
+    "subscriber_change": 0,
+    "thumbnail_impressions": 146,
+    "thumbnail_ctr_percent": 5.48
+  },
+  "comparison": {
+    "period": {
+      "start": "2026-11-04",
+      "end": "2026-12-01"
+    },
+    "views": 69,
+    "views_change_percent": -29
+  }
+}
