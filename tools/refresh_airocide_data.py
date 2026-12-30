@@ -4,6 +4,7 @@ import json, subprocess, urllib.parse, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from airocide_google_ads import refresh_google_ads
+from airocide_youtube import refresh_youtube
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "airocide"
 CONFIG = Path.home() / ".config" / "stott-marketing"
@@ -109,6 +110,20 @@ def main():
     additional={name: refresh_ga4_property(access_token, pid, start.isoformat(), end.isoformat()) for name,pid in AIROCIDE["additional_ga4_properties"].items()}
     search_console=refresh_search_console(access_token, start.isoformat(), end.isoformat()); atlas=refresh_search_atlas()
     try:
+        youtube = refresh_youtube(last30_start.isoformat(), end.isoformat())
+        refresh_summary["sources"]["youtube"] = "connected" if youtube else "awaiting_authorization"
+        if youtube:
+            youtube["refreshed_at"] = datetime.now(timezone.utc).isoformat()
+            save("youtube.json", youtube)
+    except Exception as exc:
+        refresh_summary["sources"]["youtube"] = "refresh_failed"
+        cached_path = OUT / "youtube.json"
+        if cached_path.exists():
+            youtube = json.loads(cached_path.read_text(encoding="utf-8"))
+            youtube["status"] = "stale"
+            save("youtube.json", youtube)
+        print("YouTube refresh unavailable:", type(exc).__name__)
+    try:
         ads = refresh_google_ads(access_token, last30_start.isoformat(), end.isoformat())
         ads["refreshed_at"] = datetime.now(timezone.utc).isoformat()
         refresh_summary["sources"]["google_ads"] = "connected"
@@ -128,6 +143,8 @@ def main():
     live=build_live_json(main_ga4, last30, prev30, ga4_channels, search_console, atlas, refresh_summary["period"], refresh_summary["mom_period"])
     if (OUT / "google_ads.json").exists():
         live["google_ads"] = json.loads((OUT / "google_ads.json").read_text(encoding="utf-8"))
+    if (OUT / "youtube.json").exists():
+        live["youtube"] = json.loads((OUT / "youtube.json").read_text(encoding="utf-8"))
     save("live.json", live)
     for target in LIVE_TARGETS: target.parent.mkdir(parents=True, exist_ok=True); target.write_text(json.dumps(live, indent=2, sort_keys=True), encoding="utf-8"); print(f"Wrote {target}")
     print(json.dumps(refresh_summary, indent=2, sort_keys=True)); print(f"Live ready: {live['cards']['sessions']}")
