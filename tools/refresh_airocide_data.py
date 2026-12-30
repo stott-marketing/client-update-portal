@@ -3,6 +3,7 @@ from __future__ import annotations
 import json, subprocess, urllib.parse, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from airocide_google_ads import refresh_google_ads
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "airocide"
 CONFIG = Path.home() / ".config" / "stott-marketing"
@@ -35,7 +36,7 @@ def google_access_token(profile):
     if env_token.exists(): token_path=env_token
     if env_client.exists(): client_path=env_client
     token=json.loads(token_path.read_text(encoding="utf-8")); client=json.loads(client_path.read_text(encoding="utf-8"))
-    client_data=client.get("installed") or client.get("web") or client
+    client_data=token if token.get("client_id") and token.get("client_secret") else (client.get("installed") or client.get("web") or client)
     payload=urllib.parse.urlencode({"client_id": client_data["client_id"],"client_secret": client_data["client_secret"],"refresh_token": token["refresh_token"],"grant_type": "refresh_token"}).encode("utf-8")
     req=urllib.request.Request("https://oauth2.googleapis.com/token", data=payload, method="POST", headers={"Content-Type": "application/x-www-form-urlencoded"})
     with urllib.request.urlopen(req, timeout=30) as response: data=json.loads(response.read().decode("utf-8"))
@@ -98,7 +99,7 @@ def main():
     ytd_start=date(today.year,1,1)
     access_token=google_access_token(AIROCIDE["google_profile"])
     print(f"TOTAL: {start}->{end} | MoM: {last30_start}->{end} vs {prev30_start}->{prev30_end}")
-    refresh_summary={"client_slug": "airocide-systems","client_name": AIROCIDE["display_name"],"domain": AIROCIDE["search_atlas_domain"],"brand_consolidation_start": CONSOLIDATION_START.isoformat(),"refreshed_at": datetime.now(timezone.utc).isoformat(),"period": {"start": start.isoformat(), "end": end.isoformat()},"mom_period": {"last30": {"start": last30_start.isoformat(), "end": end.isoformat()},"prev30": {"start": prev30_start.isoformat(), "end": prev30_end.isoformat()}},"ytd_period": {"start": ytd_start.isoformat(), "end": end.isoformat()},"sources": {"ga4": "connected","meta_ads": "available_but_not_used","search_atlas": "connected_read_only","google_ads": "not_configured","search_console": "connected"}}
+    refresh_summary={"client_slug": "airocide-systems","client_name": AIROCIDE["display_name"],"domain": AIROCIDE["search_atlas_domain"],"brand_consolidation_start": CONSOLIDATION_START.isoformat(),"refreshed_at": datetime.now(timezone.utc).isoformat(),"period": {"start": start.isoformat(), "end": end.isoformat()},"mom_period": {"last30": {"start": last30_start.isoformat(), "end": end.isoformat()},"prev30": {"start": prev30_start.isoformat(), "end": prev30_end.isoformat()}},"ytd_period": {"start": ytd_start.isoformat(), "end": end.isoformat()},"sources": {"ga4": "connected","meta_ads": "available_but_not_used","search_atlas": "connected_read_only","google_ads": "pending","search_console": "connected"}}
     main_ga4=refresh_ga4_property(access_token, AIROCIDE["ga4_property_id"], start.isoformat(), end.isoformat())
     last30=refresh_ga4_property(access_token, AIROCIDE["ga4_property_id"], last30_start.isoformat(), end.isoformat())
     prev30=refresh_ga4_property(access_token, AIROCIDE["ga4_property_id"], prev30_start.isoformat(), prev30_end.isoformat())
@@ -107,11 +108,26 @@ def main():
     ga4_hostname=refresh_ga4_hostname_breakout(access_token, AIROCIDE["ga4_property_id"], start.isoformat(), end.isoformat())
     additional={name: refresh_ga4_property(access_token, pid, start.isoformat(), end.isoformat()) for name,pid in AIROCIDE["additional_ga4_properties"].items()}
     search_console=refresh_search_console(access_token, start.isoformat(), end.isoformat()); atlas=refresh_search_atlas()
+    try:
+        ads = refresh_google_ads(access_token, last30_start.isoformat(), end.isoformat())
+        ads["refreshed_at"] = datetime.now(timezone.utc).isoformat()
+        refresh_summary["sources"]["google_ads"] = "connected"
+        save("google_ads.json", ads)
+    except Exception as exc:
+        refresh_summary["sources"]["google_ads"] = "refresh_failed"
+        cached_path = OUT / "google_ads.json"
+        if cached_path.exists():
+            ads = json.loads(cached_path.read_text(encoding="utf-8"))
+            ads["status"] = "stale"
+            save("google_ads.json", ads)
+        print("Google Ads refresh unavailable:", type(exc).__name__)
     if atlas.get("source") == "search_atlas_cached_fallback":
         refresh_summary["sources"]["search_atlas"]="last_cached_snapshot"
         refresh_summary["search_atlas_note"]=atlas.get("unavailable_reason")
     save("refresh_summary.json", refresh_summary); save("ga4.json", main_ga4); save("ga4_last30.json", last30); save("ga4_prev30.json", prev30); save("ga4_ytd.json", main_ga4_ytd); save("ga4_channels.json", {"period": refresh_summary["period"], "rows": ga4_channels.get("rows") or [], "raw": ga4_channels}); save("ga4_hostname.json", ga4_hostname); save("ga4_additional.json", additional); save("search_console.json", search_console); save("search_atlas.json", atlas)
     live=build_live_json(main_ga4, last30, prev30, ga4_channels, search_console, atlas, refresh_summary["period"], refresh_summary["mom_period"])
+    if (OUT / "google_ads.json").exists():
+        live["google_ads"] = json.loads((OUT / "google_ads.json").read_text(encoding="utf-8"))
     save("live.json", live)
     for target in LIVE_TARGETS: target.parent.mkdir(parents=True, exist_ok=True); target.write_text(json.dumps(live, indent=2, sort_keys=True), encoding="utf-8"); print(f"Wrote {target}")
     print(json.dumps(refresh_summary, indent=2, sort_keys=True)); print(f"Live ready: {live['cards']['sessions']}")
