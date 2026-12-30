@@ -1,12 +1,23 @@
 """Airocide branded and non-branded Search Console reporting."""
 from urllib.parse import quote
-from refresh_airocide_data import request_json, AIROCIDE
+import json
+import urllib.request
+
+
+def request_json(url, *, method="GET", headers=None, body=None):
+    data = json.dumps(body).encode() if body is not None else None
+    h = dict(headers or {})
+    if data is not None:
+        h["Content-Type"] = "application/json"
+    with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=h, method=method), timeout=60) as r:
+        return json.load(r)
+
 
 BRAND_PATTERN = r"(?i)(airocide|aerocide|airicide|aircide|airo[ -]cide)"
 
 
-def refresh_visibility(access_token, current, previous):
-    url = "https://www.googleapis.com/webmasters/v3/sites/" + quote(AIROCIDE["search_console_site_url"], safe="") + "/searchAnalytics/query"
+def refresh_visibility(access_token, site_url, current, previous):
+    url = "https://www.googleapis.com/webmasters/v3/sites/" + quote(site_url, safe="") + "/searchAnalytics/query"
     headers = {"Authorization": "Bearer " + access_token}
     result = {"source": "google_search_console", "brand_pattern": BRAND_PATTERN,
               "period": current, "comparison_period": previous, "segments": {}}
