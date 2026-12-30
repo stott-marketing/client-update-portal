@@ -1,0 +1,59 @@
+name: Verify Airocide YouTube access
+on:
+  push:
+    branches: [airocide-youtube-verification]
+    paths: [.github/workflows/verify-airocide-youtube.yml]
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check authorized YouTube channel
+        env:
+          CLIENT: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          PRIMARY: ${{ secrets.STOTT_PRIMARY_GOOGLE_TOKEN_JSON }}
+          GENERAL: ${{ secrets.GOOGLE_TOKEN_JSON }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request, urllib.parse, urllib.error
+          from pathlib import Path
+          def get(url,token):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={"Authorization":"Bearer "+token}),timeout=40) as r: return json.load(r),200
+              except urllib.error.HTTPError as e: return {},e.code
+          client=json.loads(os.environ["CLIENT"])
+          client=client.get("installed") or client.get("web") or client
+          for label in ("PRIMARY","GENERAL"):
+              if not os.environ.get(label): continue
+              token=json.loads(os.environ[label])
+              cd=token if token.get("client_id") and token.get("client_secret") else client
+              body=urllib.parse.urlencode({"client_id":cd["client_id"],"client_secret":cd["client_secret"],"refresh_token":token["refresh_token"],"grant_type":"refresh_token"}).encode()
+              try:
+                  with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token",data=body),timeout=40) as r: access=json.load(r)["access_token"]
+              except urllib.error.HTTPError as e:
+                  print(label,"OAuth",e.code); continue
+              data,status=get("https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics,contentDetails&mine=true",access)
+              print(label,"YouTube channels status",status,"channel count",len(data.get("items",[])))
+              for ch in data.get("items",[]):
+                  title=ch["snippet"]["title"]
+                  print("Authorized channel title:",title)
+                  if "airocide" not in title.lower(): continue
+                  out={"channel":ch,"token_source":label}
+                  path=Path("data/airocide/youtube-verification.json")
+                  path.parent.mkdir(parents=True,exist_ok=True)
+                  path.write_text(json.dumps(out))
+                  raise SystemExit(0)
+          raise SystemExit(1)
+          PY
+      - name: Save verified channel metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f data/airocide/youtube-verification.json
+          git commit -m "Save authorized Airocide channel metadata"
+          git push
