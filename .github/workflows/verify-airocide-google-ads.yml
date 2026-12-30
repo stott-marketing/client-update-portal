@@ -1,4 +1,4 @@
-name: Verify Airocide Google Ads aggregation
+name: Validate Airocide report build
 on:
   push:
     branches: [airocide-google-ads-verification]
@@ -6,44 +6,29 @@ on:
 permissions:
   contents: write
 jobs:
-  verify:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Verify and save aggregate snapshot
-        env:
-          GOOGLE_ADS_CONFIG_JSON: ${{ secrets.GOOGLE_ADS_CONFIG_JSON }}
-          OAUTH_CLIENT: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
-          TOKEN: ${{ secrets.STOTT_PRIMARY_GOOGLE_TOKEN_JSON || secrets.GOOGLE_TOKEN_JSON }}
+      - name: Validate report
         run: |
+          python -m py_compile tools/airocide_google_ads.py tools/refresh_airocide_data.py tools/build_airocide_report.py
+          python tools/build_airocide_report.py
           python - <<'PY'
-          import json, os, urllib.request, urllib.parse
-          from datetime import datetime, timedelta
-          from zoneinfo import ZoneInfo
           from pathlib import Path
-          from tools.airocide_google_ads import refresh_google_ads
-          client=json.loads(os.environ["OAUTH_CLIENT"])
-          client=client.get("installed") or client.get("web") or client
-          token=json.loads(os.environ["TOKEN"])
-          if token.get("client_id") and token.get("client_secret"): client=token
-          payload=urllib.parse.urlencode({"client_id":client["client_id"],"client_secret":client["client_secret"],"refresh_token":token["refresh_token"],"grant_type":"refresh_token"}).encode()
-          with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token",data=payload),timeout=40) as response:
-              access=json.load(response)["access_token"]
-          end=datetime.now(ZoneInfo("America/New_York")).date()-timedelta(days=1)
-          data=refresh_google_ads(access,(end-timedelta(days=29)).isoformat(),end.isoformat())
-          data["refreshed_at"]=datetime.now(ZoneInfo("UTC")).isoformat()
-          path=Path("data/airocide/google_ads.json")
-          path.parent.mkdir(parents=True,exist_ok=True)
-          path.write_text(json.dumps(data,indent=2,sort_keys=True)+"\n")
-          print("Aggregate snapshot saved successfully.")
+          html=Path("firebase-static/public/airocide-systems/index.html").read_text()
+          card=html.split('id="google-ads-performance"',1)[1].split("</section>",1)[0]
+          assert "446.31" in card and "459" in card and "12,499" in card
           PY
-      - name: Commit verified aggregate snapshot
+      - name: Save generated report
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f data/airocide/google_ads.json
-          git commit -m "Save verified Airocide Ads aggregate snapshot"
-          git push
+          git add -f firebase-static/public/airocide-systems/index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Build verified Airocide Ads report card"
+            git push
+          fi
