@@ -486,6 +486,40 @@ def youtube_card(data: dict) -> str:
         </section>"""
 
 
+def youtube_studio_card(data: dict) -> str:
+    m = data["metrics"]
+    period = data["period"]
+    comparison = data["comparison"]
+    prior = comparison["period"]
+    def label(p):
+        start = datetime.strptime(p["start"], "%Y-%m-%d")
+        end = datetime.strptime(p["end"], "%Y-%m-%d")
+        if start.year == end.year and start.month == end.month:
+            return f"{start:%B} {start.day}–{end.day}, {end.year}"
+        return f"{start:%B} {start.day}–{end:%B} {end.day}, {end.year}"
+    change = comparison["views_change_percent"]
+    return f"""<section class="card" id="youtube-performance">
+          <h2>YouTube Performance</h2>
+          <p class="source-note">{safe(label(period))}</p>
+          <div class="grid-3">
+            <article class="panel foundation"><h3>Views</h3><div class="stat-list">
+              <div class="stat"><span>Views</span><strong>{number(m["views"])}</strong></div>
+              <div class="stat"><span>Previous period</span><strong>{number(comparison["views"])}</strong></div>
+              <div class="stat"><span>View change</span><strong>{change:+.0f}%</strong></div>
+            </div><p class="source-note">{safe(label(prior))}</p></article>
+            <article class="panel seo"><h3>Watch time &amp; subscribers</h3><div class="stat-list">
+              <div class="stat"><span>Minutes watched</span><strong>{number(m["watch_minutes"], 1)}</strong></div>
+              <div class="stat"><span>Subscriber change</span><strong>{number(m["subscriber_change"])}</strong></div>
+            </div></article>
+            <article class="panel growth"><h3>Thumbnail performance</h3><div class="stat-list">
+              <div class="stat"><span>Impressions</span><strong>{number(m["thumbnail_impressions"])}</strong></div>
+              <div class="stat"><span>Click-through rate</span><strong>{float(m["thumbnail_ctr_percent"]):.2f}%</strong></div>
+            </div></article>
+          </div>
+          <p class="source-note">Source: manually supplied YouTube Studio export. Automatic connection pending.</p>
+        </section>"""
+
+
 def page() -> str:
     refresh = load("refresh_summary.json")
     ga4 = load("ga4.json")
@@ -494,6 +528,7 @@ def page() -> str:
     atlas = load("search_atlas.json")
     milestones = load_list("milestones.json")
     youtube = load("youtube.json") if (DATA / "youtube.json").exists() else {}
+    studio = load("youtube_studio_snapshot.json") if (DATA / "youtube_studio_snapshot.json").exists() else {}
     ads = load("google_ads.json") if (DATA / "google_ads.json").exists() else {}
 
     ga = ga4["metrics"]
@@ -738,7 +773,7 @@ def page() -> str:
           </ul>
         </section>
 
-        {youtube_card(youtube)}
+        {youtube_studio_card(studio) if studio else youtube_card(youtube)}
 
         {google_ads_card(ads)}
 
