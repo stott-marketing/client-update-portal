@@ -5,6 +5,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from airocide_google_ads import refresh_google_ads
 from airocide_youtube import refresh_youtube
+from airocide_search_visibility import refresh_visibility
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "airocide"
 CONFIG = Path.home() / ".config" / "stott-marketing"
@@ -109,6 +110,22 @@ def main():
     ga4_hostname=refresh_ga4_hostname_breakout(access_token, AIROCIDE["ga4_property_id"], start.isoformat(), end.isoformat())
     additional={name: refresh_ga4_property(access_token, pid, start.isoformat(), end.isoformat()) for name,pid in AIROCIDE["additional_ga4_properties"].items()}
     search_console=refresh_search_console(access_token, start.isoformat(), end.isoformat()); atlas=refresh_search_atlas()
+    try:
+        visibility = refresh_visibility(
+            access_token, AIROCIDE["search_console_site_url"],
+            {"start": last30_start.isoformat(), "end": end.isoformat()},
+            {"start": prev30_start.isoformat(), "end": prev30_end.isoformat()})
+        visibility["refreshed_at"] = datetime.now(timezone.utc).isoformat()
+        save("search_visibility.json", visibility)
+        refresh_summary["sources"]["search_visibility"] = "connected"
+    except Exception as exc:
+        refresh_summary["sources"]["search_visibility"] = "refresh_failed"
+        cached_path = OUT / "search_visibility.json"
+        if cached_path.exists():
+            visibility = json.loads(cached_path.read_text(encoding="utf-8"))
+            visibility["status"] = "stale"
+            save("search_visibility.json", visibility)
+        print("Search visibility refresh unavailable:", type(exc).__name__)
     try:
         youtube = refresh_youtube(last30_start.isoformat(), end.isoformat())
         refresh_summary["sources"]["youtube"] = "connected" if youtube else "awaiting_authorization"
