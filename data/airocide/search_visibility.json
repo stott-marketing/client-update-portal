@@ -1,85 +1,86 @@
 {
   "brand_pattern": "(?i)(airocide|aerocide|airicide|aircide|airo[ -]cide)",
   "comparison_period": {
-    "end": "2026-11-29",
-    "start": "2026-10-31"
+    "end": "2026-11-30",
+    "start": "2026-11-01"
   },
   "period": {
-    "end": "2026-12-29",
-    "start": "2026-11-30"
+    "end": "2026-12-30",
+    "start": "2026-12-01"
   },
+  "refreshed_at": "2026-12-31T16:55:22.035761+00:00",
   "segments": {
     "branded": {
       "current": {
-        "clicks": 86,
-        "ctr": 0.091005291005291,
-        "impressions": 945,
-        "position": 4.432804232804233
+        "clicks": 84,
+        "ctr": 0.09041980624327234,
+        "impressions": 929,
+        "position": 4.475780409041981
       },
       "previous": {
-        "clicks": 92,
-        "ctr": 0.09072978303747535,
-        "impressions": 1014,
-        "position": 4.841222879684418
+        "clicks": 95,
+        "ctr": 0.09223300970873786,
+        "impressions": 1030,
+        "position": 4.695145631067961
       },
       "queries": [
         {
-          "clicks": 41,
-          "ctr": 0.11815561959654179,
-          "impressions": 347,
-          "position": 2.8645533141210375,
+          "clicks": 40,
+          "ctr": 0.11627906976744186,
+          "impressions": 344,
+          "position": 2.875,
           "query": "airocide"
         },
         {
-          "clicks": 22,
-          "ctr": 0.2268041237113402,
-          "impressions": 97,
-          "position": 1.9690721649484537,
+          "clicks": 21,
+          "ctr": 0.22340425531914893,
+          "impressions": 94,
+          "position": 2,
           "query": "airocide systems"
         },
         {
           "clicks": 17,
-          "ctr": 0.10240963855421686,
-          "impressions": 166,
-          "position": 4.186746987951807,
+          "ctr": 0.10493827160493827,
+          "impressions": 162,
+          "position": 4.2592592592592595,
           "query": "airocide air purifier"
         }
       ]
     },
     "non_branded": {
       "current": {
-        "clicks": 1,
-        "ctr": 0.00010144045445323595,
-        "impressions": 9858,
-        "position": 26.730269831608844
+        "clicks": 0,
+        "ctr": 0,
+        "impressions": 10011,
+        "position": 27.00339626410948
       },
       "previous": {
-        "clicks": 4,
-        "ctr": 0.0006509357200976403,
-        "impressions": 6145,
-        "position": 21.387306753458095
+        "clicks": 5,
+        "ctr": 0.0007921419518377693,
+        "impressions": 6312,
+        "position": 21.432192648922687
       },
       "queries": [
         {
-          "clicks": 1,
-          "ctr": 0.06666666666666667,
-          "impressions": 15,
-          "position": 11.733333333333333,
-          "query": "air purifier for cannabis"
-        },
-        {
           "clicks": 0,
           "ctr": 0,
-          "impressions": 233,
-          "position": 22.167381974248926,
+          "impressions": 246,
+          "position": 22.142276422764226,
           "query": "air purifier for mold"
         },
         {
           "clicks": 0,
           "ctr": 0,
-          "impressions": 186,
-          "position": 18.86021505376344,
-          "query": "commercial hvac air purification system"
+          "impressions": 184,
+          "position": 39.68478260869565,
+          "query": "commercial air purifier"
+        },
+        {
+          "clicks": 0,
+          "ctr": 0,
+          "impressions": 183,
+          "position": 28.87431693989071,
+          "query": "commercial air purifiers"
         }
       ]
     }
