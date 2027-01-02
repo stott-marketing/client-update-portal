@@ -54,7 +54,7 @@ jobs:
         run: python tools/refresh_airocide_data.py
 
       - name: Build Airocide report
-        run: python tools/build_airocide_report.py || echo "build script optional"
+        run: python tools/build_airocide_report.py
 
       - name: Commit refreshed Airocide data
         run: |
