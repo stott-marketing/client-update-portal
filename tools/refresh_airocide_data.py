@@ -98,7 +98,7 @@ def build_live_json(main_ga4, last30, prev30, ga4_channels, search_console, atla
 def main():
     today=date.today(); end=today - timedelta(days=1); start=CONSOLIDATION_START
     last30_start=end - timedelta(days=29); prev30_end=last30_start - timedelta(days=1); prev30_start=prev30_end - timedelta(days=29)
-    ytd_start=date(today.year,1,1)
+    ytd_start=date(end.year,1,1)
     access_token=google_access_token(AIROCIDE["google_profile"])
     print(f"TOTAL: {start}->{end} | MoM: {last30_start}->{end} vs {prev30_start}->{prev30_end}")
     refresh_summary={"client_slug": "airocide-systems","client_name": AIROCIDE["display_name"],"domain": AIROCIDE["search_atlas_domain"],"brand_consolidation_start": CONSOLIDATION_START.isoformat(),"refreshed_at": datetime.now(timezone.utc).isoformat(),"period": {"start": start.isoformat(), "end": end.isoformat()},"mom_period": {"last30": {"start": last30_start.isoformat(), "end": end.isoformat()},"prev30": {"start": prev30_start.isoformat(), "end": prev30_end.isoformat()}},"ytd_period": {"start": ytd_start.isoformat(), "end": end.isoformat()},"sources": {"ga4": "connected","meta_ads": "available_but_not_used","search_atlas": "connected_read_only","google_ads": "pending","search_console": "connected"}}
