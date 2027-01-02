@@ -57,7 +57,7 @@ def main():
     prev_month_end=last_month_start-timedelta(days=1); prev_month_start=date(prev_month_end.year,prev_month_end.month,1)
     q=(today.month-1)//3; this_q_start=date(today.year,q*3+1,1); last_q_end=this_q_start-timedelta(days=1); lq=(last_q_end.month-1)//3; last_q_start=date(last_q_end.year,lq*3+1,1)
     prev_q_end=last_q_start-timedelta(days=1); pq=(prev_q_end.month-1)//3; prev_q_start=date(prev_q_end.year,pq*3+1,1)
-    ytd_start=date(today.year,1,1)
+    ytd_start=date(end.year,1,1)
     print(f"Z4B periods: last30 {last30_start}->{end} vs {prev30_start}->{prev30_end} | lastMonth {last_month_start}->{last_month_end} | lastQuarter {last_q_start}->{last_q_end} | YTD {ytd_start}->{end}")
     at=google_access_token(Z4B["google_profile"]); print(f"Token ok {at[:20]}...")
     fetch={"last30":(last30_start.isoformat(),end.isoformat()),"prev30":(prev30_start.isoformat(),prev30_end.isoformat()),"lastMonth":(last_month_start.isoformat(),last_month_end.isoformat()),"prevMonth":(prev_month_start.isoformat(),prev_month_end.isoformat()),"lastQuarter":(last_q_start.isoformat(),last_q_end.isoformat()),"prevQuarter":(prev_q_start.isoformat(),prev_q_end.isoformat()),"ytd":(ytd_start.isoformat(),end.isoformat())}
